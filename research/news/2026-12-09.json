@@ -3,17 +3,17 @@
  "tone": {
   "WTC.AX": {
    "symbol": "WTC.AX",
-   "score": 0.25,
-   "positive": 2,
+   "score": -0.5,
+   "positive": 0,
    "negative": 1,
    "headlines": 6,
    "flags": []
   },
   "COST": {
    "symbol": "COST",
-   "score": 0.667,
-   "positive": 2,
-   "negative": 0,
+   "score": -0.25,
+   "positive": 1,
+   "negative": 2,
    "headlines": 6,
    "flags": []
   },
@@ -57,6 +57,14 @@
    "headlines": 6,
    "flags": []
   },
+  "META": {
+   "symbol": "META",
+   "score": 0.75,
+   "positive": 3,
+   "negative": 0,
+   "headlines": 6,
+   "flags": []
+  },
   "XLF": {
    "symbol": "XLF",
    "score": 0.0,
@@ -67,25 +75,17 @@
   },
   "XRO.AX": {
    "symbol": "XRO.AX",
-   "score": 0.667,
-   "positive": 2,
-   "negative": 0,
+   "score": 0.5,
+   "positive": 4,
+   "negative": 1,
    "headlines": 6,
    "flags": []
   },
   "CBA.AX": {
    "symbol": "CBA.AX",
-   "score": -0.667,
+   "score": -0.5,
    "positive": 0,
-   "negative": 2,
-   "headlines": 6,
-   "flags": []
-  },
-  "META": {
-   "symbol": "META",
-   "score": 0.667,
-   "positive": 2,
-   "negative": 0,
+   "negative": 1,
    "headlines": 6,
    "flags": []
   },
@@ -101,86 +101,156 @@
  "items": [
   {
    "source": "coindesk",
-   "title": "Wall Street heavyweight Broadridge tokenizes its own stock as it builds out blockchain business",
-   "link": "https://www.coindesk.com/business/2026/12/08/wall-street-heavyweight-broadridge-tokenizes-its-own-stock-as-it-builds-out-blockchain-business",
-   "published": "Tue, 08 Dec 2026 23:40:16 +0000",
+   "title": "Google researchers model 21-second quantum-computer attack on Bitcoin keys. But the machines don't exist",
+   "link": "https://www.coindesk.com/tech/2026/12/09/google-researchers-model-21-second-quantum-computer-attack-on-bitcoin-keys-but-the-machines-don-t-exist",
+   "published": "Wed, 09 Dec 2026 13:13:39 +0000",
    "query": ""
   },
   {
    "source": "coindesk",
-   "title": "GameStop exits its entire bitcoin position at nearly 20% below purchase price",
-   "link": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
-   "published": "Tue, 08 Dec 2026 22:50:56 +0000",
+   "title": "Live updates: Bitcoin challenges $50,000 ahead of Fed rate hike",
+   "link": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike",
+   "published": "Wed, 09 Dec 2026 13:02:02 +0000",
    "query": ""
   },
   {
    "source": "coindesk",
-   "title": "Crypto\u2019s Wild West lending era is ending as Wall Street-style risk managers take over in 2027",
-   "link": "https://www.coindesk.com/business/2026/12/08/crypto-s-wild-west-lending-era-is-ending-as-wall-street-style-risk-managers-take-over-in-2027",
-   "published": "Tue, 08 Dec 2026 18:29:00 +0000",
+   "title": "The Economist asks if bitcoin is dead. Its record says otherwise",
+   "link": "https://www.coindesk.com/daybook-us/2026/12/09/the-economist-asks-if-bitcoin-is-dead-its-record-says-otherwise",
+   "published": "Wed, 09 Dec 2026 12:25:59 +0000",
    "query": ""
   },
   {
    "source": "coindesk",
-   "title": "U.S. finalizes 401(k) rule allowing crypto in retirement plans, even as market slides",
-   "link": "https://www.coindesk.com/policy/2026/12/08/u-s-finalizes-401-k-rule-allowing-crypto-in-retirement-plans-even-as-market-slides",
-   "published": "Tue, 08 Dec 2026 17:07:13 +0000",
+   "title": "Polymarket's $1 billion raise stalls as Kalshi widens lead and regulatory risks mount",
+   "link": "https://www.coindesk.com/business/2026/12/09/polymarket-s-usd1-billion-raise-stalls-as-kalshi-widens-lead-and-regulatory-risks-mount",
+   "published": "Wed, 09 Dec 2026 12:24:29 +0000",
    "query": ""
   },
   {
    "source": "coindesk",
-   "title": "Microsoft warns AI could crack encryption ahead of quantum computers, seeks new laws",
-   "link": "https://www.coindesk.com/markets/2026/12/08/microsoft-warns-ai-could-crack-encryption-ahead-of-quantum-computers-seeks-new-laws",
-   "published": "Tue, 08 Dec 2026 16:30:22 +0000",
+   "title": "With U.S. rate increase priced in, crypto markets brace for Fed\u2019s 2027 outlook",
+   "link": "https://www.coindesk.com/markets/2026/12/09/with-u-s-rate-increase-priced-in-crypto-markets-brace-for-fed-s-2027-outlook",
+   "published": "Wed, 09 Dec 2026 11:54:09 +0000",
    "query": ""
   },
   {
    "source": "coindesk",
-   "title": "U.S. SEC pushes framework for broker-dealers handling tokenized assets, non-security crypto",
-   "link": "https://www.coindesk.com/policy/2026/12/08/u-s-sec-proposes-framework-for-broker-dealers-handling-non-security-tokenized-assets",
-   "published": "Tue, 08 Dec 2026 15:52:56 +0000",
+   "title": "Bitcoin institutions unlikely to lead quantum-related coin freeze, says privacy expert",
+   "link": "https://www.coindesk.com/markets/2026/12/09/bitcoin-institutions-unlikely-to-lead-quantum-related-coin-freeze-says-privacy-expert",
+   "published": "Wed, 09 Dec 2026 11:09:22 +0000",
    "query": ""
   },
   {
    "source": "coindesk",
-   "title": "Beyond bitcoin: How Wall Street\u2019s biggest firms are shaping their crypto plans for 2027",
-   "link": "https://www.coindesk.com/business/2026/12/08/beyond-bitcoin-how-wall-street-s-biggest-firms-are-shaping-their-crypto-plans-for-2027",
-   "published": "Tue, 08 Dec 2026 15:30:25 +0000",
+   "title": "Bitcoin 'implied volatility' cools after a panic spike to 170%",
+   "link": "https://www.coindesk.com/markets/2026/12/09/bitcoin-implied-volatility-retreats-from-a-panic-spike-to-170",
+   "published": "Wed, 09 Dec 2026 10:21:15 +0000",
    "query": ""
   },
   {
    "source": "coindesk",
-   "title": "The crypto-Congress honeymoon is over. Next up in 2027: scrutiny",
-   "link": "https://www.coindesk.com/policy/2026/12/08/the-crypto-congress-honeymoon-is-over-next-up-in-2027-scrutiny",
-   "published": "Tue, 08 Dec 2026 14:21:33 +0000",
+   "title": "Fed is about to make a big mistake, experts say. Bitcoin tops $48,000",
+   "link": "https://www.coindesk.com/markets/2026/12/09/fed-is-about-to-make-a-big-mistake-experts-say-bitcoin-tops-usd48-000",
+   "published": "Wed, 09 Dec 2026 10:19:09 +0000",
    "query": ""
   },
   {
    "source": "coindesk",
-   "title": "Tether plans to bring stablecoins and tokenized gold deeper into DeFi with Ethena investment",
-   "link": "https://www.coindesk.com/business/2026/12/08/tether-plans-to-bring-stablecoins-and-tokenized-gold-deeper-into-defi-with-ethena-investment",
-   "published": "Tue, 08 Dec 2026 13:56:53 +0000",
+   "title": "XRP Ledger catches a flaw that could have charged borrowers twice before lending launch",
+   "link": "https://www.coindesk.com/tech/2026/12/09/xrp-ledger-catches-a-flaw-that-could-have-charged-borrowers-twice-before-lending-launch",
+   "published": "Wed, 09 Dec 2026 08:07:41 +0000",
    "query": ""
   },
   {
    "source": "coindesk",
-   "title": "EU policy makers propose ban on crypto exchange KuCoin in latest Russia sanctions",
-   "link": "https://www.coindesk.com/policy/2026/12/08/eu-policy-makers-propose-ban-on-crypto-exchange-kucoin-in-latest-russia-sanctions",
-   "published": "Tue, 08 Dec 2026 13:15:42 +0000",
+   "title": "Ethereum Foundation enters 'war mode' to protect network against quantum and AI attacks",
+   "link": "https://www.coindesk.com/tech/2026/12/09/ethereum-foundation-enters-war-mode-to-protect-network-against-quantum-and-ai-attacks",
+   "published": "Wed, 09 Dec 2026 07:22:00 +0000",
    "query": ""
   },
   {
    "source": "coindesk",
-   "title": "Inside Bitcoin developers' new plan to protect BTC if its signatures are broken",
-   "link": "https://www.coindesk.com/tech/2026/12/08/inside-bitcoin-developers-new-plan-to-protect-btc-if-its-signatures-are-broken",
-   "published": "Tue, 08 Dec 2026 12:49:16 +0000",
+   "title": "A 2009 miner moved 19,300 bitcoin, and not a single coin went to an exchange",
+   "link": "https://www.coindesk.com/markets/2026/12/09/a-2009-miner-moved-19-300-bitcoin-and-not-a-single-coin-went-to-an-exchange",
+   "published": "Wed, 09 Dec 2026 07:09:51 +0000",
    "query": ""
   },
   {
    "source": "coindesk",
-   "title": "Live updates: Bitcoin rises from lows as Anthropic bans Claude from working on cryptography break",
-   "link": "https://www.coindesk.com/tech/2026/12/08/live-updates-bitcoin-holding-near-usd47-000-as-quantum-upgrade-proposal-gets-debated",
-   "published": "Tue, 08 Dec 2026 12:44:07 +0000",
+   "title": "Senate military bill bans troops and spies from trading classified info on prediction markets, includes sports in definition",
+   "link": "https://www.coindesk.com/policy/2026/12/09/u-s-military-bill-bars-soldiers-from-using-classified-information-to-trade-on-prediction-markets-includes-sports-in-definition",
+   "published": "Wed, 09 Dec 2026 06:53:45 +0000",
+   "query": ""
+  },
+  {
+   "source": "cointelegraph",
+   "title": "AI anxiety and housing costs push young US adults toward speculation",
+   "link": "https://cointelegraph.com/news/ai-anxiety-prediction-markets-fueling-speculation-economy-delphi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "Wed, 09 Dec 2026 12:59:48 +0000",
+   "query": ""
+  },
+  {
+   "source": "cointelegraph",
+   "title": "Bitcoin\u2019s realized price fell for a month before crash to $40.8K",
+   "link": "https://cointelegraph.com/markets/bitcoins-realized-price-fell-month-before-crash?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "Wed, 09 Dec 2026 11:05:16 +0000",
+   "query": ""
+  },
+  {
+   "source": "cointelegraph",
+   "title": "Hyperliquid weekly fees hit record $39M as HYPE price falls",
+   "link": "https://cointelegraph.com/news/hyperliquid-fees-record-hype-price-decline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "Wed, 09 Dec 2026 10:51:03 +0000",
+   "query": ""
+  },
+  {
+   "source": "cointelegraph",
+   "title": "Cboe taps Ondo to explore US trading venue for tokenized stocks",
+   "link": "https://cointelegraph.com/news/cboe-ondo-mou-explore-us-tokenized-securities-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "Wed, 09 Dec 2026 10:01:29 +0000",
+   "query": ""
+  },
+  {
+   "source": "cointelegraph",
+   "title": "Ethereum Foundation declares \u2018war mode\u2019 to fast-track quantum security",
+   "link": "https://cointelegraph.com/news/ethereum-foundation-declares-post-quantum-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "Wed, 09 Dec 2026 08:56:39 +0000",
+   "query": ""
+  },
+  {
+   "source": "cointelegraph",
+   "title": "Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
+   "link": "https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "Wed, 09 Dec 2026 08:20:00 +0000",
+   "query": ""
+  },
+  {
+   "source": "cointelegraph",
+   "title": "Here\u2019s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "Wed, 09 Dec 2026 06:00:00 +0000",
+   "query": ""
+  },
+  {
+   "source": "cointelegraph",
+   "title": "Ethereum\u2019s post-quantum testnet hums along 18 hours after launch",
+   "link": "https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "Wed, 09 Dec 2026 05:44:07 +0000",
+   "query": ""
+  },
+  {
+   "source": "cointelegraph",
+   "title": "Megaport confirms 5 Latitude.sh servers breached amid crypto theft claims",
+   "link": "https://cointelegraph.com/news/megaport-confirms-5-latitudesh-servers-compromised-amid-crypto-theft-reports?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "Wed, 09 Dec 2026 03:20:41 +0000",
+   "query": ""
+  },
+  {
+   "source": "cointelegraph",
+   "title": "Anthropic restricts frontier AI models from code-breaking research",
+   "link": "https://cointelegraph.com/news/claudes-frontier-ai-models-now-restricted-from-code-breaking-research?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "Wed, 09 Dec 2026 01:27:31 +0000",
    "query": ""
   },
   {
@@ -192,86 +262,23 @@
   },
   {
    "source": "cointelegraph",
-   "title": "Here\u2019s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "Tue, 08 Dec 2026 22:34:51 +0000",
-   "query": ""
-  },
-  {
-   "source": "cointelegraph",
-   "title": "Nexo eyes two crypto exchange deals before year-end as funding tightens",
+   "title": "Nexo eyes 2 crypto exchange deals before year-end as funding tightens",
    "link": "https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "Tue, 08 Dec 2026 21:19:13 +0000",
    "query": ""
   },
   {
-   "source": "cointelegraph",
-   "title": "Tether plans stake in Ethena Labs to widen its DeFi reach",
-   "link": "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "Tue, 08 Dec 2026 19:36:24 +0000",
-   "query": ""
-  },
-  {
-   "source": "cointelegraph",
-   "title": "Crypto in 401(k)s gets new ground rules from US Labor Department",
-   "link": "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "Tue, 08 Dec 2026 18:14:25 +0000",
-   "query": ""
-  },
-  {
-   "source": "cointelegraph",
-   "title": "Bitcoin consolidates near $47K as traders await Fed\u2019s tone on rates",
-   "link": "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "Tue, 08 Dec 2026 17:01:59 +0000",
-   "query": ""
-  },
-  {
-   "source": "cointelegraph",
-   "title": "SEC proposes broker-dealer overhaul to bring crypto, securities under one roof",
-   "link": "https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "Tue, 08 Dec 2026 16:18:59 +0000",
-   "query": ""
-  },
-  {
-   "source": "cointelegraph",
-   "title": "Should Bitcoin honor old keys if quantum computers can forge signatures?",
-   "link": "https://cointelegraph.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "Tue, 08 Dec 2026 15:43:28 +0000",
-   "query": ""
-  },
-  {
-   "source": "cointelegraph",
-   "title": "Crypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi",
-   "link": "https://cointelegraph.com/news/crypto-hacks-nearly-triple-ai-hunt-security-flaws-immunefi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "Tue, 08 Dec 2026 15:29:27 +0000",
-   "query": ""
-  },
-  {
-   "source": "cointelegraph",
-   "title": "ECB sets May 2027 test for Pontes DLT platform as adoption reaches 34 firms",
-   "link": "https://cointelegraph.com/news/ecb-sets-may-2027-testing-campaign-pontes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "Tue, 08 Dec 2026 14:20:01 +0000",
-   "query": ""
-  },
-  {
-   "source": "cointelegraph",
-   "title": "Zcash poll sees near-unanimous support for quantum security measures",
-   "link": "https://cointelegraph.com/news/zcash-poll-near-unanimous-support-quantum-security-measures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "Tue, 08 Dec 2026 13:43:40 +0000",
-   "query": ""
-  },
-  {
-   "source": "cointelegraph",
-   "title": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
-   "link": "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "Tue, 08 Dec 2026 13:30:00 +0000",
+   "source": "cnbc_markets",
+   "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+   "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+   "published": "Wed, 09 Dec 2026 12:26:13 GMT",
    "query": ""
   },
   {
    "source": "cnbc_markets",
    "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
    "link": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
-   "published": "Tue, 08 Dec 2026 23:41:07 GMT",
+   "published": "Wed, 09 Dec 2026 02:19:47 GMT",
    "query": ""
   },
   {
@@ -345,15 +352,64 @@
    "query": ""
   },
   {
-   "source": "cnbc_markets",
-   "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
-   "link": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
-   "published": "Thu, 03 Dec 2026 16:13:18 GMT",
+   "source": "abc_au_business",
+   "title": "Josh Willie 'safe as leader' after stadium cost divide, Labor says",
+   "link": "https://www.abc.net.au/news/2026-12-09/tasmanians-believe-stadium-unaffordable-polling-shows/107478882",
+   "published": "Wed, 09 Dec 2026 06:55:48 +0000",
    "query": ""
   },
   {
    "source": "abc_au_business",
-   "title": "A Sydney cafe worker questioned her pay. She was then fired over text",
+   "title": "Cyber attack behind NAB online banking outage",
+   "link": "https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196",
+   "published": "Wed, 09 Dec 2026 06:44:35 +0000",
+   "query": ""
+  },
+  {
+   "source": "abc_au_business",
+   "title": "Australian company set to be named as preferred Whyalla steelworks buyer",
+   "link": "https://www.abc.net.au/news/2026-12-09/whyalla-steelworks-preferred-buyer-revealed/107447524",
+   "published": "Wed, 09 Dec 2026 06:44:06 +0000",
+   "query": ""
+  },
+  {
+   "source": "abc_au_business",
+   "title": "Woolworths CEO says cyber investigation in 'very early stages'",
+   "link": "https://www.abc.net.au/news/2026-12-09/woolworths-ceo-amanda-bardwell-fronts-media-on-cyber-incidents/107480740",
+   "published": "Wed, 09 Dec 2026 05:49:51 +0000",
+   "query": ""
+  },
+  {
+   "source": "abc_au_business",
+   "title": "Lawyer 'admits he misappropriated money' in missing deposits court case",
+   "link": "https://www.abc.net.au/news/2026-12-09/nsw-court-landmark-lawyer-ken-mark-neville-trust-funds/107480260",
+   "published": "Wed, 09 Dec 2026 05:22:30 +0000",
+   "query": ""
+  },
+  {
+   "source": "abc_au_business",
+   "title": "Australian smelter operations valued at 'nil' in bleak statement",
+   "link": "https://www.abc.net.au/news/2026-12-09/nyrstar-port-pirie-hobart-smelters-in-bleak-trafigura-report/107478450",
+   "published": "Wed, 09 Dec 2026 03:35:30 +0000",
+   "query": ""
+  },
+  {
+   "source": "abc_au_business",
+   "title": "Alan Jones trial shown dozens of explicit texts sent to alleged victim",
+   "link": "https://www.abc.net.au/news/2026-12-09/nsw-sydney-alan-jones-trial-shown-explicit-messages-/107478728",
+   "published": "Wed, 09 Dec 2026 02:51:12 +0000",
+   "query": ""
+  },
+  {
+   "source": "abc_au_business",
+   "title": "Canberra tower viewed as 'embarrassment' to be redeveloped",
+   "link": "https://www.abc.net.au/news/2026-12-09/telstra-tower-visitor-experience-plans-unveiled-/107478142",
+   "published": "Wed, 09 Dec 2026 02:05:26 +0000",
+   "query": ""
+  },
+  {
+   "source": "abc_au_business",
+   "title": "Cafe worker who asked for her correct pay got fired instead",
    "link": "https://www.abc.net.au/news/2026-12-09/sydney-bare-witness-migrant-cafe-worker-fired-after-querying-pay/107454792",
    "published": "Wed, 09 Dec 2026 00:41:02 +0000",
    "query": ""
@@ -377,62 +433,6 @@
    "title": "Tasmania's salmon industry granted emergency antibiotic permit",
    "link": "https://www.abc.net.au/news/2026-12-09/tas-florfenicol-approved-in-salmon-industry/107447618",
    "published": "Tue, 08 Dec 2026 22:30:11 +0000",
-   "query": ""
-  },
-  {
-   "source": "abc_au_business",
-   "title": "Frank Miller, comic writer of Batman and Daredevil, dies aged 69",
-   "link": "https://www.abc.net.au/news/2026-12-09/comic-book-icon-frank-miller-dies/107477778",
-   "published": "Tue, 08 Dec 2026 20:19:17 +0000",
-   "query": ""
-  },
-  {
-   "source": "abc_au_business",
-   "title": "Farmers and environmental groups raise concerns about Coalition's gas plan",
-   "link": "https://www.abc.net.au/news/2026-12-09/environment-and-farming-groups-raise-concerns-with-gas-policy/107442058",
-   "published": "Tue, 08 Dec 2026 19:46:16 +0000",
-   "query": ""
-  },
-  {
-   "source": "abc_au_business",
-   "title": "Shoppers 'feel very vulnerable' online after Woolworths hack",
-   "link": "https://www.abc.net.au/news/2026-12-09/woolworths-cyber-incident-online-shopping/107477270",
-   "published": "Tue, 08 Dec 2026 19:45:45 +0000",
-   "query": ""
-  },
-  {
-   "source": "abc_au_business",
-   "title": "Scepticism remains over no-parking strategy for Hobart ferry expansion",
-   "link": "https://www.abc.net.au/news/2026-12-09/river-derwent-ferry-expansion-parking-sandy-bay-lindisfarne/107474238",
-   "published": "Tue, 08 Dec 2026 18:26:10 +0000",
-   "query": ""
-  },
-  {
-   "source": "abc_au_business",
-   "title": "Time to strip juice of 'health halo', experts say amid new dietary guidelines",
-   "link": "https://www.abc.net.au/news/2026-12-09/fruit-juice-industry-to-fight-new-diet-advice/107460850",
-   "published": "Tue, 08 Dec 2026 18:00:00 +0000",
-   "query": ""
-  },
-  {
-   "source": "abc_au_business",
-   "title": "Mortgage stress rising as research reveals huge daily cost of rate rises",
-   "link": "https://www.abc.net.au/news/2026-12-09/rate-rises-cost-68m-a-day/107476382",
-   "published": "Tue, 08 Dec 2026 18:00:00 +0000",
-   "query": ""
-  },
-  {
-   "source": "abc_au_business",
-   "title": "Woolworths to refund online orders as company scrambles to respond to hack",
-   "link": "https://www.abc.net.au/news/2026-12-09/woolworths-outage-continues-online-orders-refunded-after-hack/107477406",
-   "published": "Tue, 08 Dec 2026 17:11:23 +0000",
-   "query": ""
-  },
-  {
-   "source": "abc_au_business",
-   "title": "Executive overseeing Western Sydney air traffic control to depart agency",
-   "link": "https://www.abc.net.au/news/2026-12-08/airservices-australia-executive-peter-curran-to-depart-agency/107476120",
-   "published": "Tue, 08 Dec 2026 08:52:51 +0000",
    "query": ""
   },
   {
@@ -521,9 +521,23 @@
   },
   {
    "source": "gnews:WTC.AX",
+   "title": "WiseTech Global (ASX:WTC) Founder Richard White\u2019s Share Collars Explained: Hedging, Borrowing or Cashing Out? - Kalkine",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORGQ0dmNlM2hoc2xlOGU1cjlmRm5VREF1Vld6T3F4eHNZTjdWYkNIQXg4eUdONXEtdzA3a00tWlpEMGtQX29zbG1kb0NDRm5Nekh4dUNBb3k2Z3hTejRLemxsVEx6c1l3WFloTklHb2U4TmJ3TVhvZmtzWXkzdmIwRkJPU2gweVdIWUNPUGl0N2FIWjFmam5Ra0MtazBLdEdHYy13cklxQ1lfMzhEb1JxTE1QcC1IcVlJeXEtbTVvaFZiVTJGR281YXd3MmhmRUs3VEdFbHpsa3k?oc=5",
+   "published": "Wed, 09 Dec 2026 05:53:00 GMT",
+   "query": "WTC ASX shares"
+  },
+  {
+   "source": "gnews:WTC.AX",
    "title": "WiseTech shares tumble 10% as founder\u2019s $970 million financing deal rattles investors - Yahoo Finance Australia",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZDU4Q1FhMVNmTi1pV3VHY0RCWW5uQTl4UUgyWDFFVUhlNzRqTkhSMWwzV1BQakdja1hhM21TYWQ3Nmk5ZkpmdktJSUxWOEZST0IxUjlKRkVLT3JxeHdoQm5vMVYxRDUtbVBUVUtlMWZEVFZjMUdsc0pBdkt0aTZoYVBUbVhoamhfaWc?oc=5",
    "published": "Mon, 07 Dec 2026 23:40:00 GMT",
+   "query": "WTC ASX shares"
+  },
+  {
+   "source": "gnews:WTC.AX",
+   "title": "CITIWARRANTS 23.13 WTC 28-FEB-36 INSTAL MINI (ASX:WTCJOF) - intelligentinvestor.com.au",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdHd3LXpuVEN5a25UNlJFQVhOM0VHQ0VnZ2dBOEtzTEZKX1pycU9xM21kODlwVl9scm5ySEp4dU13Y0g5Z25zQ3pVX003dWI4YXlWWklMVGJ0NUFwMFV3QWZuZWlVTEMwMFpCNlk4YmRWYjRHWnMtWFN1SklNUERPRGpkMXBHWC0zY2R5S0FUU0l2bWFSSGZJeDJwVHI3OV9NZ2c?oc=5",
+   "published": "Tue, 08 Dec 2026 19:52:31 GMT",
    "query": "WTC ASX shares"
   },
   {
@@ -535,9 +549,9 @@
   },
   {
    "source": "gnews:WTC.AX",
-   "title": "How WiseTech Global (ASX:WTC) Founder Richard White\u2019s Share Collar Raises Cash - Kalkine",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPY2tKQndrN2FTRFp5U19XdjNwdXV1QVJyQTg0LTlpOWdtZG9fdFFxVGZibGxETm1Xc2JHaklXSjVyd1Z6TUh3RXNMaXZ1YnhaNHBOWWJpVDROeEFWNUV4N3lMbkVoQUpzVTRyNTVZUnBWd25iODBNZnR3T0I3cDl6SlZ5YVQxbU1QdUVBM2FUWVNaWEM4RmJkajQ1QkhEM0FjMkJRMWY3c0RNaWlQRklLeUcwNA?oc=5",
-   "published": "Tue, 08 Dec 2026 08:30:00 GMT",
+   "title": "Why are WiseTech Global shares plunging more than 7%? - The Motley Fool Australia",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZzA4ODQxS3BQbU05UENMMG5OZUxpbnNlM09kSlA1Y2RpQ0o1NjRKWGlTVWNKYWVNV2R5bGRtWW4wVUxBUkNKSHhuVzBwczgydDhjVGxfcGs0UW5nYXViX1hKSW4tR0UxWTFPZUtOZERWcHFOSUw3azZTU3dvZDFQazNJbVlWZE5KMUItdXpDM20?oc=5",
+   "published": "Tue, 08 Dec 2026 00:34:04 GMT",
    "query": "WTC ASX shares"
   },
   {
@@ -548,38 +562,38 @@
    "query": "WTC ASX shares"
   },
   {
-   "source": "gnews:WTC.AX",
-   "title": "Why are WiseTech Global shares plunging more than 7%? - The Motley Fool Australia",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZzA4ODQxS3BQbU05UENMMG5OZUxpbnNlM09kSlA1Y2RpQ0o1NjRKWGlTVWNKYWVNV2R5bGRtWW4wVUxBUkNKSHhuVzBwczgydDhjVGxfcGs0UW5nYXViX1hKSW4tR0UxWTFPZUtOZERWcHFOSUw3azZTU3dvZDFQazNJbVlWZE5KMUItdXpDM20?oc=5",
-   "published": "Tue, 08 Dec 2026 00:34:04 GMT",
-   "query": "WTC ASX shares"
-  },
-  {
-   "source": "gnews:WTC.AX",
-   "title": "ASX tech leader still undervalued after shares surge - Morningstar Australia",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQY3JyT084RlNWd1VDMDNDd0JrUlZjRy04MHgweE53dnd3Z2ZvRDZ5dm92LXNtdWFDcDVYOUtDZXoxWklnZnM4cVdFOE0xdDRiR2d3TTBPV2xJMzF4TnFLQlhBaG83SmUyamNPTEoxQmJHVlF2Mmc4WDdKa1JsRUU1U2txT2c5Vm5ZZ1NhV2xjXzlZOWh5?oc=5",
-   "published": "Mon, 30 Nov 2026 06:00:37 GMT",
-   "query": "WTC ASX shares"
-  },
-  {
    "source": "gnews:COST",
-   "title": "Space Exploration Technologies Corp. (SPCX) stock price, news, quote and history - Yahoo Finance Australia",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE84VHQ1emRXRHZ5MWQ2UHNiaFluQnNNZ3dKWENkYmM2d1I5dTZYc1VLQ2hPX2JXbG9SSGdXcjBzYW9BejA3Y2cxV0Y0d3JoRWhVaVE?oc=5",
-   "published": "Tue, 08 Dec 2026 16:18:30 GMT",
+   "title": "CoreWeave, Inc. (CRWV) stock price, news, quote and history - Yahoo Finance Australia",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xNjVKTzdsaUZIQXZ5dGRKTnBkM3QzVkVab0FXRTJ4SnB1QVhLT1FJRW9raF9RM2NETjJnTmNQRHRSZkV4YmdHclc0Z0NSclg0enc?oc=5",
+   "published": "Wed, 09 Dec 2026 11:11:43 GMT",
    "query": "COST stock"
   },
   {
    "source": "gnews:COST",
-   "title": "US Stock Market Today: Dow Jones and Nasdaq Struggle to Rebound Ahead of Crucial Fed Rate Decision - Stocks Down Under",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAyZmVoa1dNTjFFYjVOX19EeGxseHEwdmhJQy1XZ29WNWNzTUJmdklraEVPcThKLW5wSWp0VWk5a2YzakYxa2FTcDVkaFFfTXhKQV95cHVkM19WdWVXUUE1VDlWNTZCUUExNHg0dzdwbWFNOEJNSVkybnhLbFE2Zw?oc=5",
-   "published": "Tue, 08 Dec 2026 18:18:35 GMT",
+   "title": "Five rate hikes priced in as investors eye growth stocks in 2027 - InvestorDaily",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaGo2UGdZR0wtbHV2ZHpINVVPMzA0MnItcktCcEJtT3BGSGpJdFBJc3BZY1MyTGJUQzBHSmM2c3RCWlpoWkExQUJvbFlDTWh4MDR3ZDZESEEwYy1lYUZLbzY0NlpVSnJuM2twbjJTd21KQW14ZXppV1FkQ3lLMGFPMWYtMTJ2Y1RNOUFzOGRfdHhaU1lCYjBCMl93SGR3Tmc?oc=5",
+   "published": "Wed, 09 Dec 2026 07:45:10 GMT",
    "query": "COST stock"
   },
   {
    "source": "gnews:COST",
-   "title": "Oracle Stock Has a Massive $300 Price-Target Spread. Why It\u2019s AI\u2019s Biggest Battleground. - Barron's",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE12UFRxcHVmSFQ3WWRrc1dHOUF2U2w2WU5MeUVIZjZwazZlTWd4TE5lLWtQTGV5RFpiUzJDMFprMHpjd0pJY2pnRloxajREUzRrbTVUamxQMEQ5X1luN1I2THJkWS1mdURXWUNpYVltcWIwRmZE?oc=5",
-   "published": "Tue, 08 Dec 2026 20:58:00 GMT",
+   "title": "Prediction: This Will Be Alphabet's Stock Price at the End of 2027 - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdUtKOTZIX3JscjhtMkg1Y0EySWlIczJZcXZ1aTVma3MyODVPcTlORTdibHktY1E3STZSVnZ6cG5SSXk0ZTRYRnNjMzJXcjN0MXllOEswS19SdDhGU2pxbzBGZ29sWGdmdzJXeDc0enhjZEl3WmJoNDBiOUVLUjNOTE9GcjZfOUo4OHdmSkZMZ2lzemU4TnR6V1NsWEt5Zl83Y3dhNThmMmpaTlRq?oc=5",
+   "published": "Wed, 09 Dec 2026 10:14:01 GMT",
+   "query": "COST stock"
+  },
+  {
+   "source": "gnews:COST",
+   "title": "Circle Internet Group (CRCL) stock price, news, quote and history - Yahoo Finance Australia",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1XemI3SmhwWWFrTU5NRkpmelpRUURMT2JLUkxrN1JkM0h0ZnhJa0pUeVpaNGhTaWszeWdSdzVKZ2RBTUhyWFhWVEJ0SDJncU1FaFE?oc=5",
+   "published": "Wed, 09 Dec 2026 04:12:22 GMT",
+   "query": "COST stock"
+  },
+  {
+   "source": "gnews:COST",
+   "title": "Tesla (NASDAQ:TSLA) Stock Falls Again as US$268 Price Target and China Sales Slump Rattle Investors - Stocks Down Under",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUlZBRlprWnMzM05EdEF1RFVIQzhWZEVoeVRPZHdsN29oRVpXcEgyMVNqUllXNjZELWNaTy00RUplOXZMRXF6cmRZOEx6NHpuT3lOcGh3OGczd2lmWXFVck1KdjFwdXRzUkxnMXNLNDdEd1NleWhJUV95UjhLRFg4aA?oc=5",
+   "published": "Tue, 08 Dec 2026 19:31:08 GMT",
    "query": "COST stock"
   },
   {
@@ -587,20 +601,6 @@
    "title": "Costco Stock Could Reach This Price by December 2027. But That's Not the Whole Story. - Nasdaq",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNDNuN1lCLVNGYjA2WlZCR2RUMTVfX2VsTE5xZTZBeGlRVkZFY1hQSGVYRUFHaEdQZFo3T2p4aXhQMEFjaXk5UzRvaTZxVDdtcE93U1d0WjFHbDhMeEZxRS1XMmJlb2VVYkdhVnl4QWdCWDRsRGVOQ1NXU2lHc0d2OWNrSi14X1BESWZPc2RpS1NhbjNMS0NmRllnWmtRenM?oc=5",
    "published": "Sun, 06 Dec 2026 21:05:00 GMT",
-   "query": "COST stock"
-  },
-  {
-   "source": "gnews:COST",
-   "title": "Oil-Dri stock jumps on revenue growth despite cost headwinds By Investing.com - Investing.com Australia",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcUIwV3VYMklpS1lHeGM3bHBHV2F2NHdLNTEybTE2UTQ2d0hKY045dzNqcWtFSTB3YWluUWFEMFBUVFROUkIzSjdIWHhnaVNyRkUxWEVtQmlZRTF3c3JRNWNFa0NLcmJsd3pQREVfQTMyT3RscDFvbmRucExXNGdpYkRuSUxiMUlEVWlZWDhzRjBZZ1FpVWx0eE1kTlBFYXo3ZUFhMUd1MkExNDYydFBlWDhrX0tUUQ?oc=5",
-   "published": "Mon, 07 Dec 2026 21:35:53 GMT",
-   "query": "COST stock"
-  },
-  {
-   "source": "gnews:COST",
-   "title": "Want to Buy Costco (COST) Stock? Maybe Wait Until January - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZTBWTnRJX1V4U3l6aTZrRWJEQWFPeGttQUc4M0xkdm53M0ltSGwtSlA4bTJvZDNrTmpqM0pRbWlFRUtxaEV4MTNyay1GSXI1OVdsNlh2dlBZdU8zTDZKWVh6cTZhWjZsVzJVYVRGT2FqWWZjTlhoajZGbnMtMXdtVUZkN3ZiMlJka2p6YjQydDg1T3NZdnc?oc=5",
-   "published": "Tue, 08 Dec 2026 20:31:34 GMT",
    "query": "COST stock"
   },
   {
@@ -612,9 +612,9 @@
   },
   {
    "source": "gnews:CSL.AX",
-   "title": "CSL Limited Buys Back 82,629 Shares on 8 December 2026 Under $1.15 Billion Programme - Kalkine",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVW9vTjF6WmhIZlF4TmlHWkFzQjF3ODd3dDAtZE1rQ0FLNkhiR29wc1FLTUphUGlZRUpLRzBTcTQ0UHpWTXF3SFBtOHROaksxTUxqNVREckY5QTgydThsQXpDVmpVS2NJdC1jZVR5TF9ZTkdEaDJLcWJ4RnJOZmZnZGg1UWRzbklxRy1wd3dPajJNZTYzazlhdWx6UjZPZ2Q4Y01wTjJOeUpVaDBhc2p4cUJaUkVyTUo4VmkwY2RqLWE?oc=5",
-   "published": "Tue, 08 Dec 2026 23:15:02 GMT",
+   "title": "What Does a Reset Year Mean for CSL (ASX:CSL)? - Kalkine",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY1pHTUp1RTNneW0wUzBDMHdVWFVVUWhlODd0eWV3TDhNUXlCeHFpX0REN1VHaWJnbWtmTF9aaWZYdVBYRHQ1eUtfR0JUYnI2cS1iNHV4a2JWd2VXQ19rV05aZEhuaHkyREYzUV9LOTlCVVItWWc0aHNGamF6M21sM3AxdFhoRGVV?oc=5",
+   "published": "Wed, 09 Dec 2026 09:21:00 GMT",
    "query": "CSL ASX shares"
   },
   {
@@ -626,9 +626,9 @@
   },
   {
    "source": "gnews:CSL.AX",
-   "title": "CSL Shares Today\u2019s ASX 200 Laggard: Here\u2019s Why - TheBull.com.au",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0yYlgyaTBEU3dXXzQybzZ5NkN1bTVmWEFDNHp4dm9Wb3d6Yi15LWZyNVVLOFZpOV92dVpiYU1iWWxuNnc1ZUxJdXpNelNYZGM3cGsxdmxnN01VdndqTEJsRDRDbUZDQ05YVW12R19YYmdFWjhOVDBrcjRZRVo?oc=5",
-   "published": "Thu, 03 Dec 2026 08:33:45 GMT",
+   "title": "CSL Shares Reclaim A$200 As Support Steps In - TheBull.com.au",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB2NEFaYUtZRUxBUW9nc0F0Umd4T19yaVdwY1RJaC1aZVN1aE9BV1ktSUFBX05vaElqYWU1M2FRMVF4VmdqSzBxcEFOY1BmWW9LQUlrNVlVODhFeHpCaGFYTFRTdTFFU0UzRDdqU2E3dmR6ZHg2a3FZOEU0aFc?oc=5",
+   "published": "Mon, 07 Dec 2026 18:48:43 GMT",
    "query": "CSL ASX shares"
   },
   {
@@ -640,9 +640,9 @@
   },
   {
    "source": "gnews:CSL.AX",
-   "title": "CITIWARRANTS 126.9641 CSL MINI LONG (ASX:CSLKOF) - www.intelligentinvestor.com.au",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcDg3TXpTaFVaVll5OWZVUV9iMWE2eHpZSklNcXJ1bDYzUUd6OGl6U3NWTUNQajU3UDBZMkhqdU9YMG9UVkZDRVA3V2p1YjlpZF90bVBjWmtMWmNieWcxa0lWc3lWY3dfUGFla3BFR2dkVUI4MmtUWWhSYTZIMnpsMG1wTjF2TTlzM3ZQdDBrMTM3RFZ4MUE?oc=5",
-   "published": "Fri, 04 Dec 2026 13:49:35 GMT",
+   "title": "Australia\u2019s largest medical company dives $7.4 billion amid emerging competition - News24",
+   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPR2Z1NHFVbjYyNktIeXJUUXZHVzBHd2J0aEREaFRKMmZ2N2FLUy1ORGNaVGRUbVN3eV9JSDM1WjRTV1A4OVZMVkxmcXk1RDNuOGpDU3ZrdVpHX2VseFJyRmdhYUlPX2lEemd2dmRzUlV1aWFaMWVDTmQ2UVJPMkZub3FGYjd6XzdvMFVZbVRYYzVuR3dkWWwwbUpGM0RqQ1FWVll6YVp4cTFMWV95MG9ja0xsZ0UweEduT3EzOFU3WTdFUGJ3TzZYbUlNVURIcDNWb2xNZTFUejVMTzFxOXpnRUdhMVNUNVMwWWZ5YmRPNEp2eXdyTTVmNG9DbEtsR0JnSUFpclRtU3dMX0tSd043MWlrNlpYc0hkQW5saXpKbDNVd9IBpwJBVV95cUxQOWRjdTJMdU5xSk9rY1dkTnhSemFUWmRaNm9wS1lWakNGcHd5dDlqWENhYUItMTltZVRRREduY1hsTHRuUU5meVpubnpvZkF1WDNnSWZ4dGR4S0FFdFdGRlBvYVB4alljdkNYLXl3T0F1bkJFUkgzM0J3bm41YVRmVTdqU1ZabEpXT05CWGpHZmJLQkhRRVh2eXpnb0FJR2doWVhISVlPQzFXbGNITFhxZWg3dlpQUllTRWlwdDEwRlR0Vl90UTd5c2lHUjZJcGZMQU5oeEJ4N1UwM0dyOW13TEtvRGI0Q3c3ZGRIbjlmUGdzLW5fVXJyX2d5X0VIRmppdEpIb25HYWJMekU0RkFwbV9UVGZFeVFlX0FpMktoQklacU4tb0xj?oc=5",
+   "published": "Thu, 03 Dec 2026 05:11:16 GMT",
    "query": "CSL ASX shares"
   },
   {
@@ -654,6 +654,13 @@
   },
   {
    "source": "gnews:AAPL",
+   "title": "Here Is Why UBS Expects Apple Stock Price to Fall in 2027 - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTHB6NDdWNS1Ibmk5aVNJUXpESnFDSTQwdW1iZE00XzNXcmFaMlFPWGVYM3pDNWpOZy12cmVVUXEzNzlRaG1ONFkxTUtzTG81TXlkVzVuQ3dXZVZJUTJfNkxyQm11djVUbVlIYUFfRGdHZjZJZi1xc1Vhc2ctVEc4cTIwY2EtYl83MEl2VzJ30gGTAUFVX3lxTE5FWk5RT1dNU0wxTkVkWVFQaE1USzN2VlRPRF9jTFN1N1hWVHdKNVBlSUJhRTNYZWJDUzFDMTVERlZKa0dTN1BaeHJkTXNzdFdTdDEyajlNb3dUZ0NzUHpUbXdBWHNxb1NRbU5qQkNNcGdudXlYTUc5RkdYLS03Zl9WSGpSQVpqZVItWEJlS0hmd2huNA?oc=5",
+   "published": "Wed, 09 Dec 2026 07:01:17 GMT",
+   "query": "AAPL stock"
+  },
+  {
+   "source": "gnews:AAPL",
    "title": "Apple (NASDAQ:AAPL) Stock: OpenAI Trade Secrets Fight Grows as Shares Ease Back - Kalkine",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZHYyeDlaSXJxVTdlaVZIQ05ER3B2MkdfZzdQV0prd2pMTk1tczRLYnlZakc3Y01lRDV1eUY4TVNGWjU0cFo5RWhaU1BROVpyQnZKSVh2S1BybU9ONE5ER3pGY0hDaG51azNycXpZZTJsU3A4WklXdWhTVDhKZVFmZEJZb1ZsR1hBd29ScUNtZUd4N1FpNDVTY1Jlckh6V3ltTDVzSmlLN1FBbmpBVDVzdzdMdnc?oc=5",
    "published": "Thu, 03 Dec 2026 19:19:00 GMT",
@@ -661,37 +668,30 @@
   },
   {
    "source": "gnews:AAPL",
-   "title": "Do Options Traders Know Something About Apple Stock We Don't? - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcnlDZm5lTDUzSmRqbS1lXzZOZGFYbFNvZmdtY2REaWM2cmlVakpUUTk5UTdJYkZ5WVNwazZyX0dUWTg5MFdtZU5wTGRTdVlhQjUyajFJeGFpMVdXWHdtQlh2YWc1VXZFSVhwZGd0N2ZTcUltbUsyNjJwaFREb0lNX21qZW9lVTVnZHlYNHlpNjltMUhqdU9ISmROXzRVMnhkOE1CckdUYlJvWnZ3ZHB0bFJZQXljS1E?oc=5",
-   "published": "Tue, 08 Dec 2026 20:33:00 GMT",
+   "title": "How Much Is Apple Stock Up in 2026? AAPL and the Nasdaq-100 - Phemex",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE92M2pHQ1AxT1M2eVh2UE1WNnRnVE85enB2eDgzOUhwVGs2US1BelV5WExqNWczbFoxbXdBelNWM2tDRF85TWVNR3VpRjlTQ21mTHNZUmpSTQ?oc=5",
+   "published": "Wed, 09 Dec 2026 13:01:54 GMT",
    "query": "AAPL stock"
   },
   {
    "source": "gnews:AAPL",
-   "title": "Here Is Why UBS Expects Apple Stock Price to Fall in 2027 - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTHB6NDdWNS1Ibmk5aVNJUXpESnFDSTQwdW1iZE00XzNXcmFaMlFPWGVYM3pDNWpOZy12cmVVUXEzNzlRaG1ONFkxTUtzTG81TXlkVzVuQ3dXZVZJUTJfNkxyQm11djVUbVlIYUFfRGdHZjZJZi1xc1Vhc2ctVEc4cTIwY2EtYl83MEl2VzJ3?oc=5",
-   "published": "Tue, 08 Dec 2026 22:20:23 GMT",
+   "title": "How Much Upside Is Left In Apple Stock Now? - Trefis",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcUVJa3VraE9qZ2o5cGh3NXVpSkRwVm0xTF9VckFqX1p1Wlh0ZXBHdWdxZmRkYk9JanN5TzFhQXozOEJqZndHQmdidnhBbGZVTk44Z3hpckV5bWhPY0tzUmRqYmtSdGxTS19rX3FJTTdxS3g5N2NqMjNnNTNMQjR0anNvam1lRmpEZGFUOFJvNXdqMFpJYk5pVFMtOEhGQzRHYlFDZ2l3?oc=5",
+   "published": "Wed, 09 Dec 2026 11:05:21 GMT",
    "query": "AAPL stock"
   },
   {
    "source": "gnews:AAPL",
-   "title": "Apple(AAPL) Stock Price Today | Quotes & News - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxOMkMwOHZpSUZKdXIzdEVVMHpVeTNHLTNuRmkyYmh6bklOS1N5b1ROT29LVF9QQnh6eE1GelFnU05SdlQtdHNSeG01MEktZVlDZDdiN0FHRXVaMlB3MkxjSjNVLUh5V3F6UEYwWHM4QVg4TlFzLXk1YWJqYlJVdEczOFUyQm04UTdoNEh1MElsbGtDQW1Sb1l2R0dnNE9UaGxGQ1FPUGZhUkNZQzJVaFVYUG4wMDJOMVlmT2hYVENoZGlDLUxQSHNHQmlidFFqWlhDZUljb1lMZGhkRGFWRUZtZFlDd3ZxNFljaEVaRmFRX1lQUmQ4Zkh2RTEzbFotMDV2VXlkekZSV0I1TmYyM0ZGMDBHVGlBalZVNFB2anVWUEJOX1V6OVNIU1FpVkZ0XzIzVUQzQ0pQdkNEU1RiUDVkUkdpcHprVTRUU2podXhqdWZxc1AzTERwMlJwQjRrODhsZnh0SUV3WQ?oc=5",
-   "published": "Tue, 08 Dec 2026 20:23:00 GMT",
-   "query": "AAPL stock"
-  },
-  {
-   "source": "gnews:AAPL",
-   "title": "Apple Stock Moves Higher: What's Going On? - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQd2dGQ0RKejc3NTFKSjdPZWNINDNDam5Lek9JOG9ycnRlZ19GNC1HMWFGdHVRN0NYSzBiSFE5dnBlZGYtSkV2Y25seEZlNFNaMWIzZlJzTkVQLWdJOXp1bmRqUVdJbWVPa2prOTVBeXVCbm9qb1MyYzVHMGNvNjQ0ek1jSnRhZ2hTWl9zNDZ2dHV3ZFVsVlo1UUp3b25TWmtiUFE?oc=5",
+   "title": "Apple Stock Moves Higher: What's Going On? - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOa041Mk84NG1Zc1l5WWtWR3p5ZXFLUlBNNUtvLXRINHNvQll1djVNYzNyNGtITjRSVTNwQWx6cEZySGZtQ2VVcWtGMVZoZlBxZWJTVUJueWhiajd0SHY0NHNSclpIZTI2elNyTk9TU2kwVkV0VVVoUU5tY0FlcnIwX3d5d3hoNUxMRm83M3p2TTI0ZmEzcWxsTUVZbmVWZG9o?oc=5",
    "published": "Tue, 08 Dec 2026 19:14:56 GMT",
    "query": "AAPL stock"
   },
   {
    "source": "gnews:XLV",
    "title": "State Street Health Care Select Sector SPDR ETF - ETF Database",
-   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPUEZKVjFzclZVbDJ2RHZ4aGlOSHBLUUxpMlZqTGZHZ0Fxd1FaQi1ELU1lVVRmMDRPSC0wb0FFZ2hiU00yWjVNdm1jMmk4NVZJVG9uUEdPNzFINDdkTzBvcjdLNUlUMEZsbTJBQVl2VTdMS0FhOWthSGJHN0l1cnpBU2Z5cmhfOUhCSGJRX0NyNkhqaHluMGl5R0FsWldhRnkyVHRJcTJETGY4QXNhN21hRmJfMWdYSFdpdWZpUnA2TmRGSFVROThoLXBQZTYtaUlrV2Z5Z2JHamxuSzZSbVVKR2x1TGlfcnhyd01QLS1wSHpiaWljTDQxY1M3a2lOd3BXdU9CTzNweTc5YnY2eUplRi1hNkVZZWxxUVVtbmtR?oc=5",
-   "published": "Tue, 08 Dec 2026 19:23:33 GMT",
+   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxONXRLLVBDT2pUR2dGNlI3Y1NlZl9Ldlg5am9kZW9oWmpEYVdpbV9sYmcta2hMQ3NpcU16dEVsaG9zbjJQd0VlS0VMVFBSWFd1c1g3Q0pPN1ctUlhQejJYVkk2SlZWc2JVR2lHYVVYQk9kOXpyc3NGV3VjbGFHbVNrd0VxVUI5Wk1RQnBvUUNCU0NlZm1WRXB6dHhBYzJHLUUwUjFnUEtYY2h2OEFLckFLV205WXBlMUhGZUc1cTdZdGJmd2FaNHU5VUxFNlNtNU1qOG0tOF8wc0VSU290bFhCdEtoeGpINExKWG82NmlzNWFxNEdfLW91TFZqT2FMdU4zTkpmTkZsaU1YelBGU2JKM21WR3NXWmI0WmNiZnNB?oc=5",
+   "published": "Wed, 09 Dec 2026 02:50:55 GMT",
    "query": "XLV ETF"
   },
   {
@@ -724,30 +724,30 @@
   },
   {
    "source": "gnews:XLV",
-   "title": "January 2027 Options Now Available For Select Sector SPDR Trust - State Street Health Care Select Sector SPDR ETF (XLV) - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUEhSb2VFNzFnRlJTNmJ6SXphTjZTU0dLVE5tSElDcFp3S24xcDNIRS1qWU5SSWs3VDJsaDRGM2lfcWg0N0xYSFMwWGhvSUVVMHlPd2dWX2pUQ2M3N2ZQTzJneVlKRFdMN3A2VzRKQko0TGE3dFFvNDZDbWdSSWJTWkFxRklCN3JkWmhXdzBiNUxZTjhqbFJUb2lSMldzZko4QnJXYVk3aW8tamNqQ01FLWdhMGhFSVk?oc=5",
-   "published": "Thu, 03 Dec 2026 15:44:00 GMT",
+   "title": "Where Are Investors Parking Money Beyond Tech? - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObERfZG45Tm1wZ2pIWjc5emlZTWFkQnY2MGY0OHdZR1lDaUhBMFRCdzBaN29JblZmRmMxUWhJUFZRdFk0T1J5ZmFaem84VFRITjBkYktTeDBDMm53Y0JhMlpOQ29hRlozd1lhR1dZeTZmMVlCaU53d3ZXdXJ2V0F1V3RPLXJyOUZyVGF0NXQwNjBZZWRMcnV0eUNaYjNVc3BTR0Zz?oc=5",
+   "published": "Fri, 20 Nov 2026 08:00:00 GMT",
    "query": "XLV ETF"
+  },
+  {
+   "source": "gnews:ANZ.AX",
+   "title": "CITIWARRANTS 63.0868 ANZ MINI SHORT (ASX:ANZKOX) - www.intelligentinvestor.com.au",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNX2QtS3p1N0xhT1VuMnJTaVlKeWZCOHZMbFRoMTd3QlVubjc3cU1BeHRwZ0tEZGRCMVRBcWRXdm5zTFFVZDZoRk1VNzg1c2xVRV9fMXI2eHUzZTJkS0xxUGhLbmp5YUtlZTlSQU55VXU3U1pYYWR2VXoyNk5CWVU1dTFpVmZDVWlBYWxtaGVwMjB5OGlUT0E?oc=5",
+   "published": "Tue, 08 Dec 2026 17:08:01 GMT",
+   "query": "ANZ ASX shares"
+  },
+  {
+   "source": "gnews:ANZ.AX",
+   "title": "ANZ Group Holdings Limited (ASX:ANZ): How Does Its Regional Network Set It Apart? - Kalkine",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPS21TWDQzYWp4b3FlbDF3aHdQX1hOX0NLVk9BOEQyVHp4N25CenIwWHB5c0ZFMnpRb29TNGwxaEZIR3ppal9LMk52YklKSlZsTkd2Y1o4MDg3NloyMWxuR0VRMjh6ZmpBVVhmQVBGdUFkLUVlcWlmdVZ5Tk5iME9DUG52VUJCb1FSN1hSRTJKb01vREoydDlIeTBrYWJzaGNhMEFUV1g4RGp2eGZnQnFnRmpNY3o?oc=5",
+   "published": "Wed, 09 Dec 2026 04:40:00 GMT",
+   "query": "ANZ ASX shares"
   },
   {
    "source": "gnews:ANZ.AX",
    "title": "ANZ (ASX:ANZ): How Did Banks Move Despite a Weak Lead From Wall Street on RBA Day? - Kalkine",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT1pxcl9oQlNicVNxdWV5bEtEZkRNNkVtM29yLTVDcm1uck5abHA2WlM3eW95dEJ3TGMwN2c2LWpzdjNpRTRwY0JsSHRkbm9fMVpkRVM5SlVZNldGVXd3Zk9wRWtteDNXclBKcFg4LTljMk53RXZwSG1rTDNmNXBrQlZaWVc1M0h5MExsUE9OZ2JmTEpmTGZ1WEY0bDdXR2ZRb05sZXZISHRXQVpkeWJYcWJVblYwTjE2QVY4?oc=5",
    "published": "Tue, 08 Dec 2026 08:01:00 GMT",
-   "query": "ANZ ASX shares"
-  },
-  {
-   "source": "gnews:ANZ.AX",
-   "title": "CITIWARRANTS 56.8673 ANZ MINI SHORT (ASX:ANZKOT) - www.intelligentinvestor.com.au",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdERZZVVfMlpMT0xCWUlaeHJGSkdHbzVEcFNsRi1RX1RsWE1HakNzeFItY001aEQ3clhfQ1ZESTg0LWJkTHJnOTBnMlg2eGJJNzZoUk4zZGZXbUlhbXlYa25TSEdGTUZiQW5scVNsbTZVM3p2V2xpVW1OamZ0RzJZamZFM2x4dlRWdzJSSGx4SzJyUktDdFE?oc=5",
-   "published": "Tue, 08 Dec 2026 00:22:08 GMT",
-   "query": "ANZ ASX shares"
-  },
-  {
-   "source": "gnews:ANZ.AX",
-   "title": "ANZ Group (ASX:ANZ): How Did the Shares Move on Both Sides of the Tasman After APRA's Capital Easing? - Kalkine",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPc3F1UUZCNlQxNFJZdWdGV0NzcHB5MVQtS1JVSC1aSjVTb2xKR3huWkNFM3ZvNlFWTG1oV1EtTjM4QXpIWjI5QjZhRzVsRklKVlN6ckJ5NGhsLVd5VFpIWUp3aW5POVoyaGN6LWUySGR0dUNnRjhaeG8tdmRTZm9KR0tRc1N4ckd5Wmk5dEpWaS1nYVNXV1JTSng3M0lkR0h3ZE9PRTVwSXdKSHRJOEVxUWhKQlN0dXQ5TVN6LVBoT0JyZ1p1YTNVbEpmWXhPWHBjUEU0?oc=5",
-   "published": "Thu, 03 Dec 2026 09:48:00 GMT",
    "query": "ANZ ASX shares"
   },
   {
@@ -759,23 +759,30 @@
   },
   {
    "source": "gnews:ANZ.AX",
-   "title": "What Does ANZ Group Holdings (ASX:ANZ) Mean for Major Bank Watchers After Its FY26 Result? - Kalkine",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVmdrdUdNN29fSjA5X1RwU29Za0d4VmJfeDg3cm9SaXNONG00NXhFZkJ4OWJfV0FqVlROM0czY2dOeUhYNk5yazNJWnJwUmZvZnhTUDJHemdtU1JHY0xDWm5YX3pRUHBFTVVyejZJbjQ4dEFjRC00ZzBmWU1YMnFlZkJkckxQUWdDVEY3STRPMmp5U1JBWElHRC1Fd2RxczhFeGViR2Nqajl4UDBYcXdaVWFzZDJBTm5vdkYwV09KLVF1ZEU4em9yNzdGTQ?oc=5",
-   "published": "Mon, 07 Dec 2026 04:18:00 GMT",
+   "title": "CITIWARRANTS 46.7512 ANZ MINI SHORT EXPIRING (ASX:ANZKOZ) - www.intelligentinvestor.com.au",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbEFPTXNMdnJCTUsxenVMUDYzR1B2MjgyY0RkbmNZakxrcU1HaUdNcWJKaG9XZkJpWmZiakVkcXVGSktiaERwc0dNWS1fQkh0ZjRHRm9WUkZoSU9UZ1pxZUw4MHZTakFfbVhKbXFvV045bjBsWEhQSlpiRGNYNUVDYVRBU3pqM0N4cHdRZi15NGVuNy1qcVNjQXJ6LVR1bDNic3c?oc=5",
+   "published": "Mon, 07 Dec 2026 18:57:04 GMT",
    "query": "ANZ ASX shares"
   },
   {
    "source": "gnews:ANZ.AX",
-   "title": "CITIWARRANTS 46.7512 ANZ MINI SHORT EXPIRING (ASX:ANZKOZ) - intelligentinvestor.com.au",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbEFPTXNMdnJCTUsxenVMUDYzR1B2MjgyY0RkbmNZakxrcU1HaUdNcWJKaG9XZkJpWmZiakVkcXVGSktiaERwc0dNWS1fQkh0ZjRHRm9WUkZoSU9UZ1pxZUw4MHZTakFfbVhKbXFvV045bjBsWEhQSlpiRGNYNUVDYVRBU3pqM0N4cHdRZi15NGVuNy1qcVNjQXJ6LVR1bDNic3c?oc=5",
-   "published": "Mon, 07 Dec 2026 18:57:03 GMT",
+   "title": "CITIWARRANTS 21.8751 ANZ 25-OCT-35 INSTAL MINI (ASX:ANZJOC) - intelligentinvestor.com.au",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRWxZSE1vZjBvckp6TWgtazRWRTd0V1VqUTEya0xseng3SF82SlpEU3RITkhRZ0J3aE9xSnIzQ2htWGo5RFBxWC13ZzIzMEktcFQwOG9mZnlxRGJlUkFvSDFJUEpnMFRZaWxBZWFzS1hiNXR0STliWnVKb005N1U1b0FmUEktNmlBeFIyOUlrRm5JdTBmQWIzUjZPRUcwZWRIZldmSg?oc=5",
+   "published": "Sat, 05 Dec 2026 06:20:36 GMT",
    "query": "ANZ ASX shares"
   },
   {
    "source": "gnews:AMZN",
-   "title": "Amazon Stock Pops: What's Going On? - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWG4xZkk2eG9EbGlTNGNZc3hsOXNSMTg3MnRWMlVNeHBDMGRTWW9hMWdER2lhQVZCU2NsRHdmZ0lMdkNJV3VwQktFaGFQMFQyUEZaR0ZBbGhyNFd1LTc1ZkNqeFlUWmo0SzZmT3RrdnNzak4xajVFR0RtaVE4dnFNZlM2M0swMmtZb1BOVExka0hrV21YbVVn?oc=5",
-   "published": "Tue, 08 Dec 2026 17:11:35 GMT",
+   "title": "Why 1 Wall Street Analyst Sees Amazon as a Top Stock Pick With Over 40% Upside - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWk84MC15S2EwcTFiSGRlODEyaDZiX0V0VThNT2VBWE5XeEE5TjhTdmk3RTJ0VVVicC1wRTdpT1h4aUxMVHZ1VXpkM2UxMGdFRVJjOU42alRrc1lqaFlYUHRJSl9CZDRKWUFOaVBTQTkyQ2xaOEhYdXhVZXMtVjJqVlYwQUN5VWxQU2xYMjR0eVBJelVJMnJjM2JzZEROWnIw?oc=5",
+   "published": "Wed, 09 Dec 2026 11:10:00 GMT",
+   "query": "AMZN stock"
+  },
+  {
+   "source": "gnews:AMZN",
+   "title": "Amazon(AMZN) Stock Price Today | Quotes & News - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNYnQyZThYc3lrcTVkSTlmZE9YZG5WbVU0NWdyMXZ5YTZVSDNlaERCbG4xMmdteThuSmRRZng4Q3Q5R3NfQ2hmLW1Wb2ZUWjFXd3JLUkNXY3RtTG5YM1VsR3dwemlhYl9Ud1VGam1MczB3WlktcnBOSXRPM1k1OVpuV2l3MjhOWlk4UzVIUFFQQlFuTVNsc05DLThybXdtNHpXTU9hQjNRV0pxNDFlLUhQMmFrWlppUGxtTm5SaDJDM0NsNmM2SHdLXzh5bkVnQlpnX3l0c2tWeWIwVDRFUERuVDVsZUhPZ1JsdW5pc2FHZ2lKLVJYUnV6VGpXaVY4ZWZJckhOdzVqTEpMNDZRVnRiZFZmX25QREFaR1J0dk9NNV9RZmRKUHBMZmEzOGtmTjFPbE5Kd3hJalBBMkk?oc=5",
+   "published": "Tue, 08 Dec 2026 21:00:00 GMT",
    "query": "AMZN stock"
   },
   {
@@ -787,23 +794,16 @@
   },
   {
    "source": "gnews:AMZN",
-   "title": "Why Amazon Was Named Top Pick For 2027 Amid AI Debate - Investor's Business Daily",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVXFneVRYRnhHekFnMmJqWlhSOVAxaUFlVzBNUG55a1RUOTF1Wkl0V1hKWWlsZDZKZWw5TnUtYnE2YTdCRlo2X0s4ZjVKRlNQVmE1N3FHb3F3Qks1RFRJLXRrWVFGLURMcm4yNUFTT3FFNHY5eXJBTlZTU3VaZkVoVlFGa3k?oc=5",
-   "published": "Tue, 08 Dec 2026 13:00:00 GMT",
+   "title": "Amazon Stock Pops: What's Going On? - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWG4xZkk2eG9EbGlTNGNZc3hsOXNSMTg3MnRWMlVNeHBDMGRTWW9hMWdER2lhQVZCU2NsRHdmZ0lMdkNJV3VwQktFaGFQMFQyUEZaR0ZBbGhyNFd1LTc1ZkNqeFlUWmo0SzZmT3RrdnNzak4xajVFR0RtaVE4dnFNZlM2M0swMmtZb1BOVExka0hrV21YbVVn?oc=5",
+   "published": "Tue, 08 Dec 2026 17:11:35 GMT",
    "query": "AMZN stock"
   },
   {
    "source": "gnews:AMZN",
-   "title": "Amazon.com (AMZN), What Is Behind The Fresh Attention? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZnZlSnBVbXRtRHF0dDdmNWxCS1RCOHNnLTBKMXZCWXI5M3VCSVBSajk5S0ZOWjJqVTZ2TEkyV0FueGJGc2RIVkY2bUtKMy1jY0t1VlpyYTFXUEJoMHdSQk9GUU5NN1N5RjRJTU9OVFpleS1tMV9qVF94QlJGWkkxS1hGQks0VE5hbFZ5LXlFZi00WE0wMEhQYg?oc=5",
-   "published": "Tue, 08 Dec 2026 21:11:44 GMT",
-   "query": "AMZN stock"
-  },
-  {
-   "source": "gnews:AMZN",
-   "title": "Why Anthropic\u2019s IPO Hasn\u2019t Lifted Amazon Stock - Trefis",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaURqeVRBR1ViMUNpenk5Z0JqeVU4VGFuRjZ4MzBWTVJYb2pSYTlzdGNab1J3anJPYWNveEMzQ3k4YnNoT2xrUGlzQzhfdUxnNk9WREZiSmNzVmtUam5QcERmQU5xOWQ0M3M3b3pCSmlzY2s5MmxVU1BBZ1dRa3BTaWQwOTc4V0pwRURDN3hqWUw5T2s5QmRfZ0E2dExHcEUxSEw0bWdkXzdFeHM?oc=5",
-   "published": "Tue, 08 Dec 2026 13:19:09 GMT",
+   "title": "Amazon Stock (AMZN) Rises 1.6% After Stifel Starts Coverage (Dec 8) - Gotrade",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBaSVVPVm5VcXRrd1YyU2U3RXJ3eUZ1eEFrYnVETHU0ejY0T0dIa3V5VjluTHRXbG14eVZKc3g1NVJEclRxYmZxTVpiaDg1LVkwNVJVZG5nUTZselAyMGRWLWo5bk1XbldMUkpyUEJYZGl4UE9rZFMwYmVjdFpOMW8?oc=5",
+   "published": "Wed, 09 Dec 2026 03:00:00 GMT",
    "query": "AMZN stock"
   },
   {
@@ -812,6 +812,48 @@
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpemVOOTNqMjU5LXluNW1PakI2Q01ncWRhOGl3enJjQkVrRklTenpSOXg5cmFVWng3NFNoS0hrVk54ZlNQSWZPb0YzUlA5c2paU2J1LWRMaGN0d3FodHB0U0VOSVp5emxh?oc=5",
    "published": "Mon, 07 Dec 2026 14:32:43 GMT",
    "query": "AMZN stock"
+  },
+  {
+   "source": "gnews:META",
+   "title": "Meta Stock May Have Lost Its Muse Pop, but the AI Agent Hasn\u2019t Lost Momentum - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9IS2FfbUIwT0FxZjV1MkxHbDFTclh6c19DcXJEYTJCUVJ2a2I5Z0xDUkdZMmpuWjlwSlB6SzFwY0JYdDJsa0FDODJrWVhyVHVJUFV4aWdTZ2tOTkxGaGZmT0RPREU2ejBEZDI0Uw?oc=5",
+   "published": "Mon, 07 Dec 2026 14:53:00 GMT",
+   "query": "META stock"
+  },
+  {
+   "source": "gnews:META",
+   "title": "Meta Stock Price Prediction 2026-2030: Is Meta Stock a Buy, Hold, or Sell? - Mitrade",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRG5zcVhOUEltQUdFcGVKX3MtbE53eTVUdFNCd1VPQ2x1V0k2bXNXUUZyWnE5UWM0ZHZMRWhmb2xpdjVGeUtGNG5uLXBESEl3Y2ttZVJDX3Y2WWxPVkdNbjVHVDZJZmxZQVdxS1pZOW9XTHE1N0ZSVm9Zcm5tdEx2NWF3TGo1OXI2SlFrNVhn?oc=5",
+   "published": "Tue, 08 Dec 2026 15:58:58 GMT",
+   "query": "META stock"
+  },
+  {
+   "source": "gnews:META",
+   "title": "Meta Platforms(META) Stock Price Today | Quotes & News - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxNWlZ4R2pzX2RNdkcxclhleTJFdDVEaDVLUUl1QUJsVkZDOTJmN1daZWVKanFDZ1pKTmZSOXo2WXF5a0ktS3k5bVhLZTBUc3BqcG5fSUhqM0QtY1I1UV9QWmpyRU5RV0Uxcm95aWxhTFA5S3lDY1ptb0I3QzdEc0ZlUlFfZllOQ0Ezak5rWGhNVVJzUHVaZmw1N1lQTWxlSGJ5LTA3WTlWNUVEcFZNaVEtMXhKd0wzQzFHcHJ1VHZfeUdmZDN5ekFuZGFhX2h5Uno2dXFWWEIxMTgyMkVnWXBGWG9FcVdZQlVtNUVpdjVGTFBaVzdQZTFUSkNyZ1FBY0ZfaWJUZXBCU3k1ekt0WFlHSUJxb0VMNzc3U1JRQzhB?oc=5",
+   "published": "Tue, 08 Dec 2026 21:00:00 GMT",
+   "query": "META stock"
+  },
+  {
+   "source": "gnews:META",
+   "title": "Meta Platforms (NASDAQ:META) Stock: Shares Ease While a New Class C Stock Dividend and Q4 Revenue Outlook Draw Focus - Kalkine",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQS2FVbDlWWFItR2pPVHA0NUJYSENKeEVhZTdZeU0wcXpVcDRiZ3JiREpLOW5Jc1ZURE5lc1NUb21WZnpYQzVCa3VQZmZJdmZGb1FWUVpmcXNacDNWeHRqekppSUFFSU1ZTTVZYnN2bkRlSzdZUmh4VFQtQ1pLaS1fME1VRTdXUTBFeVlPcGt6SFROdGVBNTNBMTY4NVhtZFhvdVdNVjVXbjFYTWVSVjA0RFJ6VXlBdkQ4RFBGT18weC10YUtZYmpMX0JhUVJ0SEJCMGN0VTRrQ1BvSUF2azFGdy1tWWlIZw?oc=5",
+   "published": "Thu, 03 Dec 2026 19:21:00 GMT",
+   "query": "META stock"
+  },
+  {
+   "source": "gnews:META",
+   "title": "Why Meta stock is beating Apple, Amazon, and Google as investors rethink the AI trade - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQS21DMmRfTFpZTEZmNktyWm1Id0lKc3VOblQ0QUZYM2kzWnZ6d1h1NTdjWHktS0VWZFo3VUw2c01xeFNZck9qVi1oN0FEaVdSQUo3QWRuM1VJR1l2SWw3dklLdUQ0Z0NsMkhfTE1McVRfQXV0TzBvUnQxUW5OOVFscmc0d2NIWTlKY1hZdVhVN3JrN0xPb3lVVG43VW1sUkNLYXdmSk42SzF0UGF3WldYS3I5ejRVaHNhMjZoYlBuRm9CRGdjRmZiVzBWRHQ5dzBPVFM2bTdTcw?oc=5",
+   "published": "Tue, 08 Dec 2026 12:26:08 GMT",
+   "query": "META stock"
+  },
+  {
+   "source": "gnews:META",
+   "title": "Meta stock gains for second consecutive session: what is driving the surge? - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTTRFczNpMFhrSUtFcWlHMm5kMkhKdU5xZ1MtLWt6b19tUmFyUThkeWtjOG13TUIzLTR4amVFSmk3TF9pcFhoNHJrQlBMcndHbFpQd0FzeVhpUE1sakw4WE40S2FaaUtTQ2ZUQ3laaWR5Mlp4dmxucGpWQUtRbWpvVnh1Z0RUTFRUcXNHaFA2U2YybE1TMzFiUzFkQm9Gb2hKQ3hBR00xTEJkUDRvRURGU0tjNjNJdFRhcm9tVUcwaktzOHYzVnpROFJB?oc=5",
+   "published": "Tue, 08 Dec 2026 15:34:18 GMT",
+   "query": "META stock"
   },
   {
    "source": "gnews:XLF",
@@ -857,16 +899,37 @@
   },
   {
    "source": "gnews:XRO.AX",
-   "title": "Xero (ASX:XRO) Shares Advance With Melio Integration and Buyback in Focus - Kalkine",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTlFldkpkT3RuUGRQRlNYZDRKcHBEdzJVZTlua0VDSElrYm1ZSFZUTzh2OWtjbmVWX0tMalVRTE82YlBJak10WkhwUm93akdac3VUMFNPNEpNcjRTSUYwN1NtTDNMMWZtRWpDSmpzYllCTG52aHBObTZqTnB5TUt4LS1tdnZHaFJ2SzA5Zm53LV9MMFNtZktzYnZVcWQ1WXhaeGJRbHY0WE9CcktOaVE?oc=5",
-   "published": "Mon, 07 Dec 2026 04:17:00 GMT",
+   "title": "Xero Ltd (ASX:XRO): What Supports Its Position as Technology Stocks Rally? - Kalkine",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRDhwWUxDOExfZ2tQdmVqdzhOSG45SW51U2VtdkpEejhWa1dob0QyTTZhWmFEUldpSVZkNFk4R0hsMDk5czN6RDRJX1cydWRyOEUzdTFBZ3pjQ3Y5d3hQVmdmZWY5b2JhS3BhTTVhajdkYWo0cVE3QnpnamRGSXY4aUNWbVFtZm4xSFVHOXpMRW1kSkNNREx3aUl4Q3RhLXNYMUxrbEJlTGtUdVMz?oc=5",
+   "published": "Wed, 09 Dec 2026 12:07:00 GMT",
    "query": "XRO ASX shares"
   },
   {
    "source": "gnews:XRO.AX",
-   "title": "CITIWARRANTS 43.1287 XRO MINI LONG (ASX:XROKOA) - intelligentinvestor.com.au",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZDM0TnhzNlVxaDFlTC1xMkcxS2M5dUFzMDMxUF9VNmMwaUI4bzhzTENPcGZWRGlhYXFhYy1RaGtQWjRzZGQtNVZObUxyQWY1QUIycm9XMmZraEswU3FwMW1FM2dtaFJaN1B1eEliM3BTdVRVZlVqa0dJRFpwdzVmVnJpZzg5YlZLaFlfcm1sNk56eXVr?oc=5",
-   "published": "Mon, 07 Dec 2026 11:29:57 GMT",
+   "title": "CITIWARRANTS 151.2365 XRO MINI SHORT (ASX:XROKOQ) - intelligentinvestor.com.au",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWGx0RDZZUXBVaThaYjNId3JrVlJQaHU5dHZwMnExN1lrenExaXFVSTgtTjc2M1ZSUy00eGQ2cy1xNm1TMmYwZC1paG55LUFWMVhaQTI1R3hic1N3YTcxM2p5amVOaWx1QU5wVkVZS18wclRjZ0dyY2VleVRveVhWVWFuYlJFOTByLUdPX05pZ01rOEY0MVVr?oc=5",
+   "published": "Mon, 07 Dec 2026 21:50:04 GMT",
+   "query": "XRO ASX shares"
+  },
+  {
+   "source": "gnews:XRO.AX",
+   "title": "Xero and 2 other ASX shares tipped by brokers to climb up to 64% - The Motley Fool Australia",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZGRwVWF0RmVVZDhyQ0xkWE5hb29hZUFiSHJ6S2NJSEtUcGtqOE1CUnFZaE4zaFNnUXhTLUNQajN1RUd1V2FhVTYyOXVJbnpzbE0zOVlMQTk3VXBXRmJpNEV3M1JFUXZHUjBReGN4LWcwT1hreUZEOWtuMDV0M3F3STZ5SE9SR2lkRjZibXByV0tOa1hpYWZORzdqT3gxVjJS?oc=5",
+   "published": "Wed, 09 Dec 2026 03:31:25 GMT",
+   "query": "XRO ASX shares"
+  },
+  {
+   "source": "gnews:XRO.AX",
+   "title": "ASX Midday Sector Update: Tech Stocks Surge, Miners Fall - Yahoo Finance Australia",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQkEwT04wbjZlSzlTcGd6Z1FGRy0wZDB5OUNTOW9QdDZFMHc5UGk2QnJRazNJa3ZlWU1xV2d5NzkwSzMwMTVSZmRCWThnZUJoZzJGU0hrVTE2VUNIZm1OVlZNdWtSMXhwT1ZEVmRyclVPUGlBcUtPdzBYTjFYYWJwVFdUSEM?oc=5",
+   "published": "Wed, 09 Dec 2026 01:53:00 GMT",
+   "query": "XRO ASX shares"
+  },
+  {
+   "source": "gnews:XRO.AX",
+   "title": "Xero\u2019s (ASX:XRO) AUD 1 Billion Buyback Is Underway: How Fast Could It Shrink the Share Count? - Kalkine",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOR1pQalhQOWh5Zk05ZnROMWtEZFkzQm1td2lFcnpYQWZRcVZ6ZXo0QmN0d2pBbXg4WE5SeEMzSGhYVlVyUHE1LWNyMHJuZVpuX2lYSjRCWVRaQXd2NGRYVmNmQmtqb0tRNGNKQkMzS09jamdWaXltc2hJY0RSNW5ndnFPU1U2bkh6SlFicU1ISnJXcVNpaWp4a2NsMURpRklHaUl1UE1YbEhqQUplLVRzTVNPdm15S1dmcmN3bkhHQkdsVC1V?oc=5",
+   "published": "Wed, 09 Dec 2026 05:53:00 GMT",
    "query": "XRO ASX shares"
   },
   {
@@ -877,25 +940,18 @@
    "query": "XRO ASX shares"
   },
   {
-   "source": "gnews:XRO.AX",
-   "title": "Xero (ASX:XRO) Bought Back 85,617 Shares in a Day: How Fast Will Its A$1 Billion Program Shrink the Share Count? - Kalkine",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeWh4NTB6VGtBRncwXzBSOVEwaUdwa1B2ZGhzUUlYZ3piT2prVU5YekJ5Rmh3NWk4UnlUMHY2RnI5RG5CV3BlUFd2TElNcFJKcGxDY25rQ1FNV0NvcXR4b0E0M2FmdXFfaUdna2M1ZXQ1MkVYMmV0S0lzQ1pVeUtabWRIc0dhXzBQZDNyT3FqNlFpcTc3TUFFeVIyV3BJdlR0OVVmNmh4REJRMUgyaUU4ZWFKamJ3QnF0b0cyWFhqWGZ1SmZGRUVKYk4zY0RfdGtocU96WnE2dG11R3F1?oc=5",
-   "published": "Mon, 07 Dec 2026 11:18:00 GMT",
-   "query": "XRO ASX shares"
+   "source": "gnews:CBA.AX",
+   "title": "Australian Shares End Flat; Commonwealth Bank of Australia Appoints Group CFO - Yahoo Finance Australia",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQmdNM0JRV1BzSnVQSFFEVFp6V3VKdldOZVBYQ2JQaEVSeFI5OFdvaXNFYWxaUjQxY2RHSU1uUWtuR0FXcTYzWDY2anhSaktNaVY4cnVLNHNnUDNKcFFweVJ0R1JILXhBb2hkbVNseGJsQllTYXQ0V0ZUdXNEQXBKcmxQTjYzejVPdDc2LWRKU2JPZw?oc=5",
+   "published": "Wed, 09 Dec 2026 05:35:00 GMT",
+   "query": "CBA ASX shares"
   },
   {
-   "source": "gnews:XRO.AX",
-   "title": "Xero Shares Add 43% In Nine Weeks, As Bulls Eye A$80 Break - thebull.com.au",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNb09BRG9uWk5leVNVbVkyTDN0UXBXSFNWcGFQT2VMd3ktcmpBVlhfeVdQR0x2ODlfa0k0U0Q5LXAtbU83NFdTSnhIc2pqN2hGMUZfZnJESlBnUXY4TW5UT1VzWEFORU9ZVk53N2hBOGpmNjZtLV91M1NiallZMWRzUjV0NXBGem5pUU81RQ?oc=5",
-   "published": "Thu, 03 Dec 2026 18:19:24 GMT",
-   "query": "XRO ASX shares"
-  },
-  {
-   "source": "gnews:XRO.AX",
-   "title": "Is The Xero (ASX: XRO) Share Price Cheap After H1 FY 2027 Results? - A Rich Life",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMDBudktaV0ZMUUh5Y0FVVEhYdW5iNHFGZ3BNalZoQ29XWG5fT3VnVEd2cU9TVDZvcXZTRkQtM1E5Zml4dkVMU1haTXA3ZFBnY21udUFMbWtxVktXenVrdTNxa1U5Z05NcDVRSHZLVmRTRmhPaWU0cC1kaGpXa1ktZHo4SHFJcjN3dTNFQ2gwN0xoUQ?oc=5",
-   "published": "Mon, 16 Nov 2026 08:00:00 GMT",
-   "query": "XRO ASX shares"
+   "source": "gnews:CBA.AX",
+   "title": "Commonwealth Bank (ASX:CBA) Fell 1.8% on the Eve of the RBA: Why the Index Giant Can Move the ASX 200 - Kalkine",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaWRkOW9DU25SRC1ma3M1OVI1MFVvVkFRVzF2S0ZLVmFLQk5fMGtyZi04X04tUFRpNGxvYzdKWmJ5RmZfRmVnVnBId2RTY1VKdkRZLWJadU0yMUk3SEFoc0QtRE5wTmZiN2ZjWkNEM1V6SXpzSGZuclotdDZsOFd3WDZfY1hta3o1RDhUSzZmQ2hHQ2MxZnhST05US2g5T0RvMzZTMXJJVWRPVnRmX09mMG9ZSEFRN0V4WGJwaXdMb1BkY3RvdTFHVDZLVWxidw?oc=5",
+   "published": "Wed, 09 Dec 2026 05:53:00 GMT",
+   "query": "CBA ASX shares"
   },
   {
    "source": "gnews:CBA.AX",
@@ -906,9 +962,9 @@
   },
   {
    "source": "gnews:CBA.AX",
-   "title": "If I invest $10,000 in CBA shares, how much passive income will I receive in 2027? - The Motley Fool Australia",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZUpWMG5KWFJDWUZEVWlSWktUbUlmNkVZbzVzMHJoVXIybG1heVFJZ28wQ1NlZFplenpHbU5HNUZKUlo1ajdaaEJJT1JnUUQ0UFJsY1JRendjY2sxUUJ5ejJZR3QyclREd1pkZlNlZzhicFZqTEoyVUpHQXN3ZC1oUHVITktUYS01RnlIS2tNbndkLU15MktkRW1CcEd4ZklDWkJEcWwybkVsc1Z2VC1yRGZLM2tqYm8?oc=5",
-   "published": "Tue, 08 Dec 2026 19:30:00 GMT",
+   "title": "Pro Medicus, Qantas, CBA shares: Buy, hold, or sell? - The Motley Fool Australia",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYUxrRmtDeUhBQmRQNnltdVdwcjRXUEdmNUg1bXh2VHNIY3RmZ2VKRGZrdDRVRkdGT0paLUM3bkw1NTFPY3dzZDZfVWg5dUx5OUw2MU5JUFNsTlBwWW5JVjBTVWJpLVlkNEsyeGp2ZUdocmVtSTM3U0JPam1oUlFKV29tOEdsMm9wX3c?oc=5",
+   "published": "Wed, 09 Dec 2026 02:21:51 GMT",
    "query": "CBA ASX shares"
   },
   {
@@ -920,66 +976,10 @@
   },
   {
    "source": "gnews:CBA.AX",
-   "title": "Commonwealth Bank (ASX:CBA): How Did It Recover After Monday's Sell-Off on RBA Decision Day? - Kalkine",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTkJmY2p2dER2bGc5NnpSR0FEZTUxTFFyRm03QXktNWZGVUxXQmJoOHdEeGJyZ3JoZFZMVjhQdVlPajg0c2NycDVYMmVrZV9JLS1jSTZOeVV1YWx0bXpvMUs5ZFdPY0ZFNzNzWDhVQ09tZmMwWnY2MUJOREIwc01qczNPNkFSd1JhOExGQklCMndJUGlBUDhvUmpBQktuZ0RBeGJCU1JYbVlzWExqX2F4M1JMTWRZMk44MTI1S1k1X0ZpZw?oc=5",
-   "published": "Tue, 08 Dec 2026 09:02:53 GMT",
+   "title": "If I invest $10,000 in CBA shares, how much passive income will I receive in 2027? - The Motley Fool Australia",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZUpWMG5KWFJDWUZEVWlSWktUbUlmNkVZbzVzMHJoVXIybG1heVFJZ28wQ1NlZFplenpHbU5HNUZKUlo1ajdaaEJJT1JnUUQ0UFJsY1JRendjY2sxUUJ5ejJZR3QyclREd1pkZlNlZzhicFZqTEoyVUpHQXN3ZC1oUHVITktUYS01RnlIS2tNbndkLU15MktkRW1CcEd4ZklDWkJEcWwybkVsc1Z2VC1yRGZLM2tqYm8?oc=5",
+   "published": "Tue, 08 Dec 2026 19:30:00 GMT",
    "query": "CBA ASX shares"
-  },
-  {
-   "source": "gnews:CBA.AX",
-   "title": "CITIWARRANTS 108.4029 CBA 10-FEB-33 INSTAL MINI (ASX:CBAJOI) - www.intelligentinvestor.com.au",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdGVhSDBuNi1kMDJfc2FqMnhUb19fTnE0a0lUT01yTmx3eUJ2dkZudkJNQmJrNlRLUUNXQlkxVE5CemRKM0xvTVlyN1ZpbDRBdFR6YUdSRVZ4TjZ2cXNXVi1TcFhqSFVYUHVEN0dCVGlRY0ZWU3VOU3QwSjctVTBDVWtVdDQ4LWdFT19LYUZuUHpfYl9EOUVmdWk4T3NPY2JRenNqTXZR?oc=5",
-   "published": "Mon, 07 Dec 2026 12:52:44 GMT",
-   "query": "CBA ASX shares"
-  },
-  {
-   "source": "gnews:CBA.AX",
-   "title": "Commonwealth Bank (ASX:CBA): What Does the High Court Ruling Mean for Its Regulatory Position? - Kalkine",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeUFpU0FianJyUWZEbnNPWWdXNkw2VmtOZWRxVGtUMS1UVE1KUkQyY3lYYVU3VTduOTdxRGRMZy00UFJLd1dXbklRcVFJdFlhMFBmNXBid01rWmlxZDFLdHA2YlNRekZZU2RJczJWSXZkUzItWnh3YjBQYVRnb0tZUWRJNDZHcFdiaExPWXh3VUlxNVZ4TkpTb2gyZVJkald5Wmg5eFg3Uzl5LUVsNnFUTmVZQ2hIV1VXVjlyU3IwczFIQ1FWOUE?oc=5",
-   "published": "Tue, 08 Dec 2026 10:05:00 GMT",
-   "query": "CBA ASX shares"
-  },
-  {
-   "source": "gnews:META",
-   "title": "Meta Stock May Have Lost Its Muse Pop, but the AI Agent Hasn\u2019t Lost Momentum - Barron's",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9IS2FfbUIwT0FxZjV1MkxHbDFTclh6c19DcXJEYTJCUVJ2a2I5Z0xDUkdZMmpuWjlwSlB6SzFwY0JYdDJsa0FDODJrWVhyVHVJUFV4aWdTZ2tOTkxGaGZmT0RPREU2ejBEZDI0Uw?oc=5",
-   "published": "Mon, 07 Dec 2026 14:53:00 GMT",
-   "query": "META stock"
-  },
-  {
-   "source": "gnews:META",
-   "title": "Why Meta stock is beating Apple, Amazon, and Google as investors rethink the AI trade - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQS21DMmRfTFpZTEZmNktyWm1Id0lKc3VOblQ0QUZYM2kzWnZ6d1h1NTdjWHktS0VWZFo3VUw2c01xeFNZck9qVi1oN0FEaVdSQUo3QWRuM1VJR1l2SWw3dklLdUQ0Z0NsMkhfTE1McVRfQXV0TzBvUnQxUW5OOVFscmc0d2NIWTlKY1hZdVhVN3JrN0xPb3lVVG43VW1sUkNLYXdmSk42SzF0UGF3WldYS3I5ejRVaHNhMjZoYlBuRm9CRGdjRmZiVzBWRHQ5dzBPVFM2bTdTcw?oc=5",
-   "published": "Tue, 08 Dec 2026 12:26:08 GMT",
-   "query": "META stock"
-  },
-  {
-   "source": "gnews:META",
-   "title": "Meta Stock Price Prediction 2026-2030: Is Meta Stock a Buy, Hold, or Sell? - Mitrade",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRG5zcVhOUEltQUdFcGVKX3MtbE53eTVUdFNCd1VPQ2x1V0k2bXNXUUZyWnE5UWM0ZHZMRWhmb2xpdjVGeUtGNG5uLXBESEl3Y2ttZVJDX3Y2WWxPVkdNbjVHVDZJZmxZQVdxS1pZOW9XTHE1N0ZSVm9Zcm5tdEx2NWF3TGo1OXI2SlFrNVhn?oc=5",
-   "published": "Tue, 08 Dec 2026 15:58:58 GMT",
-   "query": "META stock"
-  },
-  {
-   "source": "gnews:META",
-   "title": "Meta stock gains for second consecutive session: what is driving the surge? - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTTRFczNpMFhrSUtFcWlHMm5kMkhKdU5xZ1MtLWt6b19tUmFyUThkeWtjOG13TUIzLTR4amVFSmk3TF9pcFhoNHJrQlBMcndHbFpQd0FzeVhpUE1sakw4WE40S2FaaUtTQ2ZUQ3laaWR5Mlp4dmxucGpWQUtRbWpvVnh1Z0RUTFRUcXNHaFA2U2YybE1TMzFiUzFkQm9Gb2hKQ3hBR00xTEJkUDRvRURGU0tjNjNJdFRhcm9tVUcwaktzOHYzVnpROFJB?oc=5",
-   "published": "Tue, 08 Dec 2026 15:34:18 GMT",
-   "query": "META stock"
-  },
-  {
-   "source": "gnews:META",
-   "title": "Buy, Sell, Or Hold Meta Stock At $650? - Trefis",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbzZ5UXdkeGY4amgxZDNZakcxY0pOOW1PX2N3ZFZMekdJdUxGY0NkdUVMdlJUZWM2aUszTTBMZzJWZEdkS3B1eldhd21yanNCeUx6eVB5WklMaTBzS2ZJTmxsb2lKTTkxNTZxVnFhQ1lRR0tQX2RxdWIwNmNZSERlS3lRVDU4aGN4bUtlTmtoOEpteExQaGVEUlcwMA?oc=5",
-   "published": "Tue, 08 Dec 2026 12:54:09 GMT",
-   "query": "META stock"
-  },
-  {
-   "source": "gnews:META",
-   "title": "Cathie Wood Just Sold $8 Million of Meta - TIKR.com",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVGFUUDlncUpQTjJxcWJjQUlhd2xBRGNNTTZXRWxkaHFHZy0zZl84d093UlBDcDRWV05VQVZta1VZaTFfeWRfV09pQ3VRMGZrOXRwU3N2ZEdhQ050T3pGekE2WlhTVzBjUDZoUkVBenhJeTlzZW5FcHZxSE5ydmVhR3AyREE0aHF0amhJOC1IZHlDNndMcHhseEVLbVhjNElrM0VhX1JpZjlzS0d1eFdGVWNRb3VQdFU?oc=5",
-   "published": "Tue, 08 Dec 2026 12:44:31 GMT",
-   "query": "META stock"
   },
   {
    "source": "gnews:XLU",
@@ -990,9 +990,23 @@
   },
   {
    "source": "gnews:XLU",
+   "title": "State Street Utilities Select Sector SPDR ETF (XLU) Stock Price, Holdings, Dividend Yield - GuruFocus",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5iNEszQVNBdXVZRk5YMTJMdTc1VllCUkp2enpzTmtEY2owYW5oRlJMRzc4YThaMS1UakJRNmlLYXM4UHRjMTFBZG0xNnkzN01YaGdB?oc=5",
+   "published": "Sat, 05 Dec 2026 00:52:00 GMT",
+   "query": "XLU ETF"
+  },
+  {
+   "source": "gnews:XLU",
    "title": "Select Sector SPDR Trust - State Street Utilities Select Sector SPDR ETF (ARCA:XLU) Stock Price - Simply Wall St",
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBnX1R5X0kxNzNlSzF4WTZFMHpjVi1vU0VGTDJTU2QyNWxYU2pYQ1VfRDduWE14SFFQMi1PeEZrRWZreEpOdVR4Y2M2NA?oc=5",
    "published": "Fri, 04 Dec 2026 17:16:05 GMT",
+   "query": "XLU ETF"
+  },
+  {
+   "source": "gnews:XLU",
+   "title": "State Street Utilities Select Sector SPDR ETF - ETF Database",
+   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPSS1rYkc1Z2xXV3FWSk9sNnVSdS1WNWVjMXJoY1Noa2wxMW1qR21KSklxdmpDT1dJdXZ4d0ZPSndpb1JMWGpsYU12cXNFaDRlTS0yUEdSeUswUDRGcnJ0VVl0d2Zsak5QRnhpNGRWNFZCejJCdXY2Qk9tbzRjYnItN1BnR2lJYXVVUGczOWFmcnhGbV9yd01VUzR3SlpCVTBibklfUnBSdDM1RTFGM1IxTUdGQkg4c1hvQlFmZ0RxNWNaLS1uT3YwM3IwejhIWWxuWmpnZnhORC1QODA3MHNzelJmNjhwVWJVM2RJeWp5cW13UzlsLW9pNkM5ajFkdUY3c2dFMlBUel9oMzYtREZ5VGhpR0FVUjd5NmlDd1F3?oc=5",
+   "published": "Tue, 01 Dec 2026 08:15:59 GMT",
    "query": "XLU ETF"
   },
   {
@@ -1007,20 +1021,6 @@
    "title": "XLU ETF Hits a 52-Week Low as 5% Treasuries Reset Utility Valuations - EBC Financial Group",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTERuUVlpNVpXSVc4REFhRVRhWnhhc0hQUFNnUGVxMThxbnlCcTNmMXQtZHI2UFdWSnZHN2QwQXd6a0JiQ2NBSFN6SzB1TFdtVFVRZVJZdkJtTVQ3OGY1OU1MNHQxUzlxS09idE5uNEJ4UWdsU1FVaFVBbVB6YWNLMGx3VGs4RE9UYjdNV1VLcw?oc=5",
    "published": "Fri, 25 Sep 2026 07:00:00 GMT",
-   "query": "XLU ETF"
-  },
-  {
-   "source": "gnews:XLU",
-   "title": "XLU, XLF, and XLK Forecasts \u2013 Sector ETFs Rally as Rates Ease - FXEmpire",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVXFxR2xiQURPcS1Sb0hlclZtLWFYV0tjc3BZdHhxRmFZaFlqcWhtLTdZTGtsanhxM2ZtdmZoT0tXZUh3SEJOSlVhaHBzMXFtRUlQbzFGZjRuT25SU04xRDh1UWRrUmgxdXVvSlJJeVhERG5VMnlLMFN0X1hLc0ZtbkJhMVBOcFBWamMxX2F5aGJra0xTQ1U4dG5GYjBkUW02TVJDMEtZcm5JWFdq?oc=5",
-   "published": "Wed, 05 Aug 2026 07:00:00 GMT",
-   "query": "XLU ETF"
-  },
-  {
-   "source": "gnews:XLU",
-   "title": "ETF of the Week: XLU: VIDEO - ETF Database",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaTJrbF90eTJCemNBV3l5cEFrd0pRcy1MR2VtZXFCRGtUQ0Z0YW94NHVkUE1VM0dWWGdIQk5EQ1NPRWYzRlVsV2FHd0NHRVdnZTdvRE9vLVJodU9qc1p3cmU5cnhqR0EySGc1QWswZkJmaGhDOGw4Ymh3YzJfSVpsWg?oc=5",
-   "published": "Tue, 02 Jun 2026 07:00:00 GMT",
    "query": "XLU ETF"
   }
  ]
