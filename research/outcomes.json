@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T10:16+00:00",
+ "generated": "2026-12-15T07:45+00:00",
  "summary": {
   "closed_trades": 99,
   "wins": 12,
@@ -46,22 +46,22 @@
   },
   "decisions": {
    "buy": {
-    "n": 5,
+    "n": 4,
     "judged": 3,
-    "good": 2,
-    "hit_rate": 0.6666666666666666
+    "good": 1,
+    "hit_rate": 0.3333333333333333
    },
    "skip": {
-    "n": 1,
-    "judged": 1,
-    "good": 1,
-    "hit_rate": 1.0
+    "n": 0,
+    "judged": 0,
+    "good": 0,
+    "hit_rate": null
    },
    "sell": {
     "n": 7,
     "judged": 5,
-    "good": 4,
-    "hit_rate": 0.8
+    "good": 5,
+    "hit_rate": 1.0
    },
    "proposed": {
     "n": 0,
@@ -1203,34 +1203,6 @@
  ],
  "decisions": [
   {
-   "action": "buy",
-   "combined": 0.486,
-   "held": false,
-   "price": 128.6342408657074,
-   "reason": "uptrend: close > SMA50 > SMA200; 63d momentum +13.6% | capped by available cash",
-   "research": null,
-   "symbol": "CSL.AX",
-   "systematic": 0.486,
-   "ts": "2026-12-04T10:39:44+00:00",
-   "since": -0.014771728333297096,
-   "horizon": -0.01045986529648657,
-   "verdict": "bad"
-  },
-  {
-   "action": "skip",
-   "combined": 0.352,
-   "held": false,
-   "price": 160.22182576858177,
-   "reason": "order value 0.00 below minimum 10.0",
-   "research": null,
-   "symbol": "MQG.AX",
-   "systematic": 0.352,
-   "ts": "2026-12-04T10:39:44+00:00",
-   "since": -0.06654705073162237,
-   "horizon": -0.027490285966052075,
-   "verdict": "good"
-  },
-  {
    "action": "sell",
    "combined": -0.114,
    "held": true,
@@ -1240,9 +1212,9 @@
    "symbol": "TSLA",
    "systematic": -0.114,
    "ts": "2026-12-07T15:12:28+00:00",
-   "since": -0.038562607106682245,
-   "horizon": null,
-   "verdict": "good"
+   "since": -0.0016658098412186684,
+   "horizon": -0.0016658098412186684,
+   "verdict": "flat"
   },
   {
    "action": "buy",
@@ -1254,9 +1226,9 @@
    "symbol": "META",
    "systematic": 0.361,
    "ts": "2026-12-08T15:41:13+00:00",
-   "since": 0.041177984685278224,
-   "horizon": null,
-   "verdict": "good"
+   "since": -0.0015392014680476462,
+   "horizon": -0.0015392014680476462,
+   "verdict": "flat"
   },
   {
    "action": "sell",
@@ -1268,9 +1240,9 @@
    "symbol": "WTC.AX",
    "systematic": 0.65,
    "ts": "2026-12-10T19:51:37+00:00",
-   "since": 0.0055224106518421134,
+   "since": 0.0009182102518847657,
    "horizon": null,
-   "verdict": "bad"
+   "verdict": "flat"
   },
   {
    "action": "sell",
@@ -1282,7 +1254,7 @@
    "symbol": "XLU",
    "systematic": -0.078,
    "ts": "2026-12-10T19:51:40+00:00",
-   "since": -0.027787458787211006,
+   "since": -0.019881398000248907,
    "horizon": null,
    "verdict": "good"
   },
@@ -1296,7 +1268,7 @@
    "symbol": "ANZ.AX",
    "systematic": 0.165,
    "ts": "2026-12-11T09:53:57+00:00",
-   "since": -0.004786022630182463,
+   "since": -0.031803947928179865,
    "horizon": null,
    "verdict": "good"
   },
@@ -1310,9 +1282,9 @@
    "symbol": "CBA.AX",
    "systematic": 0.196,
    "ts": "2026-12-11T09:53:57+00:00",
-   "since": 0.0013345673569253869,
+   "since": -0.025173579751313735,
    "horizon": null,
-   "verdict": "flat"
+   "verdict": "good"
   },
   {
    "action": "sell",
@@ -1324,7 +1296,7 @@
    "symbol": "COST",
    "systematic": 0.563,
    "ts": "2026-12-11T09:54:04+00:00",
-   "since": -0.016355261351851613,
+   "since": -0.027908966533807145,
    "horizon": null,
    "verdict": "good"
   },
@@ -1338,7 +1310,7 @@
    "symbol": "WTC.AX",
    "systematic": 0.65,
    "ts": "2026-12-11T09:54:04+00:00",
-   "since": 0.0235553862748088,
+   "since": 0.01886861443467658,
    "horizon": null,
    "verdict": "good"
   },
@@ -1352,9 +1324,9 @@
    "symbol": "AAPL",
    "systematic": 0.117,
    "ts": "2026-12-12T02:55:42+00:00",
-   "since": 0.0,
+   "since": -0.0176582919726197,
    "horizon": null,
-   "verdict": "flat"
+   "verdict": "good"
   },
   {
    "action": "buy",
@@ -1366,9 +1338,9 @@
    "symbol": "COST",
    "systematic": 0.525,
    "ts": "2026-12-12T02:55:49+00:00",
-   "since": 0.0,
+   "since": -0.011745810990494543,
    "horizon": null,
-   "verdict": "flat"
+   "verdict": "bad"
   },
   {
    "action": "buy",
@@ -1380,9 +1352,9 @@
    "symbol": "CBA.AX",
    "systematic": 0.456,
    "ts": "2026-12-14T10:16:48+00:00",
-   "since": 0.0,
+   "since": -0.026472817350357447,
    "horizon": null,
-   "verdict": "flat"
+   "verdict": "bad"
   }
  ],
  "memos": [
@@ -1391,7 +1363,7 @@
    "date": "2026-09-06",
    "direction": "flat",
    "conviction": 0.55,
-   "since": -0.023674171772014585,
+   "since": -0.020231367408441336,
    "horizon": -0.01922562489552415,
    "verdict": "flat"
   },
@@ -1400,7 +1372,7 @@
    "date": "2026-09-06",
    "direction": "flat",
    "conviction": 0.45,
-   "since": 0.038153292096056335,
+   "since": 0.01985509297890853,
    "horizon": -0.010803613652584643,
    "verdict": "flat"
   },
@@ -1409,7 +1381,7 @@
    "date": "2026-09-06",
    "direction": "flat",
    "conviction": 0.5,
-   "since": -0.09702812715706577,
+   "since": -0.10698794935601785,
    "horizon": -0.026666664215455604,
    "verdict": "flat"
   },
@@ -1418,7 +1390,7 @@
    "date": "2026-09-06",
    "direction": "long",
    "conviction": 0.55,
-   "since": -0.11795118279833072,
+   "since": -0.14145056478161366,
    "horizon": 0.011426823149315313,
    "verdict": "good"
   },
@@ -1427,7 +1399,7 @@
    "date": "2026-09-06",
    "direction": "long",
    "conviction": 0.62,
-   "since": -0.4448829647577517,
+   "since": -0.4619025321243748,
    "horizon": -0.08319124650843668,
    "verdict": "bad"
   },
@@ -1436,7 +1408,7 @@
    "date": "2026-09-06",
    "direction": "flat",
    "conviction": 0.6,
-   "since": -0.08199102667908953,
+   "since": -0.09222162304044257,
    "horizon": -0.01208798926175858,
    "verdict": "flat"
   },
@@ -1445,7 +1417,7 @@
    "date": "2026-09-07",
    "direction": "flat",
    "conviction": 0.6,
-   "since": 0.05918467977293873,
+   "since": 0.04048128744458235,
    "horizon": 0.04097256265644056,
    "verdict": "flat"
   },
@@ -1454,7 +1426,7 @@
    "date": "2026-09-07",
    "direction": "flat",
    "conviction": 0.5,
-   "since": 0.03870069311991675,
+   "since": 0.020392845665661463,
    "horizon": -0.010282026793680288,
    "verdict": "flat"
   },
@@ -1463,7 +1435,7 @@
    "date": "2026-09-07",
    "direction": "flat",
    "conviction": 0.5,
-   "since": -0.10678533589885308,
+   "since": -0.11663753562677481,
    "horizon": -0.037184175134914677,
    "verdict": "flat"
   },
@@ -1472,7 +1444,7 @@
    "date": "2026-09-07",
    "direction": "flat",
    "conviction": 0.6,
-   "since": -0.3980859433082361,
+   "since": -0.42872977466578355,
    "horizon": -0.031076386542126855,
    "verdict": "flat"
   },
@@ -1481,7 +1453,7 @@
    "date": "2026-09-07",
    "direction": "flat",
    "conviction": 0.6,
-   "since": -0.4147727728852746,
+   "since": -0.449862323087174,
    "horizon": -0.005691716104586408,
    "verdict": "flat"
   },
@@ -1490,7 +1462,7 @@
    "date": "2026-09-07",
    "direction": "flat",
    "conviction": 0.55,
-   "since": -0.43315003927729767,
+   "since": -0.46590730557737625,
    "horizon": -0.118931657501964,
    "verdict": "flat"
   },
@@ -1499,7 +1471,7 @@
    "date": "2026-09-07",
    "direction": "flat",
    "conviction": 0.62,
-   "since": -0.10810407490189455,
+   "since": -0.12031498798480078,
    "horizon": -0.013603005444210559,
    "verdict": "flat"
   },
@@ -1508,7 +1480,7 @@
    "date": "2026-09-07",
    "direction": "flat",
    "conviction": 0.55,
-   "since": -0.4478143654920085,
+   "since": -0.4682264586943963,
    "horizon": -0.044001540535336,
    "verdict": "flat"
   },
@@ -1517,7 +1489,7 @@
    "date": "2026-09-08",
    "direction": "flat",
    "conviction": 0.55,
-   "since": -0.4022744817803513,
+   "since": -0.43424561006194995,
    "horizon": -0.003186503476475422,
    "verdict": "flat"
   },
@@ -1526,7 +1498,7 @@
    "date": "2026-09-08",
    "direction": "flat",
    "conviction": 0.6,
-   "since": -0.11327166082727591,
+   "since": -0.12037041179655039,
    "horizon": 0.023148147057985513,
    "verdict": "flat"
   },
@@ -1535,7 +1507,7 @@
    "date": "2026-09-08",
    "direction": "flat",
    "conviction": 0.55,
-   "since": -0.4334968648088665,
+   "since": -0.45086552341719266,
    "horizon": -0.06438642619390189,
    "verdict": "flat"
   },
@@ -1544,7 +1516,7 @@
    "date": "2026-09-09",
    "direction": "long",
    "conviction": 0.55,
-   "since": -0.10350900280272946,
+   "since": -0.12739315068305723,
    "horizon": 0.011125777286933536,
    "verdict": "good"
   },
@@ -1553,7 +1525,7 @@
    "date": "2026-09-09",
    "direction": "flat",
    "conviction": 0.62,
-   "since": -0.07261107166558278,
+   "since": -0.08294620135549757,
    "horizon": -0.006571392273058363,
    "verdict": "flat"
   },
@@ -1562,7 +1534,7 @@
    "date": "2026-09-09",
    "direction": "long",
    "conviction": 0.55,
-   "since": -0.09401884666140992,
+   "since": -0.10233626683807828,
    "horizon": 0.009493250667177433,
    "verdict": "good"
   },
@@ -1571,7 +1543,7 @@
    "date": "2026-09-09",
    "direction": "flat",
    "conviction": 0.55,
-   "since": 0.08144333546506255,
+   "since": 0.07505559583517418,
    "horizon": 0.006483460555116949,
    "verdict": "flat"
   },
@@ -1580,7 +1552,7 @@
    "date": "2026-09-10",
    "direction": "flat",
    "conviction": 0.55,
-   "since": -0.16544878140269959,
+   "since": -0.1888403593147846,
    "horizon": 0.01767274382172057,
    "verdict": "flat"
   },
@@ -1589,7 +1561,7 @@
    "date": "2026-09-10",
    "direction": "flat",
    "conviction": 0.55,
-   "since": -0.1139659473320419,
+   "since": -0.12373894457835233,
    "horizon": -0.05107184637304596,
    "verdict": "flat"
   },
@@ -1598,7 +1570,7 @@
    "date": "2026-09-10",
    "direction": "flat",
    "conviction": 0.6,
-   "since": -0.3726719450001409,
+   "since": -0.4046096193401144,
    "horizon": 0.023118537093911096,
    "verdict": "flat"
   },
@@ -1607,7 +1579,7 @@
    "date": "2026-09-10",
    "direction": "flat",
    "conviction": 0.65,
-   "since": 0.14584071516639008,
+   "since": 0.14324483055632364,
    "horizon": 0.02896757322778387,
    "verdict": "flat"
   },
@@ -1616,7 +1588,7 @@
    "date": "2026-09-10",
    "direction": "flat",
    "conviction": 0.55,
-   "since": -0.4024443224013705,
+   "since": -0.43827307228866286,
    "horizon": -0.009020713624105614,
    "verdict": "flat"
   },
@@ -1625,7 +1597,7 @@
    "date": "2026-09-10",
    "direction": "flat",
    "conviction": 0.6,
-   "since": -0.4188285366842319,
+   "since": -0.44031211998378605,
    "horizon": 0.00010133765707331932,
    "verdict": "flat"
   },
@@ -1634,7 +1606,7 @@
    "date": "2026-09-10",
    "direction": "long",
    "conviction": 0.5,
-   "since": -0.08871663693732679,
+   "since": -0.09708273440267545,
    "horizon": -0.013861051081786702,
    "verdict": "bad"
   },
@@ -1643,7 +1615,7 @@
    "date": "2026-09-10",
    "direction": "flat",
    "conviction": 0.6,
-   "since": -0.1563970558943436,
+   "since": -0.17196430446332767,
    "horizon": -0.006964781599199443,
    "verdict": "flat"
   },
@@ -1652,7 +1624,7 @@
    "date": "2026-09-11",
    "direction": "flat",
    "conviction": 0.6,
-   "since": -0.3928571983679814,
+   "since": -0.4253320380804352,
    "horizon": -0.009696133670099027,
    "verdict": "flat"
   },
@@ -1661,7 +1633,7 @@
    "date": "2026-09-11",
    "direction": "flat",
    "conviction": 0.6,
-   "since": -0.1335947022183569,
+   "since": -0.1405307559968456,
    "horizon": -0.0033172681199559184,
    "verdict": "flat"
   },
@@ -1670,7 +1642,7 @@
    "date": "2026-09-11",
    "direction": "flat",
    "conviction": 0.6,
-   "since": -0.15536553168920475,
+   "since": -0.16774761007853867,
    "horizon": -0.013708619191976856,
    "verdict": "flat"
   },
@@ -1679,7 +1651,7 @@
    "date": "2026-09-11",
    "direction": "flat",
    "conviction": 0.5,
-   "since": -0.4206791325285886,
+   "since": -0.4554145442119567,
    "horizon": -0.027249537099581222,
    "verdict": "flat"
   },
@@ -1688,7 +1660,7 @@
    "date": "2026-09-11",
    "direction": "flat",
    "conviction": 0.6,
-   "since": -0.41484342427461973,
+   "since": -0.4327839865854747,
    "horizon": 0.004810115504243706,
    "verdict": "flat"
   },
@@ -1697,7 +1669,7 @@
    "date": "2026-09-12",
    "direction": "long",
    "conviction": 0.5,
-   "since": -0.1107079796645064,
+   "since": -0.13440033373040527,
    "horizon": -0.003732628001705929,
    "verdict": "bad"
   },
@@ -1706,7 +1678,7 @@
    "date": "2026-09-12",
    "direction": "long",
    "conviction": 0.45,
-   "since": -0.09165451165114202,
+   "since": -0.09999363776247172,
    "horizon": -0.012741853390483504,
    "verdict": "bad"
   },
@@ -1715,7 +1687,7 @@
    "date": "2026-09-13",
    "direction": "flat",
    "conviction": 0.55,
-   "since": -0.18570903686422646,
+   "since": -0.20853274148874557,
    "horizon": 0.19256779049496275,
    "verdict": "flat"
   },
@@ -1724,7 +1696,7 @@
    "date": "2026-09-13",
    "direction": "flat",
    "conviction": 0.6,
-   "since": -0.37878069196428565,
+   "since": -0.4104073660714286,
    "horizon": 0.06455078125000013,
    "verdict": "flat"
   },
@@ -1733,7 +1705,7 @@
    "date": "2026-09-13",
    "direction": "flat",
    "conviction": 0.5,
-   "since": 0.1622979899856325,
+   "since": 0.15966482167124196,
    "horizon": 0.06702571238270316,
    "verdict": "flat"
   },
@@ -1742,7 +1714,7 @@
    "date": "2026-09-13",
    "direction": "flat",
    "conviction": 0.6,
-   "since": -0.4223990331352604,
+   "since": -0.4437506294692316,
    "horizon": 0.11844093060731176,
    "verdict": "flat"
   },
@@ -1751,7 +1723,7 @@
    "date": "2026-09-13",
    "direction": "flat",
    "conviction": 0.55,
-   "since": -0.09165451165114202,
+   "since": -0.09999363776247172,
    "horizon": -0.03544272925851655,
    "verdict": "flat"
   },
@@ -1760,7 +1732,7 @@
    "date": "2026-09-13",
    "direction": "flat",
    "conviction": 0.6,
-   "since": -0.16741014611139537,
+   "since": -0.1827741669485189,
    "horizon": 0.03947030498245607,
    "verdict": "flat"
   },
@@ -1769,7 +1741,7 @@
    "date": "2026-09-14",
    "direction": "flat",
    "conviction": 0.6,
-   "since": 0.01749529024090979,
+   "since": -0.0004719386749296728,
    "horizon": 0.017713608870209896,
    "verdict": "flat"
   },
@@ -1778,7 +1750,7 @@
    "date": "2026-09-14",
    "direction": "flat",
    "conviction": 0.6,
-   "since": -0.400363738749255,
+   "since": -0.43243706880859,
    "horizon": 0.03828863950271377,
    "verdict": "flat"
   },
@@ -1787,7 +1759,7 @@
    "date": "2026-09-14",
    "direction": "flat",
    "conviction": 0.6,
-   "since": -0.13333338703444875,
+   "since": -0.1402715327855666,
    "horizon": -0.017194560138383164,
    "verdict": "flat"
   },
@@ -1796,7 +1768,7 @@
    "date": "2026-09-14",
    "direction": "flat",
    "conviction": 0.65,
-   "since": -0.1316866026370953,
+   "since": -0.14441580675560417,
    "horizon": 0.04303688527385763,
    "verdict": "flat"
   },
@@ -1805,7 +1777,7 @@
    "date": "2026-09-14",
    "direction": "flat",
    "conviction": 0.45,
-   "since": -0.4201330750844148,
+   "since": -0.4549012277429336,
    "horizon": 0.051126127021878354,
    "verdict": "flat"
   },
@@ -1814,7 +1786,7 @@
    "date": "2026-09-14",
    "direction": "flat",
    "conviction": 0.55,
-   "since": -0.3735567323552391,
+   "since": -0.4097577914749544,
    "horizon": 0.08733396996267029,
    "verdict": "flat"
   },
@@ -1823,7 +1795,7 @@
    "date": "2026-09-15",
    "direction": "flat",
    "conviction": 0.5,
-   "since": 0.11454153186653637,
+   "since": 0.1120165550773915,
    "horizon": 0.023183798188191718,
    "verdict": "flat"
   },
@@ -1832,7 +1804,7 @@
    "date": "2026-09-15",
    "direction": "flat",
    "conviction": 0.65,
-   "since": -0.1469715177579366,
+   "since": -0.1538004827268289,
    "horizon": -0.03266028694043843,
    "verdict": "flat"
   },
@@ -1841,7 +1813,7 @@
    "date": "2026-09-15",
    "direction": "flat",
    "conviction": 0.55,
-   "since": -0.3928743941236238,
+   "since": -0.42927694588337195,
    "horizon": 0.15642853573629578,
    "verdict": "flat"
   },
@@ -1850,7 +1822,7 @@
    "date": "2026-09-15",
    "direction": "long",
    "conviction": 0.5,
-   "since": -0.11337341274915624,
+   "since": -0.13699475483818313,
    "horizon": 0.009031984495720735,
    "verdict": "good"
   },
@@ -1859,7 +1831,7 @@
    "date": "2026-09-15",
    "direction": "flat",
    "conviction": 0.6,
-   "since": -0.4085189768976897,
+   "since": -0.4303836633663366,
    "horizon": 0.22689768976897695,
    "verdict": "flat"
   },
@@ -1868,7 +1840,7 @@
    "date": "2026-09-15",
    "direction": "flat",
    "conviction": 0.5,
-   "since": -0.1025386720120971,
+   "since": -0.11077787536602868,
    "horizon": -0.04700044176629692,
    "verdict": "flat"
   },
@@ -1877,7 +1849,7 @@
    "date": "2026-09-15",
    "direction": "flat",
    "conviction": 0.6,
-   "since": 0.07447700617812636,
+   "since": 0.0681304144255257,
    "horizon": 0.01190987472449656,
    "verdict": "flat"
   },
@@ -1886,7 +1858,7 @@
    "date": "2026-09-16",
    "direction": "flat",
    "conviction": 0.6,
-   "since": -0.3868471420899715,
+   "since": -0.4180631480385002,
    "horizon": 0.08555140933313132,
    "verdict": "flat"
   },
@@ -1895,7 +1867,7 @@
    "date": "2026-09-16",
    "direction": "flat",
    "conviction": 0.6,
-   "since": -0.1335947022183569,
+   "since": -0.1405307559968456,
    "horizon": -0.021712944029440795,
    "verdict": "flat"
   },
@@ -1904,7 +1876,7 @@
    "date": "2026-09-16",
    "direction": "long",
    "conviction": 0.45,
-   "since": -0.10104056245351623,
+   "since": -0.12499047406657393,
    "horizon": 0.015704662762000554,
    "verdict": "good"
   },
@@ -1913,7 +1885,7 @@
    "date": "2026-09-16",
    "direction": "flat",
    "conviction": 0.5,
-   "since": -0.07590774701441017,
+   "since": -0.08439143734479038,
    "horizon": -0.02940464879956428,
    "verdict": "flat"
   },
@@ -1922,7 +1894,7 @@
    "date": "2026-09-16",
    "direction": "flat",
    "conviction": 0.6,
-   "since": -0.150480336977164,
+   "since": -0.16615676846773475,
    "horizon": 0.06833613164800445,
    "verdict": "flat"
   },
@@ -1931,7 +1903,7 @@
    "date": "2026-09-17",
    "direction": "flat",
    "conviction": 0.65,
-   "since": 0.00565964790938045,
+   "since": -0.012098583778485383,
    "horizon": 5.926902263753142e-05,
    "verdict": "flat"
   },
@@ -1940,7 +1912,7 @@
    "date": "2026-09-17",
    "direction": "flat",
    "conviction": 0.6,
-   "since": -0.3869126211916045,
+   "since": -0.4197054243064774,
    "horizon": 0.10408479812222415,
    "verdict": "flat"
   },
@@ -1949,7 +1921,7 @@
    "date": "2026-09-17",
    "direction": "long",
    "conviction": 0.55,
-   "since": 0.09382746052703483,
+   "since": 0.09134941114960671,
    "horizon": 0.009461635265093582,
    "verdict": "good"
   },
@@ -1958,7 +1930,7 @@
    "date": "2026-09-17",
    "direction": "flat",
    "conviction": 0.55,
-   "since": -0.36646180860403865,
+   "since": -0.40307287093942057,
    "horizon": 0.08296751536435476,
    "verdict": "flat"
   },
@@ -1967,7 +1939,7 @@
    "date": "2026-09-18",
    "direction": "flat",
    "conviction": 0.55,
-   "since": -0.42044593845071143,
+   "since": -0.451445112290743,
    "horizon": 0.043660984107115386,
    "verdict": "flat"
   },
@@ -1976,7 +1948,7 @@
    "date": "2026-09-18",
    "direction": "flat",
    "conviction": 0.55,
-   "since": -0.4419096031357178,
+   "since": -0.47537206026457623,
    "horizon": 0.028784909358157806,
    "verdict": "flat"
   },
@@ -1985,7 +1957,7 @@
    "date": "2026-09-18",
    "direction": "flat",
    "conviction": 0.55,
-   "since": -0.41026479241582214,
+   "since": -0.4443445570447859,
    "horizon": 0.07968290290944746,
    "verdict": "flat"
   },
@@ -1994,7 +1966,7 @@
    "date": "2026-09-18",
    "direction": "long",
    "conviction": 0.5,
-   "since": -0.4905844732634571,
+   "since": -0.509415526736543,
    "horizon": 0.03979392432048323,
    "verdict": "good"
   },
@@ -2003,7 +1975,7 @@
    "date": "2026-09-18",
    "direction": "flat",
    "conviction": 0.55,
-   "since": 0.06981904725259835,
+   "since": 0.06349996857243245,
    "horizon": 0.012649891531685054,
    "verdict": "flat"
   },
@@ -2012,7 +1984,7 @@
    "date": "2026-09-20",
    "direction": "long",
    "conviction": 0.6,
-   "since": 0.10609946620741706,
+   "since": 0.1035936147888683,
    "horizon": 0.035992980557144394,
    "verdict": "good"
   },
@@ -2021,7 +1993,7 @@
    "date": "2026-09-20",
    "direction": "long",
    "conviction": 0.6,
-   "since": -0.10737614687534269,
+   "since": -0.13115726701619113,
    "horizon": 0.03126902015587718,
    "verdict": "good"
   },
@@ -2030,7 +2002,7 @@
    "date": "2026-09-21",
    "direction": "long",
    "conviction": 0.55,
-   "since": -0.44242568430542684,
+   "since": -0.47081215096040674,
    "horizon": -0.02489294032205558,
    "verdict": "bad"
   },
@@ -2039,7 +2011,7 @@
    "date": "2026-09-21",
    "direction": "long",
    "conviction": 0.6,
-   "since": -0.4588824417075478,
+   "since": -0.48782572477687813,
    "horizon": -0.02485440739700928,
    "verdict": "bad"
   },
@@ -2048,7 +2020,7 @@
    "date": "2026-09-21",
    "direction": "flat",
    "conviction": 0.65,
-   "since": -0.11817072045553434,
+   "since": -0.1252302517419045,
    "horizon": -0.002762435467456137,
    "verdict": "flat"
   },
@@ -2057,7 +2029,7 @@
    "date": "2026-09-21",
    "direction": "long",
    "conviction": 0.65,
-   "since": -0.47499945987598746,
+   "since": -0.5064778873229294,
    "horizon": -0.03183130846842441,
    "verdict": "bad"
   },
@@ -2066,7 +2038,7 @@
    "date": "2026-09-21",
    "direction": "long",
    "conviction": 0.65,
-   "since": -0.5179051782111634,
+   "since": -0.5357262945527909,
    "horizon": 0.025386684599865594,
    "verdict": "good"
   },
@@ -2075,7 +2047,7 @@
    "date": "2026-09-21",
    "direction": "flat",
    "conviction": 0.7,
-   "since": -0.058277288552719964,
+   "since": -0.06692283647847375,
    "horizon": -0.005763698617169188,
    "verdict": "flat"
   }
