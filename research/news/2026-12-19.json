@@ -1,19 +1,19 @@
 {
- "count": 125,
+ "count": 114,
  "tone": {
   "WTC.AX": {
    "symbol": "WTC.AX",
-   "score": 0.25,
+   "score": 0.667,
    "positive": 2,
-   "negative": 1,
+   "negative": 0,
    "headlines": 6,
    "flags": []
   },
-  "META": {
-   "symbol": "META",
+  "COST": {
+   "symbol": "COST",
    "score": 0.5,
-   "positive": 4,
-   "negative": 1,
+   "positive": 1,
+   "negative": 0,
    "headlines": 6,
    "flags": []
   },
@@ -22,6 +22,14 @@
    "score": 0.5,
    "positive": 4,
    "negative": 1,
+   "headlines": 6,
+   "flags": []
+  },
+  "TSLA": {
+   "symbol": "TSLA",
+   "score": 0.667,
+   "positive": 2,
+   "negative": 0,
    "headlines": 6,
    "flags": []
   },
@@ -35,17 +43,9 @@
   },
   "AVGO": {
    "symbol": "AVGO",
-   "score": 0.667,
-   "positive": 2,
+   "score": 0.75,
+   "positive": 3,
    "negative": 0,
-   "headlines": 6,
-   "flags": []
-  },
-  "COST": {
-   "symbol": "COST",
-   "score": -0.5,
-   "positive": 0,
-   "negative": 1,
    "headlines": 6,
    "flags": []
   },
@@ -54,15 +54,15 @@
    "score": 0.5,
    "positive": 1,
    "negative": 0,
-   "headlines": 5,
+   "headlines": 6,
    "flags": []
   },
-  "AMD": {
-   "symbol": "AMD",
-   "score": 0.857,
-   "positive": 6,
+  "META": {
+   "symbol": "META",
+   "score": 0.0,
+   "positive": 0,
    "negative": 0,
-   "headlines": 6,
+   "headlines": 0,
    "flags": []
   },
   "CSL.AX": {
@@ -73,18 +73,10 @@
    "headlines": 6,
    "flags": []
   },
-  "ANZ.AX": {
-   "symbol": "ANZ.AX",
-   "score": 0.0,
-   "positive": 0,
-   "negative": 0,
-   "headlines": 6,
-   "flags": []
-  },
-  "TSLA": {
-   "symbol": "TSLA",
-   "score": 0.8,
-   "positive": 4,
+  "AMD": {
+   "symbol": "AMD",
+   "score": 0.833,
+   "positive": 5,
    "negative": 0,
    "headlines": 6,
    "flags": []
@@ -263,7 +255,7 @@
    "source": "cnbc_markets",
    "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
    "link": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
-   "published": "Fri, 18 Dec 2026 23:35:23 GMT",
+   "published": "Sat, 19 Dec 2026 04:28:46 GMT",
    "query": ""
   },
   {
@@ -345,6 +337,27 @@
   },
   {
    "source": "abc_au_business",
+   "title": "Space sector disappointed by failure to launch Australian astronaut",
+   "link": "https://www.abc.net.au/news/2026-12-19/space-sector-disappointed-failure-to-launch-australian-astronaut/107481688",
+   "published": "Sat, 19 Dec 2026 07:25:07 +0000",
+   "query": ""
+  },
+  {
+   "source": "abc_au_business",
+   "title": "End of an era as David Jones stores begin to close",
+   "link": "https://www.abc.net.au/news/2026-12-19/david-jones-stores-begin-to-close-perth-canberra/107516932",
+   "published": "Sat, 19 Dec 2026 02:41:37 +0000",
+   "query": ""
+  },
+  {
+   "source": "abc_au_business",
+   "title": "Onshore fuel requirements to be lifted from next year",
+   "link": "https://www.abc.net.au/news/2026-12-19/fuel-secure-christmas-mso-lift-july/107519866",
+   "published": "Sat, 19 Dec 2026 02:05:52 +0000",
+   "query": ""
+  },
+  {
+   "source": "abc_au_business",
    "title": "What a drought-prone US state wants Australians to know about data centres",
    "link": "https://www.abc.net.au/news/2026-12-19/australia-queensland-texas-data-centre-lessons/107516102",
    "published": "Fri, 18 Dec 2026 23:31:44 +0000",
@@ -359,7 +372,7 @@
   },
   {
    "source": "abc_au_business",
-   "title": "'Backbreaking work': Sydney underground train network celebrates 100 years",
+   "title": "'World class' Sydney underground train network opens abandoned tunnels",
    "link": "https://www.abc.net.au/news/2026-12-19/sydney-st-james-station-100th-anniversary-abandoned-tunnels-open/107508686",
    "published": "Fri, 18 Dec 2026 22:04:43 +0000",
    "query": ""
@@ -404,27 +417,6 @@
    "title": "Judge deliberates Alan Jones ruling as 82-day trial concludes",
    "link": "https://www.abc.net.au/news/2026-12-19/nsw-sydney-alan-jones-criminal-court-trial-concludes/107510142",
    "published": "Fri, 18 Dec 2026 19:07:58 +0000",
-   "query": ""
-  },
-  {
-   "source": "abc_au_business",
-   "title": "Landlord seeks to keep Rundle Mall's David Jones store open",
-   "link": "https://www.abc.net.au/news/2026-12-18/property-group-seeks-buyer-for-david-jones-rundle-mall-store/107518724",
-   "published": "Fri, 18 Dec 2026 08:10:54 +0000",
-   "query": ""
-  },
-  {
-   "source": "abc_au_business",
-   "title": "Nearly 5,000 people affected by AMP Bank cyber attack",
-   "link": "https://www.abc.net.au/news/2026-12-18/amp-confirms-cyber-attack-affecting-nearly-5000-people/107518942",
-   "published": "Fri, 18 Dec 2026 07:58:55 +0000",
-   "query": ""
-  },
-  {
-   "source": "abc_au_business",
-   "title": "Europeans reject 'final bid' to send Australian astronaut into space",
-   "link": "https://www.abc.net.au/news/2026-12-18/europeans-reject-australia-bid-for-bennell-pegg-spaceflight/107518318",
-   "published": "Fri, 18 Dec 2026 06:05:33 +0000",
    "query": ""
   },
   {
@@ -513,9 +505,9 @@
   },
   {
    "source": "gnews:WTC.AX",
-   "title": "CITIWARRANTS 24.1273 WTC MINI LONG (ASX:WTCKOD) - www.intelligentinvestor.com.au",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaU1oa3dSRXMwMHUtcVRaSDM5bHNkVlhibFhxNkRnQTZvTFpUTWNnckFVX1Fwb1dKN3prN0l5MnVrNDVXMkYzbnBMeFROQWxua2RzRld2TllxbkxBOVNVd3FfSTBKOVJ5MjhrLTIydXhEUy1lQWx3MF80OXJKa0xyZGh4Tm0xcDlIOEl4bm9zODFJd3BO?oc=5",
-   "published": "Fri, 18 Dec 2026 20:42:00 GMT",
+   "title": "CITIWARRANTS 23.1874 WTC 28-FEB-36 INSTAL MINI (ASX:WTCJOF) - www.intelligentinvestor.com.au",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQV1Z4bEpoRGprZ05kS2R4OFVJS1VHd0VIdHBRZ19DREUtaGlrMElvWGZSNTcxNGpfVHdCZlFlNlZQTy13Y2lWX0ZKZl9NakRZQUFqdmh2ZDR2NExWMXVZSS1tY0FadExsR2tpN0hobGdkZVZVZ1g0SkRFaE9iU1JiQ25nQkJFMWxWbld3aElLLU9lT3NRcmNsSlg0SUcxQmlRc01qVg?oc=5",
+   "published": "Fri, 18 Dec 2026 20:43:50 GMT",
    "query": "WTC ASX shares"
   },
   {
@@ -541,198 +533,23 @@
   },
   {
    "source": "gnews:WTC.AX",
-   "title": "WiseTech Global (ASX:WTC) Share Price, Forecast & Analysis - Stocks Down Under",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tR0JGb0taT3U3QjRJcl9yRWdhbkVrVVQ2MkduN2dmODVkVWduTW5JLU0tRE1qRlVucjZzMU1NMlBKelNHLTVhd3N6QlNvdE9PVU1JRGN4OXZuY2p0ZEozcFNfdENMNmxZekVQeA?oc=5",
-   "published": "Wed, 16 Dec 2026 08:00:00 GMT",
+   "title": "WiseTech (ASX:WTC) Richard White Pledges Another 22m Shares. Should Investors Worry? - Stocks Down Under",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQLXppaUNvamNlNFVUMWJVRHMwRmRlcFdpWUdVS2w1alBGeWRReC1Lclowc3gwRU5CNm50V1ZweEFrNkdlS2YxOHl6b1ZUM3Z6b3ZnWHU5bUpOVTZwTi1HWTVvU3EzbW93WXV2M2ZGSldSaXdTWXdqLWlRVU5paTVNY1Zuaw?oc=5",
+   "published": "Tue, 08 Dec 2026 08:00:00 GMT",
    "query": "WTC ASX shares"
   },
   {
    "source": "gnews:WTC.AX",
-   "title": "WiseTech shares tumble 10% as founder\u2019s $970 million financing deal rattles investors - Yahoo Finance Australia",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZDU4Q1FhMVNmTi1pV3VHY0RCWW5uQTl4UUgyWDFFVUhlNzRqTkhSMWwzV1BQakdja1hhM21TYWQ3Nmk5ZkpmdktJSUxWOEZST0IxUjlKRkVLT3JxeHdoQm5vMVYxRDUtbVBUVUtlMWZEVFZjMUdsc0pBdkt0aTZoYVBUbVhoamhfaWc?oc=5",
-   "published": "Mon, 07 Dec 2026 08:00:00 GMT",
+   "title": "Buy, hold, sell: Newmont, Nick Scali, WiseTech shares - The Motley Fool Australia",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeU1FWVFXRDVrMUxEdjdoRGgwNGYyMFlYWmI0YkZqeVlpNzdKUEJRcFpxN2pTNldFM1RCM0J6VU1iR0o0bGRJSkgyVWRBWnA3UkJJNGYydlhmaE5KVXpHRVphM05JWUVVeGZTdjMtcWZkUVFnakxJNlYyLWpGcWZtQ1RSUGpaV0IwQVFVZg?oc=5",
+   "published": "Tue, 01 Dec 2026 08:00:00 GMT",
    "query": "WTC ASX shares"
-  },
-  {
-   "source": "gnews:META",
-   "title": "Meta Stock Is Back in Positive Territory for 2026. Here's Why I'm Not Buying. - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMF84Xzh4cmFnNklvdmpNeGpOMHRGUzQtZlZCSl9EVTZKQmRzQVBWRmNpUHl2N1BVMTBKVDQxYkVZX1lRSlo3WG9CN2UwLUdyUm5WaFV5ZXctZ2Jmc09mU1pkRWZxck15Y240RDhWY3c2akxyLVE1Vkp0MS0xSmF5ZGY3ZEhSWVN0Skh4QXRVNzh6V3Z2cV81enNuaw?oc=5",
-   "published": "Sun, 13 Dec 2026 22:57:00 GMT",
-   "query": "META stock"
-  },
-  {
-   "source": "gnews:META",
-   "title": "Why is Meta Platforms stock surging today? - Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTjZaN0l4M0l5Q0llWWJvaEpSaEF3bmdKcVp2V2Ixemc2a0J2Q0o2R3d5MjFkb0lZekJ5bkJ4TnlzQVVVZGVyOW9xc1Z0U0lkSzRHVW9DZnp5M0UwOUxsT0tHSmhaWjJBVk1qWDdaVG43TlVQWkNtWUZZLXZidThtLUJENGl1T0V3bWp0aENfTmZ3ZUFkdGs5SnFZbld3Nm1TaENablZ3?oc=5",
-   "published": "Thu, 17 Dec 2026 15:06:22 GMT",
-   "query": "META stock"
-  },
-  {
-   "source": "gnews:META",
-   "title": "Meta Stock Forecast: Advertising Growth Holds the Key to Its AI Strategy - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOVpVWUctNnRVTVlzdHEzV2FJXzRHWlRHNlA1SnZUV0VwZzhiUnBiUWtNbmI1ZWZycjRlQlJ4VGkydnVqcTVJNGxnaFFHTWp5eUhncmxXbTBJUTYxUWlZcFZ6LWllY2FhZ0ZodGRMcHg1RUYyLWxoUk9RNVdpanlfR3VuTUwwNDJRdXdrMFQ1djdsdzhIX19PeXgyclFVRWVy?oc=5",
-   "published": "Fri, 18 Dec 2026 21:54:19 GMT",
-   "query": "META stock"
-  },
-  {
-   "source": "gnews:META",
-   "title": "JPMorgan Loves Meta Stock for 2027. Muse Could Make It Even More Attractive. - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUi1LSDAwTWVRRTFSRjFYOHJpUXVha1lHc0k5bGs0b1NpVnFFQ1JTaFQ2d1N4NDIxbmw0VzEwcGJBQkc5aVhhT01DZGVWSXdmUUZFQ29MTWliUlYtWVRfUkdLLVpERGJiaUE2bG5WYTRiU2Q2RV9SMV93Ql9LcG1wajZBOTI0MGlJelF2X0kxSjk4bTB1UG1RVFVB?oc=5",
-   "published": "Tue, 15 Dec 2026 19:40:32 GMT",
-   "query": "META stock"
-  },
-  {
-   "source": "gnews:META",
-   "title": "Meta (NASDAQ:META) Stock Surges 6% as Muse AI Expansion and 2027 Growth Outlook Fuel Optimism - Stocks Down Under",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9DMUZhWUcwN19kTHdTVFdSUkVBenBmT1pXUXVmZlBweldSd0Fqclh5RE8wenZRWUg2X2ZIZGpSNFdmVU9iTzRqV0lyZkJDT0ROX2Y0QmQ3bUlTRGJFUUdEN250S2FTbENtTHotdk00WjFTMGxtSWVsRg?oc=5",
-   "published": "Fri, 11 Dec 2026 21:17:06 GMT",
-   "query": "META stock"
-  },
-  {
-   "source": "gnews:META",
-   "title": "Did Meta stock fall after the Instagram and WhatsApp outage? Slightly, and no one has tied the dip to it - Nacionale",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObkRvVzVjeUwtd3Q1WUpWdFFISXR6SmJXZW5IR1hxcDhTRGFtT3JqTjlKVmxNUTRfX1NfejFBM00yNHV6LTBfaHFnaTRkT3NwUDEtLU9MU0dyOU9QU0tOVXN0SklpdTBYYmh1M2pFNm5zWWQ5RHZadXlTSE9hdjBtd0hpc3dTbUVFZzJVcnVPZ0FmMDM1LWpjTjNsdWhBM0VCMVdlTmxfU0x2ZWc4?oc=5",
-   "published": "Mon, 14 Dec 2026 16:33:25 GMT",
-   "query": "META stock"
-  },
-  {
-   "source": "gnews:XRO.AX",
-   "title": "CITIWARRANTS 65.0537 XRO MINI LONG (ASX:XROKOD) - www.intelligentinvestor.com.au",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcXpkbjhrdEdhbFJsRDYzOGF3dUxHQ2trTWFnS1JNZGVvaXV2MkVaQ3k4TTBfdHZwcnc0TjlpclVkT2tlSUFGMGxLSU9qMjJ3ZWlHMU8ycGdycmpqY1JYSDhyTWRWeGRjenlfWF90dFpNZDc0MEZTMDVDUlZLMHItN0hEcGFWWHFUdHF5V2pPT2Y5Z2t0?oc=5",
-   "published": "Fri, 18 Dec 2026 14:12:37 GMT",
-   "query": "XRO ASX shares"
-  },
-  {
-   "source": "gnews:XRO.AX",
-   "title": "Xero (ASX:XRO) Shares Edge Up as Payments Expansion and Buyback Plans Define FY27 Outlook - Kalkine",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOazNKc3J6TXpIc0lOZ2REMHJuQTRYMFBZQkRRWFpfaUptdmxqRVVnNVctS1RTQ0UwenpvRGs3OW94eDVTVkhNZ2Z6OG13amZDd3RYWHRVZ0ZaSXI0VlltMFFZNFlvbWNRazNuWjk2V21Db3FzMzJsVGd4T0dZT1NIMVB3R1dHT2QweXRta1VGaDNJVTNfTDZmOXRGUS1tRjJtOXhKRV83d1I1Q0VCejdVUngyV2tNTC1kNF9zeUw0Ym5icFQ5QW1Wd3l1aw?oc=5",
-   "published": "Thu, 17 Dec 2026 07:44:00 GMT",
-   "query": "XRO ASX shares"
-  },
-  {
-   "source": "gnews:XRO.AX",
-   "title": "Despite post earnings rally ASX share still cheap - Morningstar Australia",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbkZEXzlWNWp2WWVzNXc5RTNDRHF5OWtXRXpJOEFwcVFTWVJpVHU0V09HWEw4YnF5SEwzNUlpYjJuay1ZV1U5dmtISUZzN3ZwTDVkQWNKdmlqc1drbkJLbzNqZTVJTWYyTTZMbzBrLWh5dmJObE1ndFN5X1FlUTQxeTluOHczSmh3d0FIT19ib3U?oc=5",
-   "published": "Wed, 18 Nov 2026 08:00:00 GMT",
-   "query": "XRO ASX shares"
-  },
-  {
-   "source": "gnews:XRO.AX",
-   "title": "Is the latest market sell-off a golden opportunity to buy Xero shares? - The Motley Fool Australia",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYmpUZENaeGJrVVN1a0xLVzNmRVNQVGFPbGo5WWVFRlYzQ21HMjQ3N2pYTmtkdllZUlZseFloVXlva0lBSURqaGRRdWk3Nnl5NUdDY2U5OVlwMGVNSTZPRkNCVVNOVUowVks4bEZqSXFnOU5VeEJxOGpxNDFDb3h3UE1pY2dUQ2lsUHZTRVRPNEQycjVEV2pBRXNpa05Md0ZLY3E4MURoZw?oc=5",
-   "published": "Tue, 01 Dec 2026 08:00:00 GMT",
-   "query": "XRO ASX shares"
-  },
-  {
-   "source": "gnews:XRO.AX",
-   "title": "Xero (ASX:XRO) Keeps Buying Back Shares Every Day: How Much Has the Buyback Retired So Far? - Kalkine",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVS05WUVZX1FLcDFQN0h2dGdVck9rc3l4cHphbUVKWTkzNUpBTVc5Mk9iWk02WXV4VlpRdmlhR1p1eml2SEZfTGsxLTFPbG1UUHpqOHdIV2M2SkNxdWFVamtxY1R3YklmZ2R0dVFJQWlhUjJ6SDJHSzhydzF4NFNEWmRHM0RJNDJQS29hR1J3Qm93WmZTT3ljYk1nVl9pQmFEMDB6UU9WYlVxNWpzV3pXbHhod2p1LUpuTW9CZ2ZPZGoxaDA?oc=5",
-   "published": "Mon, 14 Dec 2026 06:34:00 GMT",
-   "query": "XRO ASX shares"
-  },
-  {
-   "source": "gnews:XRO.AX",
-   "title": "What could my $10,000 in Xero shares become in 10 years? - The Motley Fool Australia",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdGg3dVRxdzlHZEhENW9ac3pjR0N5bG5WS1NITEdncmhPZE1pSUUwMXEya3FPQ09paHlDWmVEWlVKNUU3cmZUckF1MlhQRHJTOXE1T0J0NlZWVmJLSFUwbGRVM1h3WURDQ2RLSDFmdFZGUHRrOXR0WTh5cjZxcTBabmJVZGdCVkNfV2F0c1FOUDN0Rms?oc=5",
-   "published": "Tue, 08 Dec 2026 08:00:00 GMT",
-   "query": "XRO ASX shares"
-  },
-  {
-   "source": "gnews:VNQ",
-   "title": "Can 139 Stocks Inside Vanguard Real Estate ETF (NYSEARCA:VNQ) Absorb a Fed Rate Increase? - Kalkine",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMnhYTTd3Y0U2OW40TmFIY1hybjFLYkJTNTRPdHVLamxDYmRQQkFaVGZnN1RKQW9HczhZemN3Nko4WmtpbDduRjZPeFdhdlRsRGg1SVVhS2tVVlo5M2lPRXBCTU9SV0hCbktZQUJGMWhwRXNGTTZHTS1yTDJFV3dhTi1XOWtLWlJWR1RNN2V0RnFLVDRTMk10S09kaWNLTEd6NlU1eTRDUTdrTUp1QXNFVl9Fa0N2VmRORFltNDA0Rm5GaG1FZUJfbmNzcw?oc=5",
-   "published": "Wed, 09 Dec 2026 12:20:00 GMT",
-   "query": "VNQ ETF"
-  },
-  {
-   "source": "gnews:VNQ",
-   "title": "How to Buy Vanguard Real Estate ETF (VNQ) - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWHVGaEFMTGYzRFJrTi1ESnRkM0Zhb0luUlI1MFhkdExacjBHNm5TSzlYWWRHeDltTGU4U2pxdHhKdlZsZm5oZl92eEVEYzlkLVBXa2ZFVTA3VXFURWdQOUN4TG9XM0V4SUgzTVFNUzIyanY2Mk5VbzF3V3phdlFxOQ?oc=5",
-   "published": "Tue, 01 Dec 2026 08:00:00 GMT",
-   "query": "VNQ ETF"
-  },
-  {
-   "source": "gnews:VNQ",
-   "title": "YVNQ ETF | IncomeShares Vanguard Real Estate (VNQ) Options ETP - GuruFocus",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pMXdieXV3TmNtNDZvZjhFODlZTk93V3lxS2NRN0J1ZlhiVzNwTFh5dGNaU3YzSjZzQVFBTXQ5WTN2OGppbTZJbWtUNWxlOUdLbjhVdXk0aDQyZw?oc=5",
-   "published": "Fri, 18 Dec 2026 16:12:56 GMT",
-   "query": "VNQ ETF"
-  },
-  {
-   "source": "gnews:VNQ",
-   "title": "Vanguard Real Estate ETF To Go Ex-Dividend On December 21st, 2026 With 0.7949 USD Dividend Per Share - \u5bcc\u9014\u725b\u725b",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdERMb2ZkR1d1ZElTVEVIdllrT0p2c0ZwQWdlQzVNX0xsTzlMSmY4NXo0RjJOWUtxUUZrWGprcVFIY3hUYVJhdGpkME5KbEhXcWVKRlBKSU4zNkZiUTB2cDV5M0dMZHJ6OElfVGdkY05tTVVWR2NUZUtPS0toR3BmRFpNRWF1dGdkY2RVLWljdEhpeUpjVkREaC1iMTB5QQ?oc=5",
-   "published": "Fri, 18 Dec 2026 08:48:46 GMT",
-   "query": "VNQ ETF"
-  },
-  {
-   "source": "gnews:VNQ",
-   "title": "How Do 139 REIT Holdings in Vanguard Real Estate ETF (NYSEARCA:VNQ) Fare Against a Possible Fed Hike? - kalkine.ca",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNczRNcGlIRU1rRF9IM2g5aWhERWV2Y2E5ZUpGTmVtaHppWGtiQTF5M2Y0RG83SWc1Rzl0b2FvbkhUMHp0cnZNcmstS25uZjU3aGRoZHZ1RFRRVFZGT2dSTjdMWVo3V1ZzSG9iUnFYTlpybkhQSUl5ZG1Nd3hoUjU4elRYVnBZQndPNDFRMnJVSXIxLVRpWHhyNW15VWx2aHNUN0NhRHB2N2RQT0NTeXBpYWNMY1RBOHVJWWZvZEdsY3hKZ2JlTFhpSUhKOER2VVU4aUdMZ1V3?oc=5",
-   "published": "Wed, 09 Dec 2026 12:21:00 GMT",
-   "query": "VNQ ETF"
-  },
-  {
-   "source": "gnews:VNQ",
-   "title": "XLRE vs. VNQ: Which Real Estate ETF Is Better for Long-Term Income Investors? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOFlKaTE5THV1eTk2bE5FWWJyeFJOTFZMVG5iVFVsNEo0UFh0dnllSTlQRDVQSnJGZ2RCdjY0ZEpuTTk2ZjJHd05ad0w2QWMtQXZ6Y2R2a1BGVi0ybkZMMkhwYWZqTnQ0aGU2WTI1M0s4OU1vUVlrMlVDTXdJRkpFTVN0Zzhub1RPWlpKS0FB?oc=5",
-   "published": "Thu, 18 Jun 2026 07:00:00 GMT",
-   "query": "VNQ ETF"
-  },
-  {
-   "source": "gnews:AVGO",
-   "title": "META_TITLE_QUOTE - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0wbUFFTHVjY3Y2NnVfT0FyRU1lWnlWckdvZTdnRFVRWG5HSkk4cUpYWURXX2JWX0dWTktuUGFrVUU2Ty0xTEJKVlE5OW1QUQ?oc=5",
-   "published": "Fri, 18 Dec 2026 00:45:06 GMT",
-   "query": "AVGO stock"
-  },
-  {
-   "source": "gnews:AVGO",
-   "title": "Should You Sell Broadcom Stock After a 20% Rally Since Its Earnings Report? - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUmZZN041SEJEeVlZcU1Oc3d5U2FYdzVuaDA5bVpjTk1VVlAwLXQ3SjM2ZURJOEZZWjI0RkZEcm9NUXpQcU5KNl8zSTlxRXpoRllQbHc2bUprVVJqV2lCdmxYR2RHOWRtaks1b3hGc0VmaFR1NGZ2cVVHUEplWmp0aGtnVnBhdm14VVItZ3FsWEVjNjhsUmhfbmJob2tOQQ?oc=5",
-   "published": "Fri, 18 Dec 2026 23:37:00 GMT",
-   "query": "AVGO stock"
-  },
-  {
-   "source": "gnews:AVGO",
-   "title": "Broadcom (NASDAQ:AVGO) Stock Rises as Bernstein Names It Top AI Chip Pick - Stocks Down Under",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB2LURael9HbU9WM0MzdFhHTTBhWjM2MkZXMjhGLVBLaEtlRVBoeE5hU3FHSWo0LUpTRjd1T3NiMnN6Q0NQUEJuRVhHUTcxRUpwbkpsaW1oQVVObzlmTUF2MWo2cVVGQ1hCdzRobjBTZWNEOHJHRENUV2xn?oc=5",
-   "published": "Tue, 15 Dec 2026 19:27:42 GMT",
-   "query": "AVGO stock"
-  },
-  {
-   "source": "gnews:AVGO",
-   "title": "If You Buy Broadcom (AVGO) Stock Below $400 Per Share, Could It Make You a Millionaire? - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYnRQdExzV1haS2tTWlJVNHNPcUVSZDA1ai1ZU3hBOFByWDJjWW4zWmZiRTBXVHBROFh6Y0tnSXcwSElmWE5HNk9vU2QtR1FvMUw3dWVsRlRMU01zMmlWemhLVDJMSDZBemRITktNbzhDUkVYQXJ1SkdCaE9STFA1eDRxcHZkUVhUUk1RY05jTlV0QTRtQjZleGgya3d2RDB6dzNZY3VGeUlzTTNpSXExTmF4bw?oc=5",
-   "published": "Thu, 17 Dec 2026 21:00:02 GMT",
-   "query": "AVGO stock"
-  },
-  {
-   "source": "gnews:AVGO",
-   "title": "Why Is Broadcom Stock Trading Lower Friday? - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPczUxblR5cWR4cmFTYzM2M3dUNGg3QXFYZ3pXTU9GUzVod1J4dEVKTktyaDY1X2ZNcWx3ZUlzODZIVFNQLXZPOG9VV2s4QXU2UVhKVW5Za29lbEt6YkJFTWk4S0doZUpVdWpFdkJnNHB5OGNzMDMtRDE2QWRWRlU2R1VNbFgtWTN5U3RfVkR2SXd1RFpfaEw2TzJkUQ?oc=5",
-   "published": "Fri, 18 Dec 2026 12:23:07 GMT",
-   "query": "AVGO stock"
-  },
-  {
-   "source": "gnews:AVGO",
-   "title": "Broadcom Stock Forecast: AVGO Holds $384 After 7.87% Surge on $125B AI Guide; $389.64 Break Opens $440 - TradingNEWS",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbHREbTJobm5IdmxVUlhpRHFWXzA1X3drRHp0WlR3OFFlX3RfMUptY1M4Wi1NTlpoRURndWh0c1Rtck5pVG1uMmZadGh2QU95czFtSnFLS3I1QThmVThOZjRMN3BkMnNLVGlrM3VZcVdzWmNKeHVhZEdveGt5azFZSFhmUXJhV3JFZTVVUFdBbHpCdTVIZnRSYUsyaU40WE9TdmtkbnllUFJlb2xERmdCWjYtNl82aUUwbXhyUkEwa3FTUUdveGstV3pTSnBvdlIwcGdFYWtn?oc=5",
-   "published": "Fri, 18 Dec 2026 18:05:29 GMT",
-   "query": "AVGO stock"
   },
   {
    "source": "gnews:COST",
    "title": "NVIDIA Corporation (NVDA) stock price, news, quote and history - Yahoo Finance Australia",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Nb3Qya2dEajFPaUk5dEVveFlBb0lMSjVhTXBHYldhYUI1TlAwUXYxZjFoZHhmRURWd3BRTjRZVDk1REF1NXNOUzRXWFhkT2d4b1E?oc=5",
-   "published": "Fri, 18 Dec 2026 17:58:26 GMT",
-   "query": "COST stock"
-  },
-  {
-   "source": "gnews:COST",
-   "title": "'Just a price taker': ACCC reveals $122 gap in container costs hitting growers - Stock Journal",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPN1JKT0NaWnFjb0hfeGVvTXV3dDZjdVA5dm1DV1dZcVIwMDVfbm04c2VZMHlRTDZMaHBjZ3ZLYmo4Wk11QUZmVzZwdjJXMG1MSzlqRWtIbXgwM3N4d3FwTzE1M04tSGJZbW1OMnNlSVA4T3hWVEdBemFhVHRsRmktSWN1R3pnM0hrZmk5eEhWRVNacGVNS3JiU0tCeW9IVm9yTEhiS1JuNVV6ZUtrQnc?oc=5",
-   "published": "Fri, 18 Dec 2026 08:30:02 GMT",
+   "published": "Sat, 19 Dec 2026 00:30:41 GMT",
    "query": "COST stock"
   },
   {
@@ -758,171 +575,59 @@
   },
   {
    "source": "gnews:COST",
-   "title": "Community Healthcare Trust Incorporated Stock 12\u2011Month Price Target Cut to $16.5, Implies 5% Upside - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPeXpQS3hoOWd4cGZxSEh4ZV9ZTWFWM1J3ZzN5T3lkc3EyX2RyUjhjOUp3b2dmMUxQUS1wcEdRYkdfdFRoUmNFTFYycXphMU01ODIzZHpwUmdUNGI5VkRVWVJYZVoyNXpTbjJfUFRnOF94YjVEaGg1SXpSRF9Pd2ZwVGw2VFY5eXJ4eEV1M3FLQXFCYklwZGxsOXBiMnlFUkE1eWs3MEJHN0pDc2k3VmJsZWVIdEJkY1RIUjZpbHMydS1xdXVTVWVBRHZjUVRrV193UFBKZjVCUnlrc0tYOGV3QUVMdTd1dk1DcWhLV3RJQQ?oc=5",
-   "published": "Fri, 18 Dec 2026 19:20:00 GMT",
+   "title": "Target Stock Is Up About 66% in 2026. Here's the Price at Which I Think It's a Buy. - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQVF1b05VNm91bHRQc05yVkJkd01qdnJpY2gxeXR5d2ZNNkk5QS0zYlY5TjZ4Y0FlaWdxcS1teUVLQzhyYjNGOVh0UzBYaWw2R0UxcGpGa28yVTdnVXRLYnV3UElSakRhWURObjVIemZPYzZ6am9lQ1FhSzJfQml2Y1JVSktSaFJOa3JGVF90XzZhVEhtWXVhNW4wWjI2UnhkSWFhMmhrVklWOUw0dHhLd1VDbzJtY2JiTFh1RUZyUHM?oc=5",
+   "published": "Sat, 19 Dec 2026 01:23:00 GMT",
    "query": "COST stock"
   },
   {
-   "source": "gnews:AMZN",
-   "title": "Amazon Stock Rises as CEO Eyes $1 Trillion in AWS Revenue - Stocks Down Under",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZaWxrVlE2aU5abDcwaVlVWVlrQ2ZNc3VFdFVsaEdFaV9FNVFhVFp6Q3FtV3RydWVEN0t1N1RVVmpwa0NVNFc4Mnc4d1JhYUdpQUdNYzJMUzNDUHphblFUd1hMR2V2UDVXV2w5MElELVAwTHZfS21qc0xtWnZjVTg?oc=5",
-   "published": "Thu, 17 Dec 2026 21:24:55 GMT",
-   "query": "AMZN stock"
+   "source": "gnews:COST",
+   "title": "AI stocks extend rebound as Wall Street notches a third straight gain - CommBank",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSGRiOF9zMXFnM2lKMWFDNUF2ZmZKaUZkMmQ4VFFIcmxaYzFzZ2U2M2ZlQkU4SGxIZjRSOTdTYzlnVjVmbUF2ckRORHdOVW1QanBZckxGT1hjWGVhQXVkblpDV0I5UkxyenhlUEFWNUdxQzhPcWYxOXJVd3ZWcGhvM0h0SEliS09HaDBPVFE2aWIwdVJGUjdpREE4Q3Q4R1JHMDNsZG1RT3YxV1EtLWdWQ3AwOVRfQQ?oc=5",
+   "published": "Wed, 02 Dec 2026 08:00:00 GMT",
+   "query": "COST stock"
   },
   {
-   "source": "gnews:AMZN",
-   "title": "Prediction: Amazon Stock Will Be Worth This Much by the End of 2027 - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQV2FWaXREOUtJd3BGQXZFRldHbmFkQTR5MUxYSlVlQ0VhTUpFRkdQN3YxNlFNbHhSWlNhOFR2X2Q3eXFSN015MFJ4TFh0Y3JfWWd0a0c2RGEzLUJIaWxPclYzWFo4RkhsejBhX3UzQ3JmVXlnOFR2SENtNzY1S28tQUVrTW0zVW9KdzVz?oc=5",
-   "published": "Tue, 15 Dec 2026 21:24:00 GMT",
-   "query": "AMZN stock"
+   "source": "gnews:XRO.AX",
+   "title": "CITIWARRANTS 65.0537 XRO MINI LONG (ASX:XROKOD) - www.intelligentinvestor.com.au",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcXpkbjhrdEdhbFJsRDYzOGF3dUxHQ2trTWFnS1JNZGVvaXV2MkVaQ3k4TTBfdHZwcnc0TjlpclVkT2tlSUFGMGxLSU9qMjJ3ZWlHMU8ycGdycmpqY1JYSDhyTWRWeGRjenlfWF90dFpNZDc0MEZTMDVDUlZLMHItN0hEcGFWWHFUdHF5V2pPT2Y5Z2t0?oc=5",
+   "published": "Fri, 18 Dec 2026 14:12:37 GMT",
+   "query": "XRO ASX shares"
   },
   {
-   "source": "gnews:AMZN",
-   "title": "Nike's stock slide began with its 2019 Amazon exit and CEO changes - qz.com",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9kMUt6VkVVRnRYcnNGbDFKN0hzRFRGd2gtcHFUYVJaZkoxMWRIU053X1RZX3hhTm9wQ1lncU5RSzZyOFVnSVZINHVaWVdmd0J6RW4wYnFRQkY?oc=5",
-   "published": "Fri, 18 Dec 2026 14:12:01 GMT",
-   "query": "AMZN stock"
+   "source": "gnews:XRO.AX",
+   "title": "Xero (ASX:XRO) Shares Edge Up as Payments Expansion and Buyback Plans Define FY27 Outlook - Kalkine",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOazNKc3J6TXpIc0lOZ2REMHJuQTRYMFBZQkRRWFpfaUptdmxqRVVnNVctS1RTQ0UwenpvRGs3OW94eDVTVkhNZ2Z6OG13amZDd3RYWHRVZ0ZaSXI0VlltMFFZNFlvbWNRazNuWjk2V21Db3FzMzJsVGd4T0dZT1NIMVB3R1dHT2QweXRta1VGaDNJVTNfTDZmOXRGUS1tRjJtOXhKRV83d1I1Q0VCejdVUngyV2tNTC1kNF9zeUw0Ym5icFQ5QW1Wd3l1aw?oc=5",
+   "published": "Thu, 17 Dec 2026 07:44:00 GMT",
+   "query": "XRO ASX shares"
   },
   {
-   "source": "gnews:AMZN",
-   "title": "What Pushed Amazon (NASDAQ:AMZN) Up 3.65% to a USD 259.43 Close During the Tech Recovery? - Kalkine",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQUtkVllVdGM2MzNpa1BqU1QtTTFOMVp6ZUQyeG9CWEVBZjNnakhnYk1oaU9vZ1RQdmQ1cE5zcHB2RkU2bG5PMFREUFU1cGtidzUwQ1ZBSUFLTVdmUEpHb2E2aC02VW1ZS1oyU25HbmFCU2NlQlJjRmRsUVh2a2hqUHN0ZUVjRlNjLTk4dnJIUk5HWm9KZU45eGZUb1JPR29IY09ZZDd4U3VwcWlHU1kwVVV2T09BbnQyWFpjZEJR?oc=5",
-   "published": "Fri, 18 Dec 2026 16:09:00 GMT",
-   "query": "AMZN stock"
+   "source": "gnews:XRO.AX",
+   "title": "Xero Shares Back Above A$80 After 46% Bounce: The Latest - TheBull.com.au",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUXRBNTZhazRPOGxvV2ZGcHMycWtGcDcwbC1xZk9XMmVybzAwdm1xRklwNENkNTVzYVl1TUxleXptckxWMjRJOThvNUVsa1pLdUZTT3FJYUZoclZGYVRSUFY5cmtTam9sLUtnbUhsUDRtVW44RU5hZF92cHFyd2F2azBpRVFDYlJUTXc?oc=5",
+   "published": "Tue, 15 Dec 2026 19:01:05 GMT",
+   "query": "XRO ASX shares"
   },
   {
-   "source": "gnews:AMZN",
-   "title": "Can Amazon Stock Gain 30% In Three Years? - Trefis",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYmUxWFczZVJCWTlGdE8wYTh2OXdJZmFPQnlfRHBCWFlkYnZPVkJ2aDNiM29lZ214cFYyVDhmQXVXU05KcmN0X0ZNdmtxVmxZS1kxUHFPQ3lvTW5nOWUtekhtLXhNaWVPUkZmT29yOHNES3pmR0duWDlPeFJEa3hxVGtudkV3TzVpX2p5Rk5R?oc=5",
-   "published": "Fri, 18 Dec 2026 15:40:53 GMT",
-   "query": "AMZN stock"
+   "source": "gnews:XRO.AX",
+   "title": "Despite post earnings rally ASX share still cheap - Morningstar Australia",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbkZEXzlWNWp2WWVzNXc5RTNDRHF5OWtXRXpJOEFwcVFTWVJpVHU0V09HWEw4YnF5SEwzNUlpYjJuay1ZV1U5dmtISUZzN3ZwTDVkQWNKdmlqc1drbkJLbzNqZTVJTWYyTTZMbzBrLWh5dmJObE1ndFN5X1FlUTQxeTluOHczSmh3d0FIT19ib3U?oc=5",
+   "published": "Wed, 18 Nov 2026 08:00:00 GMT",
+   "query": "XRO ASX shares"
   },
   {
-   "source": "gnews:AMD",
-   "title": "AMD Stock $507: After a 22% Two-Day Jump on China Chip Hopes - FinanceFeeds",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVmk4TTdYMTd6WTl6LXpVWmQ4MElGUEdXbjVYZVFLcWhVZ2t3bHc5dmJBSk5FMHY4eV9VUXBvc0gxXzRtVTdBRUhwRzVydi1jTTFWc0llZEtOekM2N3dLVE9tMEZoWWY1R213V29FMEI4R2g3YXNXNUd6WVpzZFJNRHpFZHpTM0VCdERobVc3UklpZlVidnpJUTJfTld3R21mbTZ4UnZYS0YyYmZacDAzZQ?oc=5",
-   "published": "Sat, 19 Dec 2026 01:22:49 GMT",
-   "query": "AMD stock"
+   "source": "gnews:XRO.AX",
+   "title": "Is the latest market sell-off a golden opportunity to buy Xero shares? - The Motley Fool Australia",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYmpUZENaeGJrVVN1a0xLVzNmRVNQVGFPbGo5WWVFRlYzQ21HMjQ3N2pYTmtkdllZUlZseFloVXlva0lBSURqaGRRdWk3Nnl5NUdDY2U5OVlwMGVNSTZPRkNCVVNOVUowVks4bEZqSXFnOU5VeEJxOGpxNDFDb3h3UE1pY2dUQ2lsUHZTRVRPNEQycjVEV2pBRXNpa05Md0ZLY3E4MURoZw?oc=5",
+   "published": "Tue, 01 Dec 2026 08:00:00 GMT",
+   "query": "XRO ASX shares"
   },
   {
-   "source": "gnews:AMD",
-   "title": "AMD (NASDAQ:AMD) Stock Surges 12% as China Chip Export Hopes and Strong AI Demand Fuel Rally - Stocks Down Under",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9jNmFSXzFKdklOQ3VtRUUxUDZ3UmFZYXJxazh1WERyTWtVZThBaFJsdEloZTI2MGxTdVJyUWtqVlJBOE53YXRFaGh1OElHaUx6TzR3LUk4LWxZZ1paRkZDaExvc1Q2NE9DUE9ER19hcGl0RWNYbVdmckpTdmFhQQ?oc=5",
-   "published": "Thu, 17 Dec 2026 21:42:06 GMT",
-   "query": "AMD stock"
-  },
-  {
-   "source": "gnews:AMD",
-   "title": "What Lifted AMD (NASDAQ:AMD) 11.60% on December 17, and Has Friday's Premarket Slip Given Some of It Back? - Kalkine",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbGp6YkxkR21mQ0UwMy1EQnNRR0JPSDB1WEZKOUJtTTJSVDdrYzJDX3o5NGdtUGp3T2xRT0xfTEhlN3E3LXY2Sll0U1ZqOGFfV0FaajVCMkNYN3N0a1ZiNFlkUlpHZ1hWS1BwcXBobVJhRF82ZGgzb05mMVFsTFVsVUtMU2ROLWtmT01DSkswcFU4X1BraFlITElQRk9zcEx1ai1WMnRWcFJ1enhvRDcwM2ZYYzludzh1TTd5OGtVdHhlc1JqMF9GVFgxR1Q2Tllxb1Bv?oc=5",
-   "published": "Fri, 18 Dec 2026 16:09:00 GMT",
-   "query": "AMD stock"
-  },
-  {
-   "source": "gnews:AMD",
-   "title": "Why Did AMD Stock Jump? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMFNmNU9VTndCSTZtMlRNNmZEODI3OWpTX3NUTUNzT0VubnV5MVFFX1JURDJJV2tublNoaElVVDlkczlteE5mYUdQMzc4ejZXZjhmSHFhQVRZZHBMaGgwQld2N0o5Ukk0cFlfRk9iallEbks5dmlZV1VaYTRZUXBJdnROV2Z6cjdILVZtdWp1YV8?oc=5",
-   "published": "Thu, 17 Dec 2026 13:10:32 GMT",
-   "query": "AMD stock"
-  },
-  {
-   "source": "gnews:AMD",
-   "title": "AMD Shares Hold Gains After Thursday's Surge as Wells Fargo Names the Chipmaker Its Top AI Pick for 2027 - International Business Times Australia",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE93NHpXUDZuR3g2Ykh2b2hYMkxQRkF4cjhGZ0hIYTNHS3ZFNG9uLTdFZnhMOTFvRjdXa19yWjc5dEw2NXFhaFgtMzRUUFJVMy1DNk50bmRXN2g5cXVaQ3labmlZaG9PY2ludXFkN05rWjZtU2pJOG5zOUpEalo?oc=5",
-   "published": "Fri, 18 Dec 2026 17:36:06 GMT",
-   "query": "AMD stock"
-  },
-  {
-   "source": "gnews:AMD",
-   "title": "Donald Trump Just Sent AMD Stock Up 9% With One Reported Comment to Xi Jinping. Why You Shouldn\u2019t Chase the Rally Yet. - Barchart.com",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQZl9LRnlnMnR0M1RsNkdFSWVPSVVjZ3dzZDA0ZWNSam5kRWpMWF9BaENoX1diN204cndVaXZMWUVyTkJacUt3d0Rkd3RfTjBzeG9PTUFQSm9rbDRWN0dMZ1VKOG5JSDZvVjhQSDRRc2cwdW5zYy1EeHBSY2tmdUJvMDROcWpoTUp0dXl4cHFkWkRWbDFvRFAxOUJMVWhPS3FVMHBXWkJRWWo2OFA0U1JPalpFcTZYQnQyRGJwS0VKSmw2RzE1UGFvRDdVNERhcUdVRVN0YS13MmlPaHVvTmVObEVZc1NGSVVXQ1FuTm5QSQ?oc=5",
-   "published": "Fri, 18 Dec 2026 16:32:36 GMT",
-   "query": "AMD stock"
-  },
-  {
-   "source": "gnews:CSL.AX",
-   "title": "CITIWARRANTS 337.0851 CSL MINI SHORT (ASX:CSLKOQ) - www.intelligentinvestor.com.au",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdURLQ2FVU3p5S1lRVmtHb2loSHdaWFR5djFDNzJsRnFMaV9HU3ctTk1lRHQtaVc5MlpTNjVZc190NEYxallLWnJjVl9CSGwtMnpSQ1hRNzFqdWQ3c3BadzhfOC0xRF9CM09IV0JuSTdLRS1SNy14cTNqSUpwMGVlak83TDRiZmx5TFI2OEhibjdFbF9Db1hv?oc=5",
-   "published": "Fri, 18 Dec 2026 21:12:05 GMT",
-   "query": "CSL ASX shares"
-  },
-  {
-   "source": "gnews:CSL.AX",
-   "title": "3 things that could move the CSL share price in 2027 - The Motley Fool Australia",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVGRfZTMtaUxUUHJXSDdreG1Maklqcno4ZGd3bGdkd0tYRlZLNUlKU0VVTmY4SE9tY0dzd3BvazFwcE9Cem96dFYycnJJNHpHRGRvRlBnd3hjQmZyMFRWcVRxbV9TTGN6ekh4ZEhTZkF4NEpJTnNZUEJSMTQxUlJSOVJDcEdxRTZFWU83dXA5bmRjUQ?oc=5",
-   "published": "Fri, 18 Dec 2026 18:30:00 GMT",
-   "query": "CSL ASX shares"
-  },
-  {
-   "source": "gnews:CSL.AX",
-   "title": "Why did CSL shares fall? What the big brokers and history say about buying now - Market Index",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVWVkUUROeGZYR3d4clR1OW1UVzFSOWhHVGNDRWh4eW9DczcwcWFwYzFSdTI2U01Ndl9vSzlpSkJQVmIyV19qTTUycmc1eFZGVHhIbWtmX1lnMjRmdVpoLXpMejRxaWtFMXg5WlZQUkhDNjZfdmZZdFhERzJPamdjS0RXaS1fdTVObXVNb3ZYRGdBa0JYcVdmV1U0cnBqa0hwemNKTnJpYW12NnhMSjFHcklENA?oc=5",
-   "published": "Fri, 04 Dec 2026 08:00:00 GMT",
-   "query": "CSL ASX shares"
-  },
-  {
-   "source": "gnews:CSL.AX",
-   "title": "CSL (ASX:CSL) Buys Back AUD 12 Mn of Shares in a Day as Capital Management Continues - Kalkine",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ2QyNU1vV1pGdnB2LVMwU1pkMjhneXNRcHlVZTEtUEF4dmhBUVlra2ZpV01rR1JlNmNMZGNrWVktaTJhRWY0a0xUbVVsMWpHR2FSOWFST0RQZDhVRzAta2ZUUUstSXM5d0RBSUdPYm5wM0FqWFl2ZTVYWnRmR240bGZ1OUg0UDh1dnRuSkdhOWp5ZzNITzV4Q3E0YWpsWWxEN2NLWkZpb1doWDJMaTJNQnQydFVLTGhUeFFMTg?oc=5",
-   "published": "Wed, 16 Dec 2026 06:01:00 GMT",
-   "query": "CSL ASX shares"
-  },
-  {
-   "source": "gnews:CSL.AX",
-   "title": "Is CSL (ASX:CSL) Cheap After Competition Fears Hit The Shares? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcmVPVFJuX1NkLWpWdlVZNXFOLW5CX0dQVTJBWFpUbEtUOC1UZFhEMnhtMFZZcV9VWlBRVS03WXZ1ZVg4cFhFQURHcDduaFQtaHZTTEdfc09WbjFEc0V2N1VfVC1mUFZvblFXUXFhckxFdDVhak5ONWdUSWJMMVRVczdwME55Mk1jU1pnM2Z6cFFaUF9fT3l5YVd3?oc=5",
-   "published": "Tue, 15 Dec 2026 04:19:00 GMT",
-   "query": "CSL ASX shares"
-  },
-  {
-   "source": "gnews:CSL.AX",
-   "title": "248.00 CALL OPTION EXPIRING 21-JAN-2027 (ASX:CSLQM8) - www.intelligentinvestor.com.au",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYVYwdkpfUXBfeUlQZUtGUS1GY0hmY3h1OU41X1J4UmJOcmowbkluN3ZsdzRFTmN5OWQtY1Z3YllrZTg4MWVmaThyeXpPUVlFYmJMVmZKTy1xeEVoNjVWemlUdzNEVGFkWGpGRk1rUENJenRsRjAzYlRlR3BWb01jQXNhUm15UnRRbW1VdWtuRVRLMjBlYVZZZ3A5Yw?oc=5",
-   "published": "Fri, 18 Dec 2026 21:09:27 GMT",
-   "query": "CSL ASX shares"
-  },
-  {
-   "source": "gnews:ANZ.AX",
-   "title": "CITIWARRANTS 4.7522 ANZ MINI LONG (ASX:ANZKOE) - www.intelligentinvestor.com.au",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUlBDR2NuWGp0aDk2M2s0YXltUnBEWnJWRUg1bG1FVnkwc3RIMl9mYkwteWV1UFlXYzRQYjNYRHk5bF9KR3ZZT3JZU09aQVo2RHRrWW5mMDB6QWxwOXBiX2Rad3NRbnRxeGYxM3hSZUdPMml2cHBCRUJiNnRSSHFEYTU2cFlLbVJ2VlBWUmJseUdON0k?oc=5",
-   "published": "Fri, 18 Dec 2026 15:44:24 GMT",
-   "query": "ANZ ASX shares"
-  },
-  {
-   "source": "gnews:ANZ.AX",
-   "title": "What Do ANZ Group's (ASX:ANZ) Full-Year Result and ANZ 2030 Cost Savings Mean for the Bank? - Kalkine",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONkRnc1hOcVVzSWNnSFlwcXlIS3RSdTIyeWxMb3lDVHhqamxjRlF1anpPWmUtcGRNWTlPYm9waF9YZ3p0cjRSR2tmSVVWNER4a0VPWmpTbEZZNjVpLUV3UWZydVVkbWtaNHN0dGExYzZfNWxCbndmdG1ld3E2RDBBRFBwdE5rMW1Hd05WdmFrY1hheDFnUmNUeTBkWkpQUGZmd1dHZGVKRmhfUVUwemZGOW0xOXZfZGItVlBuckp5MTZmcFk3MEd4Z2tMMA?oc=5",
-   "published": "Thu, 17 Dec 2026 06:04:00 GMT",
-   "query": "ANZ ASX shares"
-  },
-  {
-   "source": "gnews:ANZ.AX",
-   "title": "ANZ Shares Hold Steady, Outperforming Big Four Peers - TheBull.com.au",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQlNIQjQwSDhsYkJSSGJtMmhkVEZtNFJiSk8taklLdmRIaXBHQnpnc2ZJeDNxU1lwUUFwU3M2UnRjT0RFQzBXZjJEVFNqb3FFX29qSWNPb0dHbzFnNGozZXNUOWtDMzhiWkYzUnlVNjJEOFpGUVUwMjc1NFl3RzcyV3FRdkdYYjg?oc=5",
-   "published": "Thu, 17 Dec 2026 18:32:27 GMT",
-   "query": "ANZ ASX shares"
-  },
-  {
-   "source": "gnews:ANZ.AX",
-   "title": "CITIWARRANTS 14.9389 ANZ SELF FUND INSTAL (S/L) 06 (ASX:ANZSO4) - www.intelligentinvestor.com.au",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOG4yTHp2SFgtamVNZ29EQ0VSZ0tfU2JtdnVLMHdnX1FzQy1US2pSaHQ3TXhfYjBBZ2ROcE0teDlJeTJVeWJYM095WWZSTGVyQ01PMGQ2TmN2dTB4Y2NSZWRvS25oWUUyb29SN0pwMEs2cWlsUU1YaXZkWjV0dFRVc2MxMmxMdlNzQWJaXzU2LWtBRDJMRmRHZGFDbEMzcmJoSWt2VFpGNA?oc=5",
-   "published": "Fri, 18 Dec 2026 03:40:01 GMT",
-   "query": "ANZ ASX shares"
-  },
-  {
-   "source": "gnews:ANZ.AX",
-   "title": "CITIWARRANTS 19.3195 ANZ SELF FUND INSTAL (S/L) 25 (ASX:ANZSO3) - intelligentinvestor.com.au",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZnViNGVlQW1EZW1BdzVrbHBONkhYaXRkakxaZWx1UjJrMVc4bjJSZ0t2bWtMTWtQcFNaVGRMM3kwcEg2QzBuMHBiUzJRYnJaOXN3UmZnaW83SkR5WV9ReVB5RnN1ZHZfc0Y4VDBCa0FNZzlxQlB3NTFkQThXWEozQWtPdWZGWUJ5Yk05WXg5bFB6bkR5eUNMVGlDaFNjLXlFTWlESGt5Zw?oc=5",
-   "published": "Wed, 16 Dec 2026 20:19:59 GMT",
-   "query": "ANZ ASX shares"
-  },
-  {
-   "source": "gnews:ANZ.AX",
-   "title": "CITIWARRANTS 24.9727 ANZ 25-NOV-32 INSTAL MINI (ASX:ANZJOE) - intelligentinvestor.com.au",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSkRia2wxNUF0THVNU2tkOFdfQlAzYXdUUmR2UVlWMzB3UUFiZF9lZHdZc29UNU1nOWVYUVBKemRUZGFHMXB6V2djU2h6UXdHeXlYc05XaFZnSDFPNlA0NFlicWF1UGRuX0hKRGRxdndHVE82RHFudkhLYjRoclJWMVhxdENpLXBTS1UtZ0VNX3N1LVJFNUdWQnFCaFRfZWFmVFlDSw?oc=5",
-   "published": "Mon, 14 Dec 2026 13:06:48 GMT",
-   "query": "ANZ ASX shares"
+   "source": "gnews:XRO.AX",
+   "title": "Xero (ASX:XRO) Keeps Buying Back Shares Every Day: How Much Has the Buyback Retired So Far? - Kalkine",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVS05WUVZX1FLcDFQN0h2dGdVck9rc3l4cHphbUVKWTkzNUpBTVc5Mk9iWk02WXV4VlpRdmlhR1p1eml2SEZfTGsxLTFPbG1UUHpqOHdIV2M2SkNxdWFVamtxY1R3YklmZ2R0dVFJQWlhUjJ6SDJHSzhydzF4NFNEWmRHM0RJNDJQS29hR1J3Qm93WmZTT3ljYk1nVl9pQmFEMDB6UU9WYlVxNWpzV3pXbHhod2p1LUpuTW9CZ2ZPZGoxaDA?oc=5",
+   "published": "Mon, 14 Dec 2026 06:34:00 GMT",
+   "query": "XRO ASX shares"
   },
   {
    "source": "gnews:TSLA",
@@ -961,10 +666,220 @@
   },
   {
    "source": "gnews:TSLA",
-   "title": "Tesla's Next Rally Is Taking Shape (Rating Upgrade) (NASDAQ:TSLA) - Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9CbUM1aWJNanZzOGNZSUowM0phSGQxTHdRdTh1R0FlNU9hUWJYeTZpVm40aHlvZzN5TmFfd1loSHVnNU9GWkp5RXA4VVV2Yl83Y3pqdlk1VnIwRElMR0FNOTNFcGJwMWg3TTZxdUZQVmJTaWlZU2R1LXJCbWhqUQ?oc=5",
-   "published": "Fri, 18 Dec 2026 15:44:49 GMT",
+   "title": "TSLA vs. GM: Which Auto Stock Offers Better Value Going Into 2027? - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOek93MFNtR25yYjZnU2ozQi1BaG96c2RTVTNfcEZTalMwTUFTOTN3aW94V1EtUjNUaWRneDZXbWp1OHY1Q3VjS3VDanBDcjJKUVZ4c2U1V3FXaEttSWdmWUVtVUR6bHRzZXkxd1VwT3EyLVctUEpSc0JMNWZKczJ5anllN2RxWGF0SWpZSTBqMjIzaEli?oc=5",
+   "published": "Thu, 17 Dec 2026 15:11:00 GMT",
    "query": "TSLA stock"
+  },
+  {
+   "source": "gnews:VNQ",
+   "title": "Can 139 Stocks Inside Vanguard Real Estate ETF (NYSEARCA:VNQ) Absorb a Fed Rate Increase? - Kalkine",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMnhYTTd3Y0U2OW40TmFIY1hybjFLYkJTNTRPdHVLamxDYmRQQkFaVGZnN1RKQW9HczhZemN3Nko4WmtpbDduRjZPeFdhdlRsRGg1SVVhS2tVVlo5M2lPRXBCTU9SV0hCbktZQUJGMWhwRXNGTTZHTS1yTDJFV3dhTi1XOWtLWlJWR1RNN2V0RnFLVDRTMk10S09kaWNLTEd6NlU1eTRDUTdrTUp1QXNFVl9Fa0N2VmRORFltNDA0Rm5GaG1FZUJfbmNzcw?oc=5",
+   "published": "Wed, 09 Dec 2026 12:20:00 GMT",
+   "query": "VNQ ETF"
+  },
+  {
+   "source": "gnews:VNQ",
+   "title": "How to Buy Vanguard Real Estate ETF (VNQ) - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWHVGaEFMTGYzRFJrTi1ESnRkM0Zhb0luUlI1MFhkdExacjBHNm5TSzlYWWRHeDltTGU4U2pxdHhKdlZsZm5oZl92eEVEYzlkLVBXa2ZFVTA3VXFURWdQOUN4TG9XM0V4SUgzTVFNUzIyanY2Mk5VbzF3V3phdlFxOQ?oc=5",
+   "published": "Tue, 01 Dec 2026 08:00:00 GMT",
+   "query": "VNQ ETF"
+  },
+  {
+   "source": "gnews:VNQ",
+   "title": "YVNQ ETF | IncomeShares Vanguard Real Estate (VNQ) Options ETP - GuruFocus",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pMXdieXV3TmNtNDZvZjhFODlZTk93V3lxS2NRN0J1ZlhiVzNwTFh5dGNaU3YzSjZzQVFBTXQ5WTN2OGppbTZJbWtUNWxlOUdLbjhVdXk0aDQyZw?oc=5",
+   "published": "Fri, 18 Dec 2026 16:12:57 GMT",
+   "query": "VNQ ETF"
+  },
+  {
+   "source": "gnews:VNQ",
+   "title": "Vanguard Real Estate ETF To Go Ex-Dividend On December 21st, 2026 With 0.7949 USD Dividend Per Share - \u5bcc\u9014\u725b\u725b",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdERMb2ZkR1d1ZElTVEVIdllrT0p2c0ZwQWdlQzVNX0xsTzlMSmY4NXo0RjJOWUtxUUZrWGprcVFIY3hUYVJhdGpkME5KbEhXcWVKRlBKSU4zNkZiUTB2cDV5M0dMZHJ6OElfVGdkY05tTVVWR2NUZUtPS0toR3BmRFpNRWF1dGdkY2RVLWljdEhpeUpjVkREaC1iMTB5QQ?oc=5",
+   "published": "Fri, 18 Dec 2026 08:48:46 GMT",
+   "query": "VNQ ETF"
+  },
+  {
+   "source": "gnews:VNQ",
+   "title": "How Do 139 REIT Holdings in Vanguard Real Estate ETF (NYSEARCA:VNQ) Fare Against a Possible Fed Hike? - kalkine.ca",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNczRNcGlIRU1rRF9IM2g5aWhERWV2Y2E5ZUpGTmVtaHppWGtiQTF5M2Y0RG83SWc1Rzl0b2FvbkhUMHp0cnZNcmstS25uZjU3aGRoZHZ1RFRRVFZGT2dSTjdMWVo3V1ZzSG9iUnFYTlpybkhQSUl5ZG1Nd3hoUjU4elRYVnBZQndPNDFRMnJVSXIxLVRpWHhyNW15VWx2aHNUN0NhRHB2N2RQT0NTeXBpYWNMY1RBOHVJWWZvZEdsY3hKZ2JlTFhpSUhKOER2VVU4aUdMZ1V3?oc=5",
+   "published": "Wed, 09 Dec 2026 12:21:00 GMT",
+   "query": "VNQ ETF"
+  },
+  {
+   "source": "gnews:VNQ",
+   "title": "XLRE vs. VNQ: Which Real Estate ETF Is Better for Long-Term Income Investors? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOFlKaTE5THV1eTk2bE5FWWJyeFJOTFZMVG5iVFVsNEo0UFh0dnllSTlQRDVQSnJGZ2RCdjY0ZEpuTTk2ZjJHd05ad0w2QWMtQXZ6Y2R2a1BGVi0ybkZMMkhwYWZqTnQ0aGU2WTI1M0s4OU1vUVlrMlVDTXdJRkpFTVN0Zzhub1RPWlpKS0FB?oc=5",
+   "published": "Thu, 18 Jun 2026 07:00:00 GMT",
+   "query": "VNQ ETF"
+  },
+  {
+   "source": "gnews:AVGO",
+   "title": "Broadcom (AVGO) Stock May Be 28% Below Fair Value After Raised AI Outlook - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ2hSVmFHQ1VSaGxPZnEtZUJMekZHUEtnVVZSQ3JyVjRWdVlFblpyXzVIclB3QUdLaFN2MTFUQXdSaHR1T1NEeEh6UEhrUUdnaFNZX3Q4VlBKS3RfVGctVUlGRmVFSTNjc1JsbjhNNDFFZGI0enEtNFJsc000V1h6Z25DTFBHUGE0aFoxMDFaR3dSVEpfOVE?oc=5",
+   "published": "Fri, 18 Dec 2026 18:09:33 GMT",
+   "query": "AVGO stock"
+  },
+  {
+   "source": "gnews:AVGO",
+   "title": "Should You Sell Broadcom Stock After a 20% Rally Since Its Earnings Report? - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUmZZN041SEJEeVlZcU1Oc3d5U2FYdzVuaDA5bVpjTk1VVlAwLXQ3SjM2ZURJOEZZWjI0RkZEcm9NUXpQcU5KNl8zSTlxRXpoRllQbHc2bUprVVJqV2lCdmxYR2RHOWRtaks1b3hGc0VmaFR1NGZ2cVVHUEplWmp0aGtnVnBhdm14VVItZ3FsWEVjNjhsUmhfbmJob2tOQQ?oc=5",
+   "published": "Fri, 18 Dec 2026 23:37:00 GMT",
+   "query": "AVGO stock"
+  },
+  {
+   "source": "gnews:AVGO",
+   "title": "Broadcom (NASDAQ:AVGO) Stock Rises as Bernstein Names It Top AI Chip Pick - Stocks Down Under",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB2LURael9HbU9WM0MzdFhHTTBhWjM2MkZXMjhGLVBLaEtlRVBoeE5hU3FHSWo0LUpTRjd1T3NiMnN6Q0NQUEJuRVhHUTcxRUpwbkpsaW1oQVVObzlmTUF2MWo2cVVGQ1hCdzRobjBTZWNEOHJHRENUV2xn?oc=5",
+   "published": "Tue, 15 Dec 2026 19:27:42 GMT",
+   "query": "AVGO stock"
+  },
+  {
+   "source": "gnews:AVGO",
+   "title": "If You Buy Broadcom (AVGO) Stock Below $400 Per Share, Could It Make You a Millionaire? - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYnRQdExzV1haS2tTWlJVNHNPcUVSZDA1ai1ZU3hBOFByWDJjWW4zWmZiRTBXVHBROFh6Y0tnSXcwSElmWE5HNk9vU2QtR1FvMUw3dWVsRlRMU01zMmlWemhLVDJMSDZBemRITktNbzhDUkVYQXJ1SkdCaE9STFA1eDRxcHZkUVhUUk1RY05jTlV0QTRtQjZleGgya3d2RDB6dzNZY3VGeUlzTTNpSXExTmF4bw?oc=5",
+   "published": "Thu, 17 Dec 2026 21:00:02 GMT",
+   "query": "AVGO stock"
+  },
+  {
+   "source": "gnews:AVGO",
+   "title": "Why Is Broadcom Stock Trading Lower Friday? - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPczUxblR5cWR4cmFTYzM2M3dUNGg3QXFYZ3pXTU9GUzVod1J4dEVKTktyaDY1X2ZNcWx3ZUlzODZIVFNQLXZPOG9VV2s4QXU2UVhKVW5Za29lbEt6YkJFTWk4S0doZUpVdWpFdkJnNHB5OGNzMDMtRDE2QWRWRlU2R1VNbFgtWTN5U3RfVkR2SXd1RFpfaEw2TzJkUQ?oc=5",
+   "published": "Fri, 18 Dec 2026 12:23:07 GMT",
+   "query": "AVGO stock"
+  },
+  {
+   "source": "gnews:AVGO",
+   "title": "Broadcom Stock Forecast: AVGO Holds $384 After 7.87% Surge on $125B AI Guide; $389.64 Break Opens $440 - TradingNEWS",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbHREbTJobm5IdmxVUlhpRHFWXzA1X3drRHp0WlR3OFFlX3RfMUptY1M4Wi1NTlpoRURndWh0c1Rtck5pVG1uMmZadGh2QU95czFtSnFLS3I1QThmVThOZjRMN3BkMnNLVGlrM3VZcVdzWmNKeHVhZEdveGt5azFZSFhmUXJhV3JFZTVVUFdBbHpCdTVIZnRSYUsyaU40WE9TdmtkbnllUFJlb2xERmdCWjYtNl82aUUwbXhyUkEwa3FTUUdveGstV3pTSnBvdlIwcGdFYWtn?oc=5",
+   "published": "Fri, 18 Dec 2026 18:05:29 GMT",
+   "query": "AVGO stock"
+  },
+  {
+   "source": "gnews:AMZN",
+   "title": "META_TITLE_QUOTE - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5wLXdlSm5MT0hsWEI2RjNWUHB6R3FYWEYzbi0ydDM4NGFScjNIZmYwYlpGQzRVWmdrVHJHcnRJdFdrMkxFczJqYnE2VFNWQQ?oc=5",
+   "published": "Thu, 17 Dec 2026 02:56:02 GMT",
+   "query": "AMZN stock"
+  },
+  {
+   "source": "gnews:AMZN",
+   "title": "Amazon Stock Rises as CEO Eyes $1 Trillion in AWS Revenue - Stocks Down Under",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZaWxrVlE2aU5abDcwaVlVWVlrQ2ZNc3VFdFVsaEdFaV9FNVFhVFp6Q3FtV3RydWVEN0t1N1RVVmpwa0NVNFc4Mnc4d1JhYUdpQUdNYzJMUzNDUHphblFUd1hMR2V2UDVXV2w5MElELVAwTHZfS21qc0xtWnZjVTg?oc=5",
+   "published": "Thu, 17 Dec 2026 21:24:55 GMT",
+   "query": "AMZN stock"
+  },
+  {
+   "source": "gnews:AMZN",
+   "title": "Prediction: Amazon Stock Will Be Worth This Much by the End of 2027 - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQV2FWaXREOUtJd3BGQXZFRldHbmFkQTR5MUxYSlVlQ0VhTUpFRkdQN3YxNlFNbHhSWlNhOFR2X2Q3eXFSN015MFJ4TFh0Y3JfWWd0a0c2RGEzLUJIaWxPclYzWFo4RkhsejBhX3UzQ3JmVXlnOFR2SENtNzY1S28tQUVrTW0zVW9KdzVz?oc=5",
+   "published": "Tue, 15 Dec 2026 21:24:00 GMT",
+   "query": "AMZN stock"
+  },
+  {
+   "source": "gnews:AMZN",
+   "title": "Nike's stock slide began with its 2019 Amazon exit and CEO changes - qz.com",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9kMUt6VkVVRnRYcnNGbDFKN0hzRFRGd2gtcHFUYVJaZkoxMWRIU053X1RZX3hhTm9wQ1lncU5RSzZyOFVnSVZINHVaWVdmd0J6RW4wYnFRQkY?oc=5",
+   "published": "Fri, 18 Dec 2026 14:12:01 GMT",
+   "query": "AMZN stock"
+  },
+  {
+   "source": "gnews:AMZN",
+   "title": "Can Amazon Stock Gain 30% In Three Years? - Trefis",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYmUxWFczZVJCWTlGdE8wYTh2OXdJZmFPQnlfRHBCWFlkYnZPVkJ2aDNiM29lZ214cFYyVDhmQXVXU05KcmN0X0ZNdmtxVmxZS1kxUHFPQ3lvTW5nOWUtekhtLXhNaWVPUkZmT29yOHNES3pmR0duWDlPeFJEa3hxVGtudkV3TzVpX2p5Rk5R?oc=5",
+   "published": "Fri, 18 Dec 2026 15:40:53 GMT",
+   "query": "AMZN stock"
+  },
+  {
+   "source": "gnews:AMZN",
+   "title": "What Pushed Amazon (NASDAQ:AMZN) Up 3.65% to a USD 259.43 Close During the Tech Recovery? - Kalkine",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQUtkVllVdGM2MzNpa1BqU1QtTTFOMVp6ZUQyeG9CWEVBZjNnakhnYk1oaU9vZ1RQdmQ1cE5zcHB2RkU2bG5PMFREUFU1cGtidzUwQ1ZBSUFLTVdmUEpHb2E2aC02VW1ZS1oyU25HbmFCU2NlQlJjRmRsUVh2a2hqUHN0ZUVjRlNjLTk4dnJIUk5HWm9KZU45eGZUb1JPR29IY09ZZDd4U3VwcWlHU1kwVVV2T09BbnQyWFpjZEJR?oc=5",
+   "published": "Fri, 18 Dec 2026 16:09:00 GMT",
+   "query": "AMZN stock"
+  },
+  {
+   "source": "gnews:CSL.AX",
+   "title": "CITIWARRANTS 337.0851 CSL MINI SHORT (ASX:CSLKOQ) - www.intelligentinvestor.com.au",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdURLQ2FVU3p5S1lRVmtHb2loSHdaWFR5djFDNzJsRnFMaV9HU3ctTk1lRHQtaVc5MlpTNjVZc190NEYxallLWnJjVl9CSGwtMnpSQ1hRNzFqdWQ3c3BadzhfOC0xRF9CM09IV0JuSTdLRS1SNy14cTNqSUpwMGVlak83TDRiZmx5TFI2OEhibjdFbF9Db1hv?oc=5",
+   "published": "Fri, 18 Dec 2026 21:12:05 GMT",
+   "query": "CSL ASX shares"
+  },
+  {
+   "source": "gnews:CSL.AX",
+   "title": "Why did CSL shares fall? What the big brokers and history say about buying now - Market Index",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVWVkUUROeGZYR3d4clR1OW1UVzFSOWhHVGNDRWh4eW9DczcwcWFwYzFSdTI2U01Ndl9vSzlpSkJQVmIyV19qTTUycmc1eFZGVHhIbWtmX1lnMjRmdVpoLXpMejRxaWtFMXg5WlZQUkhDNjZfdmZZdFhERzJPamdjS0RXaS1fdTVObXVNb3ZYRGdBa0JYcVdmV1U0cnBqa0hwemNKTnJpYW12NnhMSjFHcklENA?oc=5",
+   "published": "Fri, 04 Dec 2026 08:00:00 GMT",
+   "query": "CSL ASX shares"
+  },
+  {
+   "source": "gnews:CSL.AX",
+   "title": "3 things that could move the CSL share price in 2027 - The Motley Fool Australia",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVGRfZTMtaUxUUHJXSDdreG1Maklqcno4ZGd3bGdkd0tYRlZLNUlKU0VVTmY4SE9tY0dzd3BvazFwcE9Cem96dFYycnJJNHpHRGRvRlBnd3hjQmZyMFRWcVRxbV9TTGN6ekh4ZEhTZkF4NEpJTnNZUEJSMTQxUlJSOVJDcEdxRTZFWU83dXA5bmRjUQ?oc=5",
+   "published": "Fri, 18 Dec 2026 18:30:00 GMT",
+   "query": "CSL ASX shares"
+  },
+  {
+   "source": "gnews:CSL.AX",
+   "title": "CSL (ASX:CSL) Buys Back AUD 12 Mn of Shares in a Day as Capital Management Continues - Kalkine",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ2QyNU1vV1pGdnB2LVMwU1pkMjhneXNRcHlVZTEtUEF4dmhBUVlra2ZpV01rR1JlNmNMZGNrWVktaTJhRWY0a0xUbVVsMWpHR2FSOWFST0RQZDhVRzAta2ZUUUstSXM5d0RBSUdPYm5wM0FqWFl2ZTVYWnRmR240bGZ1OUg0UDh1dnRuSkdhOWp5ZzNITzV4Q3E0YWpsWWxEN2NLWkZpb1doWDJMaTJNQnQydFVLTGhUeFFMTg?oc=5",
+   "published": "Wed, 16 Dec 2026 06:01:00 GMT",
+   "query": "CSL ASX shares"
+  },
+  {
+   "source": "gnews:CSL.AX",
+   "title": "ASX 200 Stocks to Watch in 2027: CSL, BHP, Megaport and Seven More Names on Investors' Radar as Market Stalls - International Business Times Australia",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE12R0dBUHJQVTNQYVk1SG5BVWZ5VHZMaDB4V25GcDdOTWxBNVBTSUJ3MERCdXJMQ3ZhR2twSmNiS0NmNG1DQmdQXy02Uk5tQjRYV3pRMjFKZFlSdktDMDBGUEJ6NXZIeFo4SGlSb1lJU3hpU1ZjRjlmdjBhMA?oc=5",
+   "published": "Sat, 19 Dec 2026 03:27:23 GMT",
+   "query": "CSL ASX shares"
+  },
+  {
+   "source": "gnews:CSL.AX",
+   "title": "Is CSL (ASX:CSL) Cheap After Competition Fears Hit The Shares? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcmVPVFJuX1NkLWpWdlVZNXFOLW5CX0dQVTJBWFpUbEtUOC1UZFhEMnhtMFZZcV9VWlBRVS03WXZ1ZVg4cFhFQURHcDduaFQtaHZTTEdfc09WbjFEc0V2N1VfVC1mUFZvblFXUXFhckxFdDVhak5ONWdUSWJMMVRVczdwME55Mk1jU1pnM2Z6cFFaUF9fT3l5YVd3?oc=5",
+   "published": "Tue, 15 Dec 2026 04:19:00 GMT",
+   "query": "CSL ASX shares"
+  },
+  {
+   "source": "gnews:AMD",
+   "title": "AMD Stock $507: After a 22% Two-Day Jump on China Chip Hopes - FinanceFeeds",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVmk4TTdYMTd6WTl6LXpVWmQ4MElGUEdXbjVYZVFLcWhVZ2t3bHc5dmJBSk5FMHY4eV9VUXBvc0gxXzRtVTdBRUhwRzVydi1jTTFWc0llZEtOekM2N3dLVE9tMEZoWWY1R213V29FMEI4R2g3YXNXNUd6WVpzZFJNRHpFZHpTM0VCdERobVc3UklpZlVidnpJUTJfTld3R21mbTZ4UnZYS0YyYmZacDAzZQ?oc=5",
+   "published": "Sat, 19 Dec 2026 02:23:24 GMT",
+   "query": "AMD stock"
+  },
+  {
+   "source": "gnews:AMD",
+   "title": "AMD (NASDAQ:AMD) Stock Surges 12% as China Chip Export Hopes and Strong AI Demand Fuel Rally - Stocks Down Under",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9jNmFSXzFKdklOQ3VtRUUxUDZ3UmFZYXJxazh1WERyTWtVZThBaFJsdEloZTI2MGxTdVJyUWtqVlJBOE53YXRFaGh1OElHaUx6TzR3LUk4LWxZZ1paRkZDaExvc1Q2NE9DUE9ER19hcGl0RWNYbVdmckpTdmFhQQ?oc=5",
+   "published": "Thu, 17 Dec 2026 21:42:06 GMT",
+   "query": "AMD stock"
+  },
+  {
+   "source": "gnews:AMD",
+   "title": "What Lifted AMD (NASDAQ:AMD) 11.60% on December 17, and Has Friday's Premarket Slip Given Some of It Back? - Kalkine",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbGp6YkxkR21mQ0UwMy1EQnNRR0JPSDB1WEZKOUJtTTJSVDdrYzJDX3o5NGdtUGp3T2xRT0xfTEhlN3E3LXY2Sll0U1ZqOGFfV0FaajVCMkNYN3N0a1ZiNFlkUlpHZ1hWS1BwcXBobVJhRF82ZGgzb05mMVFsTFVsVUtMU2ROLWtmT01DSkswcFU4X1BraFlITElQRk9zcEx1ai1WMnRWcFJ1enhvRDcwM2ZYYzludzh1TTd5OGtVdHhlc1JqMF9GVFgxR1Q2Tllxb1Bv?oc=5",
+   "published": "Fri, 18 Dec 2026 16:09:00 GMT",
+   "query": "AMD stock"
+  },
+  {
+   "source": "gnews:AMD",
+   "title": "Why Did AMD Stock Jump? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMFNmNU9VTndCSTZtMlRNNmZEODI3OWpTX3NUTUNzT0VubnV5MVFFX1JURDJJV2tublNoaElVVDlkczlteE5mYUdQMzc4ejZXZjhmSHFhQVRZZHBMaGgwQld2N0o5Ukk0cFlfRk9iallEbks5dmlZV1VaYTRZUXBJdnROV2Z6cjdILVZtdWp1YV8?oc=5",
+   "published": "Thu, 17 Dec 2026 13:10:32 GMT",
+   "query": "AMD stock"
+  },
+  {
+   "source": "gnews:AMD",
+   "title": "Why Advanced Micro Devices Stock Is Up Today - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE11ZU11TmdLNTVUc296Y0RTbVplTHZOYTkzUkVzdlVwTmkzWWpzVjlOd3NQWk02X2MzWURWWFhhZWx4SGd3c1M2M1VtdDlPaVlpVjYwZC1KTDRiZy02c3FVa2pOM1lFcFZWMVVIbHNITUFrdC04ZWF5cVN3?oc=5",
+   "published": "Wed, 16 Dec 2026 18:55:00 GMT",
+   "query": "AMD stock"
+  },
+  {
+   "source": "gnews:AMD",
+   "title": "AMD Shares Hold Gains After Thursday's Surge as Wells Fargo Names the Chipmaker Its Top AI Pick for 2027 - International Business Times Australia",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE93NHpXUDZuR3g2Ykh2b2hYMkxQRkF4cjhGZ0hIYTNHS3ZFNG9uLTdFZnhMOTFvRjdXa19yWjc5dEw2NXFhaFgtMzRUUFJVMy1DNk50bmRXN2g5cXVaQ3labmlZaG9PY2ludXFkN05rWjZtU2pJOG5zOUpEalo?oc=5",
+   "published": "Fri, 18 Dec 2026 17:36:06 GMT",
+   "query": "AMD stock"
   }
  ]
 }
