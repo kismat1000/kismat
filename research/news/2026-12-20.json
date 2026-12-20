@@ -11,8 +11,8 @@
   },
   "COST": {
    "symbol": "COST",
-   "score": 0.0,
-   "positive": 0,
+   "score": 0.5,
+   "positive": 1,
    "negative": 0,
    "headlines": 6,
    "flags": []
@@ -27,8 +27,8 @@
   },
   "TSLA": {
    "symbol": "TSLA",
-   "score": 0.75,
-   "positive": 3,
+   "score": 0.667,
+   "positive": 2,
    "negative": 0,
    "headlines": 6,
    "flags": []
@@ -59,9 +59,9 @@
   },
   "META": {
    "symbol": "META",
-   "score": 0.0,
-   "positive": 0,
-   "negative": 0,
+   "score": 0.4,
+   "positive": 3,
+   "negative": 1,
    "headlines": 6,
    "flags": []
   },
@@ -169,6 +169,34 @@
   },
   {
    "source": "cointelegraph",
+   "title": "How the fight against financial crime is helping criminals",
+   "link": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "Sun, 20 Dec 2026 14:00:00 +0000",
+   "query": ""
+  },
+  {
+   "source": "cointelegraph",
+   "title": "Here\u2019s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "Sun, 20 Dec 2026 12:15:00 +0000",
+   "query": ""
+  },
+  {
+   "source": "cointelegraph",
+   "title": "Microsoft accelerates post-quantum encryption development: Reuters",
+   "link": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "Sun, 20 Dec 2026 11:53:00 +0000",
+   "query": ""
+  },
+  {
+   "source": "cointelegraph",
+   "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
+   "link": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "Sun, 20 Dec 2026 09:05:00 +0000",
+   "query": ""
+  },
+  {
+   "source": "cointelegraph",
    "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
    "link": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "Sun, 20 Dec 2026 07:43:00 +0000",
@@ -179,13 +207,6 @@
    "title": "Binance restricts KuCoin transactions following EU sanctions",
    "link": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "Fri, 18 Dec 2026 22:05:48 +0000",
-   "query": ""
-  },
-  {
-   "source": "cointelegraph",
-   "title": "Here\u2019s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "Fri, 18 Dec 2026 21:58:56 +0000",
    "query": ""
   },
   {
@@ -228,27 +249,6 @@
    "title": "Bitget secures Dubai license for spot and margin crypto trading",
    "link": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "Fri, 18 Dec 2026 14:35:31 +0000",
-   "query": ""
-  },
-  {
-   "source": "cointelegraph",
-   "title": "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs",
-   "link": "https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "Fri, 18 Dec 2026 13:51:47 +0000",
-   "query": ""
-  },
-  {
-   "source": "cointelegraph",
-   "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
-   "link": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "Fri, 18 Dec 2026 12:00:07 +0000",
-   "query": ""
-  },
-  {
-   "source": "cointelegraph",
-   "title": "OKX credits regulated derivatives for its European volume surge",
-   "link": "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "Fri, 18 Dec 2026 11:03:17 +0000",
    "query": ""
   },
   {
@@ -505,23 +505,16 @@
   },
   {
    "source": "gnews:WTC.AX",
+   "title": "CITIWARRANTS 19.6135 WTC 28-FEB-36 INSTAL MINI (ASX:WTCJOG) - intelligentinvestor.com.au",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUVd2bW44WEdWWFVOVlFGdzVTaGlmSm1YSnEtQWlnWFlLN3B4NHFwTTJsZVQyVmk3N2NTTjR2ZjZ2bzdxMGtOdmVSaXZUS1d4TjVNRGtCTFlUcjFsdWV5a0tOOWdPVjZ0eGZ2TVM2X0wtc3pSNnEyWjc1S0IzbGtHZ3dyMmZBZnQ4WGhpRllrUi1BOVFCSWdFQ2RQNnpfaEVkZUwxZA?oc=5",
+   "published": "Fri, 18 Dec 2026 20:44:00 GMT",
+   "query": "WTC ASX shares"
+  },
+  {
+   "source": "gnews:WTC.AX",
    "title": "ASX tech leader still undervalued after shares surge - Morningstar Australia",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQY3JyT084RlNWd1VDMDNDd0JrUlZjRy04MHgweE53dnd3Z2ZvRDZ5dm92LXNtdWFDcDVYOUtDZXoxWklnZnM4cVdFOE0xdDRiR2d3TTBPV2xJMzF4TnFLQlhBaG83SmUyamNPTEoxQmJHVlF2Mmc4WDdKa1JsRUU1U2txT2c5Vm5ZZ1NhV2xjXzlZOWh5?oc=5",
    "published": "Mon, 30 Nov 2026 08:00:00 GMT",
-   "query": "WTC ASX shares"
-  },
-  {
-   "source": "gnews:WTC.AX",
-   "title": "CITIWARRANTS 18.5046 WTC MINI LONG (ASX:WTCKOG) - www.intelligentinvestor.com.au",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQVdTVVVGN3FOMUZkd1kzbkkyODZia1JDUE9BbF94OEc4SS04SWZRcjRlSm16elBRd00tMk00TXBIUWZ5Zy1GQkdlc19CaUFsNDR5U2o0ck1pSVFmLUhQdlpFcGVvUUZLTVp4T19rOThCNmZ3aW1HaU9raXB5NGktWjctelZRVVdLQ1ZEeUgwVXY1ZE00?oc=5",
-   "published": "Fri, 18 Dec 2026 20:41:44 GMT",
-   "query": "WTC ASX shares"
-  },
-  {
-   "source": "gnews:WTC.AX",
-   "title": "WiseTech Global (ASX:WTC) Shares Move Higher as CargoWise Expansion and e2open Integration Shape FY27 - Kalkine",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOEZwZW85akZxNl9uRVl6MUcwMWV5WGJQZ0UtcEk0dnZUSjRPQkhKNzZWb3NyX1BqYmlydUR0dG94clFmR1QzampYbE1OT0F0SVpxUjJLLU9LdGNRRV9ZemJ1RHJzaGNTdS10OWs3MU1zM2FEV3lqSTl3TUpwRjh5Ylo1SjlrNTNCa0w0T1RqR1JkN3BXWmM4R1ZZMnBZTHJFZ2cxQ2xHZnI5blFxb05RQXprYjIzYnowd1hmZnVWbmNpcjdyd1hWUlNIc05MaVN0QkxXX1hZaUEwSXc?oc=5",
-   "published": "Thu, 17 Dec 2026 07:44:00 GMT",
    "query": "WTC ASX shares"
   },
   {
@@ -533,9 +526,16 @@
   },
   {
    "source": "gnews:WTC.AX",
+   "title": "WiseTech Global (ASX:WTC) Shares Move Higher as CargoWise Expansion and e2open Integration Shape FY27 - Kalkine",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOEZwZW85akZxNl9uRVl6MUcwMWV5WGJQZ0UtcEk0dnZUSjRPQkhKNzZWb3NyX1BqYmlydUR0dG94clFmR1QzampYbE1OT0F0SVpxUjJLLU9LdGNRRV9ZemJ1RHJzaGNTdS10OWs3MU1zM2FEV3lqSTl3TUpwRjh5Ylo1SjlrNTNCa0w0T1RqR1JkN3BXWmM4R1ZZMnBZTHJFZ2cxQ2xHZnI5blFxb05RQXprYjIzYnowd1hmZnVWbmNpcjdyd1hWUlNIc05MaVN0QkxXX1hZaUEwSXc?oc=5",
+   "published": "Thu, 17 Dec 2026 07:44:00 GMT",
+   "query": "WTC ASX shares"
+  },
+  {
+   "source": "gnews:WTC.AX",
    "title": "WiseTech Global (ASX:WTC) Share Price, Forecast & Analysis - Stocks Down Under",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tR0JGb0taT3U3QjRJcl9yRWdhbkVrVVQ2MkduN2dmODVkVWduTW5JLU0tRE1qRlVucjZzMU1NMlBKelNHLTVhd3N6QlNvdE9PVU1JRGN4OXZuY2p0ZEozcFNfdENMNmxZekVQeA?oc=5",
-   "published": "Wed, 16 Dec 2026 08:00:00 GMT",
+   "published": "Fri, 18 Dec 2026 08:00:00 GMT",
    "query": "WTC ASX shares"
   },
   {
@@ -547,16 +547,16 @@
   },
   {
    "source": "gnews:COST",
-   "title": "Sony Group Corporation (SONY) stock price, news, quote and history - Yahoo Finance Australia",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KcmRsSjJySFlmdC1pNmtQQTFYUFgzSnF1ZVBlTl8yUUx6cHZnMjd0R2J3YmhSMUk5M1huLVFyYlZLT3g5VGwyOG1zMER1UjdMaGc?oc=5",
-   "published": "Sat, 19 Dec 2026 20:33:11 GMT",
+   "title": "NVIDIA Corporation (NVDA) stock price, news, quote and history - Yahoo Finance Australia",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Nb3Qya2dEajFPaUk5dEVveFlBb0lMSjVhTXBHYldhYUI1TlAwUXYxZjFoZHhmRURWd3BRTjRZVDk1REF1NXNOUzRXWFhkT2d4b1E?oc=5",
+   "published": "Fri, 18 Dec 2026 11:25:53 GMT",
    "query": "COST stock"
   },
   {
    "source": "gnews:COST",
-   "title": "Should You Buy Nvidia Stock Before Jensen Huang's Next Keynote? Here's the Price Where I'd Load Up. - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOX1kyUE5pSDZfZTM3ZEl3RWpXcEZxRzA2N0dUMUEzcE1peGMzaUZPTWkteU12eTAyQnU4djVkUjFvLUVWZWhyN2pnSTg5empBRkd0NW8xTWRPUGNaX2pTTmk4SnpaTkdEWTczYnRES2dXcXZjd19RRHpRTmd4Z01yQUUwODRZMEFyeW9oQzJVdVZ1MEJ4MjlNRHMtTlpha01sMXZnRlhGbmd1Yk9hWEl0U3lIZlJyUERtRm00dFdnSXkwMTdTd1VEMHlGR0licFdUVlNORW1KWQ?oc=5",
-   "published": "Sun, 20 Dec 2026 05:00:02 GMT",
+   "title": "Here's What Nvidia's Stock Price Could Be by the End of 2027 - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTS10X1VvcmtkN3hjU2Jjb3RGMkRiajFURVhjSFJPVVdUb1BrSXVXVGVMM2JjQVdHRzRIUDhVTnh4bDV6NWNtQTRPZ1FOc19iaUE1N1I5bWE0ZWl0clhOWkU4MExwR1IzalJXZVp4QmFfYkdQa04yUjRhRjhpelJ2NkRJTVpqbFZCWUxhMHlvWnl6d2FNZ25YOVRBWERCS1A1MTVwZVNn?oc=5",
+   "published": "Sat, 19 Dec 2026 20:52:01 GMT",
    "query": "COST stock"
   },
   {
@@ -582,10 +582,17 @@
   },
   {
    "source": "gnews:COST",
-   "title": "Contemporary Amperex Technology Co., Limited (300750.SZ) stock price, news, quote and history - Yahoo Finance Australia",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBOOHFoSU1sdUlhNlJXNGc3aVhIbjVlbk9nc0pCSlUydE9VNHY0dzFvaU9oaV9YSW1UM1pycUNHS1JEOGJPbDU3U3Nld2FBYzZTQlJIQUtVbW8?oc=5",
-   "published": "Sat, 19 Dec 2026 19:40:06 GMT",
+   "title": "AI stocks extend rebound as Wall Street notches a third straight gain - CommBank",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSGRiOF9zMXFnM2lKMWFDNUF2ZmZKaUZkMmQ4VFFIcmxaYzFzZ2U2M2ZlQkU4SGxIZjRSOTdTYzlnVjVmbUF2ckRORHdOVW1QanBZckxGT1hjWGVhQXVkblpDV0I5UkxyenhlUEFWNUdxQzhPcWYxOXJVd3ZWcGhvM0h0SEliS09HaDBPVFE2aWIwdVJGUjdpREE4Q3Q4R1JHMDNsZG1RT3YxV1EtLWdWQ3AwOVRfQQ?oc=5",
+   "published": "Wed, 02 Dec 2026 08:00:00 GMT",
    "query": "COST stock"
+  },
+  {
+   "source": "gnews:XRO.AX",
+   "title": "CITIWARRANTS 43.2517 XRO MINI LONG (ASX:XROKOA) - intelligentinvestor.com.au",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZFRIem1kalh1NTBWWjFRWE1sUnVMRWIteGh1YVNwX0FiY1lqbld5YkZFdXZzdWVwbTJvdE00WV8wN3FyRnlqSlRRWDdnQmZZMFB4QlJwVGVLOVIyYnE1bnYtN1pneFNtVmlEME5jNjZIZmhmMGkyOWp1NXpvZWxJYVdDTVVyU1labjRpTkNaOGQ1YXg1?oc=5",
+   "published": "Fri, 18 Dec 2026 16:15:35 GMT",
+   "query": "XRO ASX shares"
   },
   {
    "source": "gnews:XRO.AX",
@@ -599,13 +606,6 @@
    "title": "Should I buy Catapult, Life360, WiseTech, and Xero shares? - The Motley Fool Australia",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOV2JjSVVQV0lkNTJ5ZUVUQllRazg1OE1ScDBtWXB0T2pWdWMybm1pNGZtOUF2NTZFTmlHbnBmZjhmSmlYR2VwYVVvZF95c0xkREhlY0ZBSFN0cUdQZzh0QUZkbElCQ0k4Q1JXTDViOG5lVnpIZmRjVVI2bXozNU8temp4QXowVENqaVYzdlVDQnpXU2RP?oc=5",
    "published": "Sat, 19 Dec 2026 22:30:00 GMT",
-   "query": "XRO ASX shares"
-  },
-  {
-   "source": "gnews:XRO.AX",
-   "title": "CITIWARRANTS 165.9939 XRO MINI SHORT (ASX:XROKOR) - intelligentinvestor.com.au",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeEdXSjNMQm15bGhHa2xLYmNSN2VkMENhSjFpR2ltWE1Md1E1eDlIZE5Cb0QwVXJIVmV4WXhnRG11WE9nZ0Q4dFd3ZEc0Z3VUQVgwdGc4TG42V3Y1TXpWa0VfeThwS1pYeFFUYXNjcDVGMDBOMXRsUmtQM0k2MV9PZHRnZmJ3NFRGOTJZejYyOGJCd28yX2Nv?oc=5",
-   "published": "Thu, 17 Dec 2026 13:19:20 GMT",
    "query": "XRO ASX shares"
   },
   {
@@ -645,13 +645,6 @@
   },
   {
    "source": "gnews:TSLA",
-   "title": "2030 Tesla Stock Price Forecast: Can TSLA Reach $1,000? - NewsBreak: Local News & Alerts",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOc2UzZDlsX2VfZzVyUXplREFhSG1hcTg5bEh6NWZsanJpQnN2bzREWWNDOHRQWXdsOXFFcU82WGtQcHpkVFRKY2hSeEtOV3hQQU9RN0xJYm92OXFiV3ZWWGhfT25qT2pNMTAwZ1dpbmd1OE9UaFVtc0g2X3c3STdSbWxYTnUwVHY2TUxTZVl4R0JPNFpxOEhQMGdOSGU5S1YzTER2c0V2aHcxWlhLOFktSTVUbw?oc=5",
-   "published": "Sun, 20 Dec 2026 04:00:36 GMT",
-   "query": "TSLA stock"
-  },
-  {
-   "source": "gnews:TSLA",
    "title": "Tesla (TSLA) Stock Price Prediction 2027, 2030\u20132040: How Much Further Can TSLA Climb? - Coinpedia",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVk5UTVZjU3FhRnozU09VOTk5SHdISVJsNDljR0RCcDhsV3FMOUZSVENsRE1VVjUtUm12OUNKMmtVRjFZSmNsYllINUVHaWRUYzI4RFNVanl3M2dQUjdzQV9zdjBYNjc2WWk2NHlqZE1jRk9sVGQyUER3VDJib0c4R2xuM2NVUdIBiwFBVV95cUxOZXVkQjFrcHVsaWVmeVlhNlNRTlNvZ0l6eGdqdzNRRF93TW9abzkxeGRJYzRwWHVIbWo1OFM2S2xIQ1lIc2R0R0dQSkJCbWdrRFh1QnV2QkgzU25DM1JjdUhkWjVqVmFBNWhkZlB6OXdZcnRvenhmaFdTaThRNGM1WGM0TS0xak42SHBv?oc=5",
    "published": "Wed, 16 Dec 2026 16:36:00 GMT",
@@ -659,9 +652,9 @@
   },
   {
    "source": "gnews:TSLA",
-   "title": "Cathie Wood\u2019s Ark Invest Predicts Tesla Stock Will Soar 1,031% by 2031. Time to Buy? - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONXdFdmtuVUdhM0VBRkdPQzd5SmhaTHJBX0cyTl9Dbi1FV1FsNGZWTWdoLW14X3hLTjJSN1J5em8zOFFfRVhXdUFDTU1qbUN3XzRQSmJXQVRZX2lHSlFxdHdrbEhTM0dxTjkwYWM4RDYtVTE3Sm1vNEtVYjNESlAzQm5IN3UwN01ENnBKMVczRzJyT1IycS1kZ0c2Z1JOX2VHR2VoVDNwY0ZYSGRTRUt2Uk9GZldKUFZxQWxZX2FwSVZiZw?oc=5",
-   "published": "Sat, 19 Dec 2026 20:30:02 GMT",
+   "title": "Bought Tesla Stock for the SpaceX Merger? Here Are Your 3 Options Now. - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPd1JLZnh6cnVueEpCVkhndGJQcTJDLUpOX3RIQ0dhTEpfVGhxMVppcDVyQ041b2RTMmF6XzMzajlERTZTUmtmbjZoY2VKejZvTVFoc1hUM0VRVkxVMjQ1MUlHcEZyMndKd28wRVJxMXU1d3BYSnd3MWlNalptakZCYlo5bXA2cXlibUN6OTc3aXpUTEtfYjhLalZOelQtSlV3YjRmU09sd3VWdjNHYWZYVA?oc=5",
+   "published": "Sat, 19 Dec 2026 23:15:01 GMT",
    "query": "TSLA stock"
   },
   {
@@ -669,6 +662,13 @@
    "title": "TSLA vs. GM: Which Auto Stock Offers Better Value Going Into 2027? - Nasdaq",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOek93MFNtR25yYjZnU2ozQi1BaG96c2RTVTNfcEZTalMwTUFTOTN3aW94V1EtUjNUaWRneDZXbWp1OHY1Q3VjS3VDanBDcjJKUVZ4c2U1V3FXaEttSWdmWUVtVUR6bHRzZXkxd1VwT3EyLVctUEpSc0JMNWZKczJ5anllN2RxWGF0SWpZSTBqMjIzaEli?oc=5",
    "published": "Thu, 17 Dec 2026 15:11:00 GMT",
+   "query": "TSLA stock"
+  },
+  {
+   "source": "gnews:TSLA",
+   "title": "Will a Pending Driverless Filing Keep Tesla (NASDAQ:TSLA) Climbing After Its 3.43% Rise? - Kalkine",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSWp3ekFBN18yZVdKMmFLUU0yWWF2SmRPaTEtSG5BeXFwNkltb3FmSnJneWtaNGxuY0stZUppX1BhdXN5LUZtdVk4ckJuMXhvY09IcTJudTJ4YW5BYTFRNWxqajkxN0pRU2pCcmhFUkttUEZOcDZTZnJTYTZwc093ZlVXal9ZTFVxTHNQTExSVEQ4WTJadkRxYThocGlZNTM3alRvbXFaT0hHZ1lTTFFJdG00TnFQSXJNc2tz?oc=5",
+   "published": "Fri, 18 Dec 2026 16:09:00 GMT",
    "query": "TSLA stock"
   },
   {
@@ -715,9 +715,9 @@
   },
   {
    "source": "gnews:AVGO",
-   "title": "AVGO Dec 2026 305.000 call (AVGO261221C00305000) stock price, news, quote and history - Yahoo Finance Australia",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5na1lNMkVhb1hBWUtVRktLZmFhU0U0eWdQR2VwWWdMQjlVME5aajBaOFZ6Q3N6b1duS0xOdUFsbHZvakJaSy1KczRQUE5zdFNyZ2dvTGk3LTBuSnVzN0RWVjVSZWk1QQ?oc=5",
-   "published": "Fri, 18 Dec 2026 10:49:45 GMT",
+   "title": "AVGO Dec 2026 242.500 put (AVGO261221P00242500) stock historical prices and data - Yahoo Finance Australia",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBERnFNUnZ3VVp0LXNrSHplSExrOTNHZXV3bVFmYU5rdUxfalQxQmxBVF95ZnRGWVgzWjVGNndtQTZaQWY0VTVtb0FmbnVCVlRhWTBTNHdxUnowQnNYVWlXQlhna0xNOHBuNUhncnFlSkM?oc=5",
+   "published": "Fri, 18 Dec 2026 14:39:10 GMT",
    "query": "AVGO stock"
   },
   {
@@ -759,7 +759,7 @@
    "source": "gnews:AMZN",
    "title": "META_TITLE_QUOTE - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5wLXdlSm5MT0hsWEI2RjNWUHB6R3FYWEYzbi0ydDM4NGFScjNIZmYwYlpGQzRVWmdrVHJHcnRJdFdrMkxFczJqYnE2VFNWQQ?oc=5",
-   "published": "Fri, 18 Dec 2026 06:11:37 GMT",
+   "published": "Fri, 18 Dec 2026 12:12:45 GMT",
    "query": "AMZN stock"
   },
   {
@@ -792,9 +792,9 @@
   },
   {
    "source": "gnews:AMZN",
-   "title": "Amazon Stock and Nvidia\u2019s 364-Day Payment Terms: What the FT Report Says About AI Chip Buying - FinanceFeeds",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQzltc2NyMFN1cE96YU45c3FuQzBHZVBHclVQRkdkOV8wUWszM1VXS1JwVEhlcjNvMVNTWUNkbGxYY3FtQTZJMWw3VmJDNk9QWUtldGdpY0RkT292SWZKZ2JFam1ZcVBZci1UZXllcEhUVlg1LS1ZZXdJaXFEaktuX055ZE9uLW1oVVFfdVdxY2h6T3NPQW5NeDhhQVpBVHg2UnVNVXZ3SUhpMUNrU3JNYXRCb0MtZ1Ni?oc=5",
-   "published": "Sat, 19 Dec 2026 17:08:42 GMT",
+   "title": "Nike's stock slide began with its 2019 Amazon exit and CEO changes - qz.com",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9kMUt6VkVVRnRYcnNGbDFKN0hzRFRGd2gtcHFUYVJaZkoxMWRIU053X1RZX3hhTm9wQ1lncU5RSzZyOFVnSVZINHVaWVdmd0J6RW4wYnFRQkY?oc=5",
+   "published": "Fri, 18 Dec 2026 14:12:01 GMT",
    "query": "AMZN stock"
   },
   {
@@ -827,16 +827,16 @@
   },
   {
    "source": "gnews:META",
-   "title": "Meta\u2019s new AI video tool sends a signal to Meta stock investors - TheStreet",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSHdTWU5FeVplZGdsRHZHUURreVY2d09KN0IzNGU5SzdjUWNKSGNkNkNTTTB5QmZlSmpvdlVQNDBSejVHaFc0eWVrYTEtVFUySTk5S2VXaDVoRlQ2VGc3MEZnaVp1ZktwMmdmSldhOXZ6X1VSR3YxY0R4VVk0SWpuZDI1NEJnbzMxUTNpUXduSjQwdEU0eEFxZ2d4b3JjcGQ2U21ZZnVKUS0?oc=5",
-   "published": "Sat, 19 Dec 2026 14:33:00 GMT",
+   "title": "Meta Stock Could Post Only Its 3rd Full-Year Loss as a Public Company. History Says What Came Next. - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOV05QV0ZUWnNWVlM5bFZMdU9uNGJ2LWxlSGpWUmVGeW5lNFoyb19mS21fTHVod1BvME5aLV9DbTlTODY1VncyQWJISkFWek5HOXNMMEtaMFdJckozN21jRnVYOFRVVXNENEZ3bV9yVmIxaGdyME10Z2ZsX0tKMG11VGJoRDEyRjFnWWpDUDdUSHNEZzBCMG9JeVFGV0l4ZUJ6V2tNYWVPdUJZWm4ybVJ4aW9yWWVYNUdpRFdJNFczNFVod19FSUgtMWpxM3dBZExDVTZHdTBsTQ?oc=5",
+   "published": "Thu, 03 Dec 2026 08:00:00 GMT",
    "query": "META stock"
   },
   {
    "source": "gnews:META",
-   "title": "500 Million Reasons to Buy Meta Platforms Stock Today - Barchart.com",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNU3hCWXFUU3dUakZ1T1lHYzlhWW4zd29WYXdNaFpNUEJCelYtZHZhQ0VFZXlNbGdPMTl6ZHM1UFUzeWZpamNSZnFWb2MtRXhXaG1ldFI4X1laZk45YWRhWjZvQzliWmwyLUNEcklYalM4N1lTa2p5X0dFSk1haU9NdWxNcmJqcDlWWkVuZEVKcUhRdHhkV29vd285NTM3QQ?oc=5",
-   "published": "Sat, 19 Dec 2026 18:30:04 GMT",
+   "title": "Meta (NASDAQ:META) Stock Surges 6% as Muse AI Expansion and 2027 Growth Outlook Fuel Optimism - Stocks Down Under",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9DMUZhWUcwN19kTHdTVFdSUkVBenBmT1pXUXVmZlBweldSd0Fqclh5RE8wenZRWUg2X2ZIZGpSNFdmVU9iTzRqV0lyZkJDT0ROX2Y0QmQ3bUlTRGJFUUdEN250S2FTbENtTHotdk00WjFTMGxtSWVsRg?oc=5",
+   "published": "Fri, 11 Dec 2026 21:17:06 GMT",
    "query": "META stock"
   },
   {
@@ -883,13 +883,6 @@
   },
   {
    "source": "gnews:AMD",
-   "title": "AMD Stock $513: Week Ahead After a 23% Three-Day Rally - FinanceFeeds",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVlc3amJiS0pZbG9PcnBpMWRscmhwSWNKcVlOekdqT0VudHpGMnpUTFlxTzBjWm1PWkRlZFJLckRueDRzUXJpeHpDdElQemh5eTlqdHZGR2Q2VF9ydHR0ZnJrV19DeTNTdEEyT3ZpSkcyZHRCdWVvNlF1WVJVTXljaGp6a3dOQ2t0enZYa3U1SUhDZ0FlN3BWMXhNRTlWbjFyOGFKMm1qYWt2eloyYVNZ?oc=5",
-   "published": "Sun, 20 Dec 2026 04:19:37 GMT",
-   "query": "AMD stock"
-  },
-  {
-   "source": "gnews:AMD",
    "title": "AMD (NASDAQ:AMD) Stock Surges 12% as China Chip Export Hopes and Strong AI Demand Fuel Rally - Stocks Down Under",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9jNmFSXzFKdklOQ3VtRUUxUDZ3UmFZYXJxazh1WERyTWtVZThBaFJsdEloZTI2MGxTdVJyUWtqVlJBOE53YXRFaGh1OElHaUx6TzR3LUk4LWxZZ1paRkZDaExvc1Q2NE9DUE9ER19hcGl0RWNYbVdmckpTdmFhQQ?oc=5",
    "published": "Thu, 17 Dec 2026 21:42:06 GMT",
@@ -897,9 +890,23 @@
   },
   {
    "source": "gnews:AMD",
-   "title": "Why Did AMD Stock Jump? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMFNmNU9VTndCSTZtMlRNNmZEODI3OWpTX3NUTUNzT0VubnV5MVFFX1JURDJJV2tublNoaElVVDlkczlteE5mYUdQMzc4ejZXZjhmSHFhQVRZZHBMaGgwQld2N0o5Ukk0cFlfRk9iallEbks5dmlZV1VaYTRZUXBJdnROV2Z6cjdILVZtdWp1YV8?oc=5",
-   "published": "Thu, 17 Dec 2026 13:10:32 GMT",
+   "title": "AMD Stock $513: Week Ahead After a 23% Three-Day Rally - FinanceFeeds",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVlc3amJiS0pZbG9PcnBpMWRscmhwSWNKcVlOekdqT0VudHpGMnpUTFlxTzBjWm1PWkRlZFJLckRueDRzUXJpeHpDdElQemh5eTlqdHZGR2Q2VF9ydHR0ZnJrV19DeTNTdEEyT3ZpSkcyZHRCdWVvNlF1WVJVTXljaGp6a3dOQ2t0enZYa3U1SUhDZ0FlN3BWMXhNRTlWbjFyOGFKMm1qYWt2eloyYVNZ?oc=5",
+   "published": "Sun, 20 Dec 2026 04:19:37 GMT",
+   "query": "AMD stock"
+  },
+  {
+   "source": "gnews:AMD",
+   "title": "Cathie Wood Just Sold Nvidia and Bought This Chip Stock. Should You Follow Her Lead? - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPakg2T2Z4RlJheDdmSkV6SkdnNTlmakpfVDlEN0paZnN3TEVya3lpdG0zRGs1LVptVUN5ZkF6TXI3RWxqRzQ2TDBLTjdYeU1SMmN2c19sNUZ1c2VXTXJHVFQ3WUkzQ1FJR3dlWnlsYzBQZmtHbjZkZHBkLVR5S18zNWZmTk9FSWNKck1NbkYyMXI4Rm5XMF9mMnRKeTBxQ3k2LTlKeGx1TQ?oc=5",
+   "published": "Sun, 20 Dec 2026 10:45:02 GMT",
+   "query": "AMD stock"
+  },
+  {
+   "source": "gnews:AMD",
+   "title": "Cathie Wood sells Nvidia shares across three Ark funds and adds AMD - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQVFkQlpTY1N2dW5TWE1URVJoalBWcUZzMTlfSkY0akNDbVZjRmd5YWMtSF9DcTBKTWVqMEJVNTNuaDBwMFowVlpVQ3hPeUNib3ljc3hSMDQ3VC1sdV9ZYUZJSllxelFVUmQyTzZQWV9PeUhRNmFCdm96VHhRSy1GT2xPQWtCdUdzbHZ0QnJ2NS1hZjRGWWpFdU53?oc=5",
+   "published": "Sun, 20 Dec 2026 11:02:38 GMT",
    "query": "AMD stock"
   },
   {
@@ -911,16 +918,9 @@
   },
   {
    "source": "gnews:AMD",
-   "title": "Why is AMD stock rallying more than 10% on Thursday? - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORWhhNG5GM20zSHBRQS1hX1E3bUxDUWpNaV9IaTZMSHlqQ2lybUh3YU5ZYVBERUVQX2h2azNiaXdHc3J3YTBkeFFaaWxqVFJWX1RYNWg3VVZnckxGWXpvemVudVhHUGIwaVpfNm11bFMyMFlaQ01NcUNIMElncXFmT3Z0QTNrLTRQWmxMYl9CeUNodklpbl8wcld0dGZHNlo3cjZMZmZUS1pFZw?oc=5",
-   "published": "Thu, 17 Dec 2026 20:23:12 GMT",
-   "query": "AMD stock"
-  },
-  {
-   "source": "gnews:AMD",
-   "title": "Why Advanced Micro Devices Stock Is Up Today - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE11ZU11TmdLNTVUc296Y0RTbVplTHZOYTkzUkVzdlVwTmkzWWpzVjlOd3NQWk02X2MzWURWWFhhZWx4SGd3c1M2M1VtdDlPaVlpVjYwZC1KTDRiZy02c3FVa2pOM1lFcFZWMVVIbHNITUFrdC04ZWF5cVN3?oc=5",
-   "published": "Wed, 16 Dec 2026 18:55:00 GMT",
+   "title": "Cathie Wood Just Sold Nvidia and Bought This Chip Stock. Should You Follow Her Lead? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdU9tYW1tTENGTnZGdGZqVFB5UVNicXYwejhnWTVtX3lJZTV6ZGgwbnhvYWEtOVo2N2Nrc0hBSVFfbGs1NkZjdHRnM0NxWUptOThWeE9RLS1yb2RZdGxhM2N5TlVXVTVOSldYY1J5R0Z0djhhYW1iM1gzX01QZ1AzMEJFR0JwX2VLTFBzSGgweUFXUGlIY1pGNw?oc=5",
+   "published": "Sun, 20 Dec 2026 11:05:02 GMT",
    "query": "AMD stock"
   }
  ]
