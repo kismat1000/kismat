@@ -11,8 +11,8 @@
   },
   "AMZN": {
    "symbol": "AMZN",
-   "score": 0.0,
-   "positive": 1,
+   "score": 0.25,
+   "positive": 2,
    "negative": 1,
    "headlines": 6,
    "flags": []
@@ -27,8 +27,8 @@
   },
   "COST": {
    "symbol": "COST",
-   "score": 0.5,
-   "positive": 1,
+   "score": 0.0,
+   "positive": 0,
    "negative": 0,
    "headlines": 6,
    "flags": []
@@ -83,9 +83,9 @@
   },
   "AVGO": {
    "symbol": "AVGO",
-   "score": -0.667,
+   "score": -0.5,
    "positive": 0,
-   "negative": 2,
+   "negative": 1,
    "headlines": 6,
    "flags": []
   },
@@ -185,6 +185,13 @@
   },
   {
    "source": "cointelegraph",
+   "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+   "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "Fri, 25 Dec 2026 21:50:46 +0000",
+   "query": ""
+  },
+  {
+   "source": "cointelegraph",
    "title": "Bitcoin went mainstream, but can it stay revolutionary?",
    "link": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "Fri, 25 Dec 2026 18:00:00 +0000",
@@ -258,13 +265,6 @@
    "title": "Russia\u2019s largest bank Sberbank rolls out crypto trading",
    "link": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "Thu, 24 Dec 2026 12:24:16 +0000",
-   "query": ""
-  },
-  {
-   "source": "cointelegraph",
-   "title": "US Treasury finalizes rules for state oversight of stablecoins",
-   "link": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "Thu, 24 Dec 2026 10:56:22 +0000",
    "query": ""
   },
   {
@@ -353,7 +353,7 @@
   },
   {
    "source": "abc_au_business",
-   "title": "Retailers look to Boxing Day sales for billion dollar boom after tough year",
+   "title": "Early shoppers trickle into Boxing Day sales after tough retail year",
    "link": "https://www.abc.net.au/news/2026-12-26/australia-boxing-day-sales-2026-david-jones/107536548",
    "published": "Fri, 25 Dec 2026 19:44:17 +0000",
    "query": ""
@@ -367,7 +367,7 @@
   },
   {
    "source": "abc_au_business",
-   "title": "Electrolux e-commerce sites latest to be hacked by card-skimmers",
+   "title": "Malicious code found on five Australian appliance shopping websites",
    "link": "https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006",
    "published": "Fri, 25 Dec 2026 06:14:39 +0000",
    "query": ""
@@ -542,13 +542,6 @@
   },
   {
    "source": "gnews:WTC.AX",
-   "title": "CITIWARRANTS 14.292 WTC MINI LONG (ASX:WTCKOE) - intelligentinvestor.com.au",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQ283WW5PLUJuajNDWm5qMnpjUUVtZlpGWm9aSW9HS0F3UGRlT2NsTG8ycE9JWkV1M1lQMVJSaGNHb055QUQyNE9nbTdRSEh0eGdla2ZtQXN2Y3Nyb1p2T2VhcE9ybUJqODBUQm43M3VZX3kyM1JZUHA3b1M0TTZneHY0aVFDdGtoNk1ucm54OF9BNUE?oc=5",
-   "published": "Thu, 24 Dec 2026 23:26:35 GMT",
-   "query": "WTC ASX shares"
-  },
-  {
-   "source": "gnews:WTC.AX",
    "title": "The ASX\u2019s biggest short is burning hedge funds - AFR",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMWpXOXoyNUNDRWJ2bTF2UldLN3o2Ym1venhCSXRaNXpqYS1zTVNyWW50U2pYMTRHNlNmMld3UXBmVHhOeXhqV0x4eTJPRm10ano2TzFUZnJYM2otR1V4cU9oaHdLcHBRalFBRk9iYmV5OWFFbXpwWGRWZ0dlZTJKNnozZ0lSTEM1dWYwTnpWSmpMQTdMeWZET0pJcHdia2lFN3VURkhwd0Y?oc=5",
    "published": "Thu, 03 Dec 2026 08:00:00 GMT",
@@ -562,10 +555,31 @@
    "query": "WTC ASX shares"
   },
   {
+   "source": "gnews:WTC.AX",
+   "title": "CITIWARRANTS 14.292 WTC MINI LONG (ASX:WTCKOE) - intelligentinvestor.com.au",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQ283WW5PLUJuajNDWm5qMnpjUUVtZlpGWm9aSW9HS0F3UGRlT2NsTG8ycE9JWkV1M1lQMVJSaGNHb055QUQyNE9nbTdRSEh0eGdla2ZtQXN2Y3Nyb1p2T2VhcE9ybUJqODBUQm43M3VZX3kyM1JZUHA3b1M0TTZneHY0aVFDdGtoNk1ucm54OF9BNUE?oc=5",
+   "published": "Thu, 24 Dec 2026 23:26:35 GMT",
+   "query": "WTC ASX shares"
+  },
+  {
    "source": "gnews:AMZN",
-   "title": "Amazon.com (AMZN) Shares Rose Even As Profit Fell - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTTZNMzVham1sYmpBNXdIRnFRTlJYZTNUbmpOUXFTWUgtMlpGMG1hemxpaDd2Q2JuYURVOE1YVUMzeDVvcWYyQkkzY0ktLWxuNzNadlU3TnpuRzFObFhwVHBhTHZwMWVhQ213RlE2eWR4VGpKa1Y4U3BudmVwUDdGckNXSDVRbVpXREw2MEJVanNaOHZWcHRR?oc=5",
-   "published": "Thu, 24 Dec 2026 13:08:16 GMT",
+   "title": "Should You Buy Amazon Stock After U.S. Retailers' Fastest Holiday Sales Growth Since 2022? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUEVoNnVZN2VkbFd3eWdraTFwRXYxN2d2T251TXlISFFMZE5iUEI3T09qTDVkRl9PRmducWJtelp2dHF4Uk00MFd3WjJmWGFhWlV2a0hIeFgzbG5wVXloVkFFQ05FV00tSlBOcWJsMzF4ZmgyUlZOM1FFcGNua0RtWnRqNGpKaWFEMGdzazJGdDI4S0RYdGd5Vg?oc=5",
+   "published": "Fri, 25 Dec 2026 20:11:01 GMT",
+   "query": "AMZN stock"
+  },
+  {
+   "source": "gnews:AMZN",
+   "title": "Should You Buy Amazon Stock After U.S. Retailers' Fastest Holiday Sales Growth Since 2022? - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPd3NBaE9nZl90ekxOUUQ3b1pzV2R4Z1N1OUNUSElqS1pyVXFnUnREcmN5Vmk3aXRqRHR0M0JDZ0dIV1BYdTQzbDNSdmVQQXJILWZSTklZWFFXV3ZQU20xbG1UbFFRTmh5em1iNC1Xa0wxbXdtbVk0ZktjQmgxeTJVNkRlX3B0UklEeTVZS3ZzYUd4Q1NfeVAycXlEWC05alNFbnd3VnVRM1oyeXFPcjczWk9KQzZPSkdmYXFWSlNIc3hWakpxSk1CQi13?oc=5",
+   "published": "Fri, 25 Dec 2026 19:51:01 GMT",
+   "query": "AMZN stock"
+  },
+  {
+   "source": "gnews:AMZN",
+   "title": "Amazon.Com Inc (AMZN) Stock Price and Data - Business Insider",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpemVOOTNqMjU5LXluNW1PakI2Q01ncWRhOGl3enJjQkVrRklTenpSOXg5cmFVWng3NFNoS0hrVk54ZlNQSWZPb0YzUlA5c2paU2J1LWRMaGN0d3FodHB0U0VOSVp5emxh?oc=5",
+   "published": "Thu, 24 Dec 2026 21:00:01 GMT",
    "query": "AMZN stock"
   },
   {
@@ -573,13 +587,6 @@
    "title": "Google, Meta and Amazon Stocks in Focus as Citi Predicts 2027 AI Agent Boom - Stocks Down Under",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE94eWlSTU5WNjkzdDdDV0hNcERqX2tLTzU3UVFKYkU4UlZuWUdJZmtBVm9hWkV5MEVkUU40OVBIS2VoWnlBaXkwMGRNS1NmZ29zWGk4ZUpNMkRmSG1oNG1YOGxJTTlDZlotbVpNM0wyVHR0a3Vxc0ROaUJ2clpNZw?oc=5",
    "published": "Thu, 24 Dec 2026 20:03:16 GMT",
-   "query": "AMZN stock"
-  },
-  {
-   "source": "gnews:AMZN",
-   "title": "Prediction: Here's What a $1,000 Investment in Amazon Could Be Worth by 2036 - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWHFYXzRJNHpPNE5DRzhHVURVd3hneF9VSGhXT1RyZEVqT2FINU5MVnp4YjlrWGN1cjFKU21EOUF6QjJYV3ZMNUNWdDFVYnZqOEM5NWV2bnpLcU9tcTVFS2xYdFFQajdhaGRrV0w2cU5RR1FoVXF2TGotQWlhZVE4THJ6bmZoWlI4VFVwLTB6MVo0QlVrNWNOYzFza2ZuZUVtRHlHdU9vMHJmVHJwdVh2QUFYMWJKUQ?oc=5",
-   "published": "Wed, 23 Dec 2026 21:00:02 GMT",
    "query": "AMZN stock"
   },
   {
@@ -597,24 +604,10 @@
    "query": "AMZN stock"
   },
   {
-   "source": "gnews:AMZN",
-   "title": "Amazon Stock (AMZN) Is Up 18.8% in 2026, 3.5% Below Its High - FourWeekMBA",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGVTZCcVRudnR3S3JWTTBMUGh6U1NWZmtmWlUzUllJTS13dFkycGFrRWYyQ3dsQ3RMSVVJRHhSRk9YcXktZjIycmdvaTNmeGhFSThRSDUxWU0yekVIeHlvZmN4aDIzaENDYV82Vi05bGZrZzhZb20zQw?oc=5",
-   "published": "Fri, 25 Dec 2026 16:36:41 GMT",
-   "query": "AMZN stock"
-  },
-  {
    "source": "gnews:VNQ",
    "title": "How to Buy Vanguard Real Estate ETF (VNQ) - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWHVGaEFMTGYzRFJrTi1ESnRkM0Zhb0luUlI1MFhkdExacjBHNm5TSzlYWWRHeDltTGU4U2pxdHhKdlZsZm5oZl92eEVEYzlkLVBXa2ZFVTA3VXFURWdQOUN4TG9XM0V4SUgzTVFNUzIyanY2Mk5VbzF3V3phdlFxOQ?oc=5",
    "published": "Tue, 01 Dec 2026 08:00:00 GMT",
-   "query": "VNQ ETF"
-  },
-  {
-   "source": "gnews:VNQ",
-   "title": "Vanguard Real Estate Index Fund ETF Shares (VNQ) - Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTWxrcjFKaVE5azF0VXRYekVnbnV5SzVnaVh5bFRsRHYwZktUdG1jTzhTbmo5OUUwS1c2bVN5X3BCQmRQdmkzVjM2ZjV6MUYyTUhiUjZvWUkwQkdBZXZmc1R4b1ZxWGNPR2VZSE9sNjI4dWhxWlktQUY1TUdsX0EwLXlxdE5QeFMtMXdHaENtRjY?oc=5",
-   "published": "Thu, 24 Dec 2026 21:01:23 GMT",
    "query": "VNQ ETF"
   },
   {
@@ -626,9 +619,9 @@
   },
   {
    "source": "gnews:VNQ",
-   "title": "VNQY ETF | IncomeShares Vanguard Real Estate (VNQ) Options ETP - GuruFocus",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByRFVSQndIcDB6NUc3cHU4bzdwb0dHNkZ3NmpXSEJ0a28zRk1OZ19IN1psZWJ5cVlrVjhKdmtlRFM0VFM2bW53Rk1FbXprRElSc3pVR0plczdnZw?oc=5",
-   "published": "Mon, 21 Dec 2026 07:03:57 GMT",
+   "title": "Vanguard Real Estate Index Fund ETF Shares (VNQ) - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTWxrcjFKaVE5azF0VXRYekVnbnV5SzVnaVh5bFRsRHYwZktUdG1jTzhTbmo5OUUwS1c2bVN5X3BCQmRQdmkzVjM2ZjV6MUYyTUhiUjZvWUkwQkdBZXZmc1R4b1ZxWGNPR2VZSE9sNjI4dWhxWlktQUY1TUdsX0EwLXlxdE5QeFMtMXdHaENtRjY?oc=5",
+   "published": "Thu, 24 Dec 2026 21:01:23 GMT",
    "query": "VNQ ETF"
   },
   {
@@ -646,17 +639,17 @@
    "query": "VNQ ETF"
   },
   {
+   "source": "gnews:VNQ",
+   "title": "VNQ vs. SGOV: Why Own a REIT ETF When T-Bills Pay Almost as Much With Zero Rate Risk? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZDB6Qk9tc2lrLUwxUDdiWHl2Mm10UlY2b2hTSFNublhJaXVid0pZVzlsOHBrOEswQjZabU1TWnNtRl9ycG4tczV2aEZ4RGswUUltbzZ5Sy1VcHJvTlk2eks3TVNJc3ZQUkV2V1N0TFMwY2dJLUI1UDJMNjlibGJaRFdVYWEyeXZnNy1HYnloZmF4MTFoaG5jRWVxLS1UTzRDLUJqVjhUYUdad3Q2V3dmbTZWenJmbHVNV2xYcFpaRjR5UlhYTFljcG9B?oc=5",
+   "published": "Tue, 22 Sep 2026 07:00:00 GMT",
+   "query": "VNQ ETF"
+  },
+  {
    "source": "gnews:COST",
    "title": "Technical analysis trading tips: why RSI fails and price action is better - Market Index",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQUV1UHFrWEJGZWtoSnVMcDVxYnZwV2t0ak1UZ2Y1MkRseWRMQm1fNG5FZnZiWXNNLVBpUXc4dUhwWUNGWVBnd0JiazVrQzJ4NzB0dElFZ1k4alB0RGQxTHozWk1rMDVoWV9DcHdXYUNvSk1ObWhQX3JYSzlPczNSYzN2VEtldFBsTUtkUEtIbnRXN3dmUFJSdkZGaUg3Mi14RVVoZlF1cEtaQzVz?oc=5",
    "published": "Tue, 22 Dec 2026 23:25:01 GMT",
-   "query": "COST stock"
-  },
-  {
-   "source": "gnews:COST",
-   "title": "Which Consumer Stock Among Four Holds the Strongest Holiday Momentum: Visa (NYSE:V), Costco (NASDAQ:COST), Wendy's (NASDAQ:WEN) or Nike (NYSE:NKE)? - Kalkine",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQSXNJbURQLWN0RDhiekhHNnluWTZGbFNFbUx4aDVCTFJDTVR0cmJRdWpoSHRFMlF4VVppNC1ZVmdxSndfT3VncWx3Qy16U0J3WlJNanFYWjJVdTZxOU9sNzRrVWVobnJkOXdEMjc5UHl0WWtpcmZpR01MNFRLV3ptLTIyQXkwU1o3VkttaUpXUFEzYjNuVnV0aFY0V3dGMGUxLVlGQ0I4SnZ5VmFLbjdDQVRvZ2JoMHhfOHpUNkxVTFNFa19hZENTWFVhbWVWd0drTzRTZWlfdmVJY2hWWXY5YjJQSGlmT1pBdUlSZjljNW0yY3k0UHh5ZTN6WQ?oc=5",
-   "published": "Wed, 23 Dec 2026 13:02:00 GMT",
    "query": "COST stock"
   },
   {
@@ -668,9 +661,16 @@
   },
   {
    "source": "gnews:COST",
-   "title": "CoreWeave, Inc. Stock 12\u2011Month Price Target Raised to $101.86, Implies 79% Upside - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQd1BlejRWTm5KSFBvZk1NMXFSMjRvS2dQd2ZzajdvdU9FMk1PZ0Z0QkJyc1VwcHdQMTlnT0otMXNnVEtCcmVhc0hrZ2FqSEtoTS1aS3U4c1lweFJfZUR3eHFHNE9MX3pYSE1sdHdVb3ZUMXowQ0tMRk1hY2VBS2lnN1pZQzRIeTFqTGE2WXAxV3d6eS0yU3BtX21UMWpsSDhjeFpOYVBiYng0ak4yQk1ZTzR3VC1sM3ZkNzdmckgxMjRPcFktUjMtQ01XZ2l6LTBMMk1BRg?oc=5",
-   "published": "Fri, 25 Dec 2026 10:20:00 GMT",
+   "title": "Which Consumer Stock Among Four Holds the Strongest Holiday Momentum: Visa (NYSE:V), Costco (NASDAQ:COST), Wendy's (NASDAQ:WEN) or Nike (NYSE:NKE)? - Kalkine",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQSXNJbURQLWN0RDhiekhHNnluWTZGbFNFbUx4aDVCTFJDTVR0cmJRdWpoSHRFMlF4VVppNC1ZVmdxSndfT3VncWx3Qy16U0J3WlJNanFYWjJVdTZxOU9sNzRrVWVobnJkOXdEMjc5UHl0WWtpcmZpR01MNFRLV3ptLTIyQXkwU1o3VkttaUpXUFEzYjNuVnV0aFY0V3dGMGUxLVlGQ0I4SnZ5VmFLbjdDQVRvZ2JoMHhfOHpUNkxVTFNFa19hZENTWFVhbWVWd0drTzRTZWlfdmVJY2hWWXY5YjJQSGlmT1pBdUlSZjljNW0yY3k0UHh5ZTN6WQ?oc=5",
+   "published": "Wed, 23 Dec 2026 13:02:00 GMT",
+   "query": "COST stock"
+  },
+  {
+   "source": "gnews:COST",
+   "title": "TSLA Stock Quote Price and Forecast - CNN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9qejEtbzhHOHJnMXJRWUVEbUxyUFF0RnJuNEtEN0U4Mk4wTlIycHNTejNyYTJYQlRDMFRCMllMcGJtNV81S0RNME9IZFBSZkRJ?oc=5",
+   "published": "Thu, 24 Dec 2026 20:07:28 GMT",
    "query": "COST stock"
   },
   {
@@ -738,16 +738,16 @@
   },
   {
    "source": "gnews:XLV",
-   "title": "Nearly 45% of the Vanguard Information Technology ETF Sits in Just 3 Stocks. Here's What That Means for Investors. - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNMVl1czY1ekpMb2xGakcyVHBRNjFxc3R1b2laNDluQmhuZ3VFZnhmbnFBQ05qaGVwNTl6Zm1yRUdmNDNsTnFLeXo3TFRPT2hoanJGR3FSTURsYm5aZEt6T0kzSVk5SkRXeW9LN0x1YTIwWmVNUVN3SVA0MWtLMGtmRUtJU29xWm13aEFsZ3YxY092S2pCLVBtVW9PU0Q1YTN0Wl9xMl9DLUdaQXc0UmxhWnd4RHVRM3VLaWVic2ZYbHJvcFZlVWJxdko4TXg4dFJwUmF4V0R0TlJpcnJyVU9ieW5IeTdxMEZydmc?oc=5",
-   "published": "Thu, 24 Dec 2026 10:52:02 GMT",
+   "title": "Nearly 45% of the Vanguard Information Technology ETF Sits in Just 3 Stocks. Here's What That Means for Investors. - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRXdBM1RKLW1KdjFoSHp2U2RrSV9oeWpxZkFsMTUyMnlJdS1MQVJZSjFlTGhHOE14RUJaU1owMUJfSzNrbVhDdGNJaXBoaUVNTWNQbTlGLWFvX2pQNENBYUhDanhmTVZrdEhlZW0wWVlTOU5MamVkUmtXNG5hVW1CQ1gxLWlwNjdsZXJDTmZsLS00TjBhNE45ZVBpbnpwMnYyTHpTSEpRVnV2ZDdKeXk3cU1fNA?oc=5",
+   "published": "Thu, 24 Dec 2026 11:12:00 GMT",
    "query": "XLV ETF"
   },
   {
    "source": "gnews:XLV",
-   "title": "State Street Health Care Select Sector SPDR ETF Experiences Big Inflow - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONWpKYm1WWWZNd3hoY1RLenJ3NW1VLUxRVXFZRkxrTHlOS25SeXROeVVhTWNDR2dUWGZTNFIxaTFfTGUzZl9PMDNLbHlqXzRWQmJqZklUS2NIQjFNYlNuMGZhWmxDZkgyNk11Uk1tUEFSWnllNXRFREp1M0hEd1BXdV9GUjVqQUFiOVdzdGgyS1ZISVQ3TVFvODcxMWRKQm1vVUJUcUxubw?oc=5",
-   "published": "Thu, 24 Dec 2026 15:48:00 GMT",
+   "title": "Nearly 45% of the Vanguard Information Technology ETF Sits in Just 3 Stocks. Here's What That Means for Investors. - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNMVl1czY1ekpMb2xGakcyVHBRNjFxc3R1b2laNDluQmhuZ3VFZnhmbnFBQ05qaGVwNTl6Zm1yRUdmNDNsTnFLeXo3TFRPT2hoanJGR3FSTURsYm5aZEt6T0kzSVk5SkRXeW9LN0x1YTIwWmVNUVN3SVA0MWtLMGtmRUtJU29xWm13aEFsZ3YxY092S2pCLVBtVW9PU0Q1YTN0Wl9xMl9DLUdaQXc0UmxhWnd4RHVRM3VLaWVic2ZYbHJvcFZlVWJxdko4TXg4dFJwUmF4V0R0TlJpcnJyVU9ieW5IeTdxMEZydmc?oc=5",
+   "published": "Thu, 24 Dec 2026 10:52:02 GMT",
    "query": "XLV ETF"
   },
   {
@@ -759,16 +759,16 @@
   },
   {
    "source": "gnews:XLV",
-   "title": "XLV Vs. XHS: Higher Margins Win Healthcare In 2027 (NYSEARCA:XHS) - Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeU1qVWl0ZlhKM1JWMWRXVU91RkpfeTNleFhydkFNUVlmTGR5enJHSkwxVW5xMk1UeFVwaXM4X2QtcDFTdW1UNjF2NUUyTTB3MHZuNjF3SmdwWGFxV2lYS3BaWE9BVUR6a3dKLW5CQXF5eVhXc1pSMkZnTFZUcGw3cHlfRlhKMlY1c0dxQmN1RnBJY2c?oc=5",
-   "published": "Sat, 19 Dec 2026 09:31:16 GMT",
+   "title": "State Street Health Care Select Sector SPDR ETF (Derivative) price today, XLV to USD live price, marketcap and chart - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ0RCQkM4Tk5WNTRnNjBJX3FrdjM0WG5DT0tYWU15NmV2R05pUUdKd25aYUNQVzBZZFNtRl96V2k3VzhPbkdCTEhpeEpZMl9qUmkydDRPM1RFY2h1Q3BkSmRPN3NuQVFUQXpGRzNObVRSVm05dlktQlFoYmVtS2NrX2hkZXB2Y2JMVWlVUmZMYXh6Rm9QLUg5MGNjSHo?oc=5",
+   "published": "Fri, 06 Nov 2026 09:53:08 GMT",
    "query": "XLV ETF"
   },
   {
    "source": "gnews:XLV",
-   "title": "State Street Health Care Select Sector SPDR ETF (Derivative) price today, XLV to USD live price, marketcap and chart - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ0RCQkM4Tk5WNTRnNjBJX3FrdjM0WG5DT0tYWU15NmV2R05pUUdKd25aYUNQVzBZZFNtRl96V2k3VzhPbkdCTEhpeEpZMl9qUmkydDRPM1RFY2h1Q3BkSmRPN3NuQVFUQXpGRzNObVRSVm05dlktQlFoYmVtS2NrX2hkZXB2Y2JMVWlVUmZMYXh6Rm9QLUg5MGNjSHo?oc=5",
-   "published": "Fri, 06 Nov 2026 09:53:08 GMT",
+   "title": "XLV Vs. XHS: Higher Margins Win Healthcare In 2027 (NYSEARCA:XHS) - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeU1qVWl0ZlhKM1JWMWRXVU91RkpfeTNleFhydkFNUVlmTGR5enJHSkwxVW5xMk1UeFVwaXM4X2QtcDFTdW1UNjF2NUUyTTB3MHZuNjF3SmdwWGFxV2lYS3BaWE9BVUR6a3dKLW5CQXF5eVhXc1pSMkZnTFZUcGw3cHlfRlhKMlY1c0dxQmN1RnBJY2c?oc=5",
+   "published": "Sat, 19 Dec 2026 09:31:16 GMT",
    "query": "XLV ETF"
   },
   {
@@ -836,13 +836,6 @@
   },
   {
    "source": "gnews:XRO.AX",
-   "title": "CITIWARRANTS 42.8647 XRO 28-FEB-36 INSTAL MINI (ASX:XROJOD) - www.intelligentinvestor.com.au",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbGpHQkNLcm5KSWJmbFVFNDllWXZGWlgya0VRcjlZVVRWa0o5NHJkRFFRX2VaSG12S1F4OHNvVkpBVkxRSHhLckVJYnBKQXRQUEtRZVdpc3E4b0ZmODBSbTJjbmtRc0lQanZ4SHN1ZEVIV1VJNG1PUXhMaGR0QV9GUk1QVmIwRlN6MFlrSzh5Vjd6MFpkdnBKRGpadmRJejgzNWE4Vw?oc=5",
-   "published": "Thu, 24 Dec 2026 22:58:12 GMT",
-   "query": "XRO ASX shares"
-  },
-  {
-   "source": "gnews:XRO.AX",
    "title": "Despite post earnings rally ASX share still cheap - Morningstar Australia",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbkZEXzlWNWp2WWVzNXc5RTNDRHF5OWtXRXpJOEFwcVFTWVJpVHU0V09HWEw4YnF5SEwzNUlpYjJuay1ZV1U5dmtISUZzN3ZwTDVkQWNKdmlqc1drbkJLbzNqZTVJTWYyTTZMbzBrLWh5dmJObE1ndFN5X1FlUTQxeTluOHczSmh3d0FIT19ib3U?oc=5",
    "published": "Wed, 18 Nov 2026 08:00:00 GMT",
@@ -853,6 +846,13 @@
    "title": "Why is the Xero share price crushing it? - Rask Media",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBaYmFCMFFteVpVeXlnTWQ2TXdONnA0N2M5bXJWcHNEUi0wdXN2U0dnNWR6OWVKTi1VYXZhdHY0ZzNPbHl1TllveGRBVF9lcWN2aXlZNXlyd2Y1aTh2Wk9oX0dydjcyMUs5U2dSUXNOV0kwLXdudmZxdnNR?oc=5",
    "published": "Wed, 09 Dec 2026 12:40:08 GMT",
+   "query": "XRO ASX shares"
+  },
+  {
+   "source": "gnews:XRO.AX",
+   "title": "Xero (ASX:XRO): Melio, Higher Guidance and a New Buy-Back - Kalkine",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcmVtR2MwaENmeERGTkNnbnBzUHhUUjhtTndidTRYRjN3TFBfalJKcjMwT2VJbzVSSWt3M0l0WlJONE5qUERoaG9xTFp4MVlUQU1uWVJLU1E2d2d5NnZHNVQ3azlPM0FwUnk5UmZiX0R0a25PNFdyUWtYVmhOM0tTMXM4OG1keXkzdlVUWHhXQ1dMZXJfVUUwMDVn?oc=5",
+   "published": "Thu, 24 Dec 2026 10:49:00 GMT",
    "query": "XRO ASX shares"
   },
   {
@@ -878,13 +878,6 @@
   },
   {
    "source": "gnews:XLF",
-   "title": "State Street Financial Select Sector SPDR ETF - ETF Database",
-   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxNUFdERE5RcEFBa3RUQ2NDaWd6bU9PbWhXTXphRVRsaXZoQjllZzBuQ2llLU5heFlENEx5aTlJYzUyTWxGbklxaWJyWU15LXRkZnptM2t1VUpDYXJZZkc1UFVYUF9BU2tOSXRsbm55VEtSdlM5WkpGS2hwVW0wU0lVMzlMY1pwcnI0cTFON2pnOVpYckZzMWdCQUZJSHBzZHBlS1V3dHZJckNVQzRYeURMbkRUZnVfcWVzdTI3TFliQ3NFaFBETnRfdXRQWVlQV0UzZFVsVGhIWTd5YkxUYTBmVEItWm4zQzFnQ01XdHl2bnRScTV0STRpU1p2TExyYXZLTlNMMXNKTWNfVXhzNkQ0ZmhUb3kyZFFfR0JTVllB?oc=5",
-   "published": "Fri, 04 Dec 2026 08:00:00 GMT",
-   "query": "XLF ETF"
-  },
-  {
-   "source": "gnews:XLF",
    "title": "XLF vs EUFN: Is a U.S. Financials ETF Superior to a Europe-Focused Fund? - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaTh0SlZ3QWlkcFZGR2JyeXdUNWlYSE9nc01UY0lfYjgwN1FHZFZ6ekYybUFPQzNHLXNhZnFjTGdlZ3FpTjk0Wi04SkFNNUREXzRUUkxRZWZDVHIyNHZtRkxNa0FLTGRfblVYSWhtZkNmQ1RLTkUtb3l6QUMxXzBOMlhjdzJFdjJ1UmdVTVgweTZRY04wME9VeU1zU21mRDQ3VXVRMlFzZnluUFVSaDNsZlhBZFJiY1k?oc=5",
    "published": "Thu, 20 Aug 2026 07:00:00 GMT",
@@ -898,17 +891,17 @@
    "query": "XLF ETF"
   },
   {
+   "source": "gnews:XLF",
+   "title": "State Street Financial Select Sector SPDR ETF Futures Price | XLF Perpetual Price, OI & Funding - CoinGlass",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1sVV96WXo2dEkxYml1dEVqNnI0cDZhQUE1TzBRdGo2bzMyQXo4dmhTQ1RJekl6b2w0QWdhQzNXSWFSbXIyeFcyOFVhRmNQUm1NVmc?oc=5",
+   "published": "Sat, 14 Nov 2026 23:12:20 GMT",
+   "query": "XLF ETF"
+  },
+  {
    "source": "gnews:AAPL",
    "title": "Apple Stock: 2027 Will Be a Product-Heavy Year - Barron's",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSThXSlBKaENGdHNCek5xMlNESlJzTnZRVVQ1dFVDdU9scHkydHNlYmJBMzBOa1hFUFU5UlV6T0ZBZlF6cjBtNTRKc185OHZ6VkNCUjFmZEJvT1pCeE5Xd3hoM1hjNmZlS0RtMVctTTFRX3VlR0k0c0kzeHp6TllTZW04dw?oc=5",
    "published": "Fri, 25 Dec 2026 11:00:00 GMT",
-   "query": "AAPL stock"
-  },
-  {
-   "source": "gnews:AAPL",
-   "title": "Tech Tops 40% of the Market, Craig Johnson Says. That\u2019s \u201cOnly Happened One Other Time.\u201d Nvidia and Apple Should Worry - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORHhBNDFVUEh3SjN6QlFwVHlSUnFpd00zS3IxWWZLRk02SHpQVFp6dXdhSDVaT3VpZG1LY3dSUXZVZ21jWjcxQW1LNDN0bThHYzN6bnJaWUtfMXg5OS0wZXh0bkhYT1htcU5KQjdEbWQ5MUQzZkRRYnBuQ3A0bFJTVjA0b3NzWnlqNlN0a2owbkFOLUw1?oc=5",
-   "published": "Fri, 25 Dec 2026 12:07:05 GMT",
    "query": "AAPL stock"
   },
   {
@@ -920,13 +913,6 @@
   },
   {
    "source": "gnews:AAPL",
-   "title": "Apple(AAPL) Stock Price Today | Quotes & News - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxOUVlGN2ZEWEZnZlFuajZpZDVGVGFVWEtEUHVQRzlWdjl1Uk9mM2UtT3FNeTR6RGNSXzV4UEstZ0hlRWNnZ1NXaWRuLUpGcWNEXzZEdVpUcFREV2hkZEQxcEVNM3U5SHBRbGtObjBDS1JOOVlndjk4Uno3MkZUMFhpZ2pGdkpRdXZlNU5iVzVJMC1GWElGanZfYzdPR1UyWEFRdWh2NHZIR1VfOFM4NWFvY0x1UkNIR2tfWk52UW96WnQ5SmdaNU5ZU01tQzNHQWY3WTltUTFVQVJDZUY1bDdkSDhSWDFmWnpLRzRlRWhOMWlyQklYSzVyQktjQUhtOHQ5SW5qQjQtOFRfMVdON19QaHJ0Nm5sdjBlbGJFcEpENHNZVy13a2lmSVNoMFVoUEoyMl9PVWxLQnFiZ3VrSHRLQWtjanAzWnJVNmsxcnpiOVlNRktIS1oyT284RkZiS2NDa2tPVXhlZnlQVmdNcGt2a3l4RjlvS01yaHRpd3JBcw?oc=5",
-   "published": "Wed, 23 Dec 2026 21:00:00 GMT",
-   "query": "AAPL stock"
-  },
-  {
-   "source": "gnews:AAPL",
    "title": "Apple (NASDAQ:AAPL) Stock Edges Lower Pre-Market Today: What Is Behind the Escalating OpenAI Legal Dispute? - Kalkine",
    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWVRBc1BWQUxleVpVVld2ZXFfREVIakNMbFNFY0Q0WmY5bTU2MGlZXzBNenpBMGRrNHNla0I2cGlQWEVXNldUNmd0dkRncmVDWS1ramFGaWZYcnprOWRJQkNBOFBaWWI2YWQtM0hiQVBqQm53U0ViOVJuemVhZEdnWk9OcWc2dlF4U21mRWpXbGdBdTAxZ2k4eWNlYU5WX1dhVWl4SWxlWV9XMklCQW1udWV0UWJQcDVDSVBwa3RLTVJOSGlNTThveDhmVlNmMTJXX1piVEU3YmQ?oc=5",
    "published": "Wed, 02 Dec 2026 08:00:00 GMT",
@@ -934,9 +920,23 @@
   },
   {
    "source": "gnews:AAPL",
-   "title": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 2. - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSmE1RjVHOUlibmRpQWNpdjFMZEd4bm9tcW5Yd3lDWGxCRnEwU05Tc0F4azZZZE9iZVpna0xMTURYcG80dzRZMWtxV0QzMDdleG0yTTIxM3RoSmNXck45M1hmdFBFVkMwMFR4NWdkeFpSOFA3YWZCUkZiMFlfMnNxd05idkRIeFFsZXdHcW9Pa3ZnM2VSRlJvQnpHcTFXYkd1cXpzaF9SSkhxQVZOWjFZQTZpektoZw?oc=5",
-   "published": "Wed, 23 Dec 2026 12:14:02 GMT",
+   "title": "Apple(AAPL) Stock Price Today | Quotes & News - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxOUVlGN2ZEWEZnZlFuajZpZDVGVGFVWEtEUHVQRzlWdjl1Uk9mM2UtT3FNeTR6RGNSXzV4UEstZ0hlRWNnZ1NXaWRuLUpGcWNEXzZEdVpUcFREV2hkZEQxcEVNM3U5SHBRbGtObjBDS1JOOVlndjk4Uno3MkZUMFhpZ2pGdkpRdXZlNU5iVzVJMC1GWElGanZfYzdPR1UyWEFRdWh2NHZIR1VfOFM4NWFvY0x1UkNIR2tfWk52UW96WnQ5SmdaNU5ZU01tQzNHQWY3WTltUTFVQVJDZUY1bDdkSDhSWDFmWnpLRzRlRWhOMWlyQklYSzVyQktjQUhtOHQ5SW5qQjQtOFRfMVdON19QaHJ0Nm5sdjBlbGJFcEpENHNZVy13a2lmSVNoMFVoUEoyMl9PVWxLQnFiZ3VrSHRLQWtjanAzWnJVNmsxcnpiOVlNRktIS1oyT284RkZiS2NDa2tPVXhlZnlQVmdNcGt2a3l4RjlvS01yaHRpd3JBcw?oc=5",
+   "published": "Wed, 23 Dec 2026 21:00:00 GMT",
+   "query": "AAPL stock"
+  },
+  {
+   "source": "gnews:AAPL",
+   "title": "Nvidia's Jensen Huang lost the crown as Apple's boring business keeps printing money - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNE02YjJCejd4ZjBNSV9qTGJERjc3Zi02eXFQNlNmSlp3QUpka1R6RV93eC1JWFViS3R4QzMwWThYaFJLR2lPVG1hd3RmSXNCcFN1YnFQalU0aGUwMzZsMFk2WHpVbEs2STNrdjhnTnU2bEpxVWdYOHduRnkweXc3cmpydGtIaGhRUF9KX2wydjFHMHZzWFE1bnlnemE3N2MxMDNFQ0MxR0hjODRXazAxbnhnbl9wUEFtVlhGeEZUdENXbF9pYUowcm1UQmtwbHZHS0Z0bVVpN2N6VFFqS3lv?oc=5",
+   "published": "Thu, 24 Dec 2026 14:45:00 GMT",
+   "query": "AAPL stock"
+  },
+  {
+   "source": "gnews:AAPL",
+   "title": "Apple Eyes AI Advancements, Smart Glasses In 2027 - Investor's Business Daily",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTXU3TGtkMDlyUVRMT2NPZlR3UTZubmpFVy1IbDlrVk1Ld3ZKVjdoNko3blRXT0lHUE41Tm4zR09BTmhoWGItcXdjWll1RlI4N0hGTGlDc1NuZTZUMUxOemNaNEREbEZScjJZSVF3VlJTWDBIeWZGTG1vM1puSExtVUhib0FPZzNPV3VscFhhRGpIMlVFRm1jbEcwLVZHZlR1VV81Zg?oc=5",
+   "published": "Wed, 23 Dec 2026 21:36:00 GMT",
    "query": "AAPL stock"
   },
   {
@@ -955,20 +955,6 @@
   },
   {
    "source": "gnews:AVGO",
-   "title": "Broadcom Could Miss My 2028 EPS Estimate By $3 And Still Be A $500 Stock (NASDAQ:AVGO) - Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWExMVkY0ZjNXeU9tQjVIZnNUbzRBUzJUdUU4eEdfY0h6eGo1b0xPaGlqTlBrdzhhRFV5VGNVbTdRTmYzY284ZDhNem9sXzJjMFpNVXQ4aDRGLUhMSFBvdmR0c1RVTndVeDBzOXc5TkZPLUFBRUN2OUh5RFRoX2d2RmpaVVltQjlRMjR5RnV3WHNPZDQxdWk5clUtNTd5RFhoQ0c0MjR2VFpodHNQRlViNA?oc=5",
-   "published": "Fri, 25 Dec 2026 14:00:00 GMT",
-   "query": "AVGO stock"
-  },
-  {
-   "source": "gnews:AVGO",
-   "title": "Buy Broadcom at $398: Why Michael Burry\u2019s Value Math Matters More Than Today\u2019s Multiple - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONUJ2WG52cTFiMVZrZmhkZld6amlRUXE5LXVWQzJ0WWNnYzhudTBHVEhUSWlEcU91d3BXUzZNcFUtQ1FreXlwV0Q0REdmV3pBMDhfcm1DYXRWWmR3R1N6VE9XdTdDbUhKWXVsVmY4Skwxby1NamtUcUlnc3FBYm1PM2I2Z0pFMmR2a2Z2by1xaEw4Z2xfc2xWcXp3emQzM0pCOFhnX3laekhndjVtS2wzY05oVkxvcWdjYnRQcHVTOW90M1pia2c?oc=5",
-   "published": "Fri, 25 Dec 2026 17:29:00 GMT",
-   "query": "AVGO stock"
-  },
-  {
-   "source": "gnews:AVGO",
    "title": "Morgan Stanley Cheers Broadcom\u2019s Jalape\u00f1o Chip. AVGO Stock Has Spicy Potential. - Barchart.com",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYk5RMGZpVzVuUHZYQ0lLOTg1S2IxRFhXcmpjeWlOTjFzN3RhRk5Kb2V4YlFhdWRtdVYxOGNMMXV6Y0dFNGNjR0pwSUZGQ2NBa2JZR0FodnlYRlJPV2VSTW9sSmVKcnFOdG1WclU1S3ZsVFdBcmQ3MUVHdUkxMFVDQzJfbm9ncHJHdHJZRHRONVoySUVRR0tSdHI0NW1SN1hxWWtnVmdtM2dZUW1nMHFlQXJjT1FiYl96UW5RYg?oc=5",
    "published": "Thu, 24 Dec 2026 14:59:47 GMT",
@@ -976,9 +962,23 @@
   },
   {
    "source": "gnews:AVGO",
-   "title": "Broadcom (NASDAQ:AVGO) Earnings Preview: Can AVGO Stock Recover After the AI Sell-Off? - Stocks Down Under",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1Uzk1V2FleVJOQjdOY044ZlFUTVpUOEpoUjlNZ2VERzVKTlV3OGsyS0ViQkh2WHBRalJZZkRnWVRfVERDUFJ0bHkzSzE4Qlhqd3FCWVlmZWEzTldSaHl4SmlXZXc3Y0VHNkg5RTVHOVhpMk1fa3U3OTdqdkpUeEU?oc=5",
-   "published": "Sun, 06 Dec 2026 20:38:42 GMT",
+   "title": "Broadcom Could Miss My 2028 EPS Estimate By $3 And Still Be A $500 Stock (NASDAQ:AVGO) - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWExMVkY0ZjNXeU9tQjVIZnNUbzRBUzJUdUU4eEdfY0h6eGo1b0xPaGlqTlBrdzhhRFV5VGNVbTdRTmYzY284ZDhNem9sXzJjMFpNVXQ4aDRGLUhMSFBvdmR0c1RVTndVeDBzOXc5TkZPLUFBRUN2OUh5RFRoX2d2RmpaVVltQjlRMjR5RnV3WHNPZDQxdWk5clUtNTd5RFhoQ0c0MjR2VFpodHNQRlViNA?oc=5",
+   "published": "Fri, 25 Dec 2026 14:00:00 GMT",
+   "query": "AVGO stock"
+  },
+  {
+   "source": "gnews:AVGO",
+   "title": "Broadcom CEO Hock Tan Sells $17 Million of AVGO Stock Near $400 - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWHdwamxSUHJHMWVBSWFTWGtUeUFKREJSeWpMOTRxQlJsaTcwRVNfSjQ1LXFpajc1YldlcEdmZ3kwc0RvSUt4WXVJRExVVUl0YW9wVUFvYjYwVkRXclc5dk9menpDbDFBOTdBZmJwaGZabGF2RjlvVHZlMU5MRWRXQ1J5MEUxc1loNXFZZlRpM2tCTUV0ajNBOTJwSWJOUEQySjRJSEFoWFI?oc=5",
+   "published": "Thu, 24 Dec 2026 14:37:00 GMT",
+   "query": "AVGO stock"
+  },
+  {
+   "source": "gnews:AVGO",
+   "title": "Michael Burry Just Bought Broadcom Stock and Got Out of Nvidia. Here's What I Think About Broadcom. - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbjF5WXNTQ3JabGpIalVLaHpDVWtLWGh1VWVtT1UyMWpwQUZTVTR6Q1ZONnVja2xQaGFqSHNqNGQ4YUtTX1Q4dEFCNGFKbnZyekhnTHM1RWtSaGxvX3M3dWxONUN5Q0pIRi1jTVZBQ0I3aGdvR2psb09NVWh5Z1FjM0hhY19MdGROT2k3NGRnWWlzTWZuYlNZMkV5Um9ReFVocU1OZy1vRnVSZFRKdnJBTC1EODNrcnQ1ZEo4NG9fbmpmeFRUUU52SnFkWW1QdGEySnJnMHd6aw?oc=5",
+   "published": "Fri, 25 Dec 2026 06:11:02 GMT",
    "query": "AVGO stock"
   },
   {
@@ -1004,16 +1004,16 @@
   },
   {
    "source": "gnews:META",
-   "title": "Is Meta stock overbought - what RSI can and cannot tell you pour NASDAQ:META par chanceuponatrade - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTGx4SGJlX1lnWTF0azRxUGI1U1lSWklrU2hWeC1TdDljMUtiSHlaZ2hXX0diWWtsUmpTVWdCSnd1alNDZEN0RUZ4dGRqZGlTX1VBcGkzR2hpY2VQUWgxcWtmc1R3RzZrT0hCSHVIdVV3aFNvcEh5T0duUDdSMkJUbnBrUUx1M25oVUhxdjVvTzktaUlLM3VHODRXR0xoTUlnY2lxQWkyQm0?oc=5",
-   "published": "Fri, 25 Dec 2026 05:30:25 GMT",
+   "title": "Meta Stock: What the EU's TikTok Addictive-Design Fine Means for Meta Platforms - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVkNjVVV5NGxDc0FoMnRrRDJqdWFFQ2VVdjhsMXFWeXNMdTlaT0Y3ZXVVZUdORWI5LXdHbUxjYWxMc3Q4eC1qalROUkpjb3RIWDZvYUhWbTRqTHNUMmUtYVBHSUp2cmN0TkRvOEp1OFZWTTNFa1kyM2tPQnJHM2V1bE1XSUlKTUZpdzhScXFuV0lCZVZfX1RjZGFIbDJzaFgzdnlxTTNWTjB6X3d4ZUh2eDBzVjJOb0NTTHJ2Ynl3?oc=5",
+   "published": "Wed, 23 Dec 2026 22:00:03 GMT",
    "query": "META stock"
   },
   {
    "source": "gnews:META",
-   "title": "Meta Stock: What the EU's TikTok Addictive-Design Fine Means for Meta Platforms - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVkNjVVV5NGxDc0FoMnRrRDJqdWFFQ2VVdjhsMXFWeXNMdTlaT0Y3ZXVVZUdORWI5LXdHbUxjYWxMc3Q4eC1qalROUkpjb3RIWDZvYUhWbTRqTHNUMmUtYVBHSUp2cmN0TkRvOEp1OFZWTTNFa1kyM2tPQnJHM2V1bE1XSUlKTUZpdzhScXFuV0lCZVZfX1RjZGFIbDJzaFgzdnlxTTNWTjB6X3d4ZUh2eDBzVjJOb0NTTHJ2Ynl3?oc=5",
-   "published": "Wed, 23 Dec 2026 22:00:03 GMT",
+   "title": "Is Meta stock overbought - what RSI can and cannot tell you pour NASDAQ:META par chanceuponatrade - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTGx4SGJlX1lnWTF0azRxUGI1U1lSWklrU2hWeC1TdDljMUtiSHlaZ2hXX0diWWtsUmpTVWdCSnd1alNDZEN0RUZ4dGRqZGlTX1VBcGkzR2hpY2VQUWgxcWtmc1R3RzZrT0hCSHVIdVV3aFNvcEh5T0duUDdSMkJUbnBrUUx1M25oVUhxdjVvTzktaUlLM3VHODRXR0xoTUlnY2lxQWkyQm0?oc=5",
+   "published": "Fri, 25 Dec 2026 05:30:25 GMT",
    "query": "META stock"
   },
   {
