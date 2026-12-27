@@ -1,0 +1,79 @@
+{
+  "generated": "2026-12-27T01:05+00:00",
+  "window": 63,
+  "name": "+patterns +earnings 3d",
+  "params": {
+    "sma_fast": 50,
+    "sma_slow": 200,
+    "mom_days": 63,
+    "mom_scale": 0.3,
+    "breakout_days": 55,
+    "atr_days": 14,
+    "rsi_days": 14,
+    "rsi_hot": 80,
+    "rsi_cold": 30,
+    "chaos_atr_pct": 0.08,
+    "w_trend": 0.35,
+    "w_misaligned": 0.1,
+    "w_mom": 0.3,
+    "w_breakout": 0.2,
+    "w_hot": 0.2,
+    "w_pullback": 0.1,
+    "high_days": 252,
+    "high_band": 0.1,
+    "squeeze_days": 100,
+    "squeeze_ratio": 0.75,
+    "w_rs": 0.15,
+    "w_high": 0.15,
+    "w_squeeze": 0.1,
+    "benchmarks": {
+      "us_stocks": "SPY",
+      "us_etfs": "SPY",
+      "crypto": "BTCUSDT"
+    }
+  },
+  "overrides": {
+    "stop_atr_multiple": 2.5,
+    "max_positions": 12,
+    "regime_breadth_min": 0.0,
+    "regime_index": null,
+    "earnings_blackout_days": 3
+  },
+  "metrics": {
+    "total_return": 0.7822444623571012,
+    "cagr": 0.14359346117287553,
+    "sharpe": 0.8355606345496724,
+    "max_drawdown": -0.23631260782748698,
+    "trades": 540,
+    "win_rate": 0.3814814814814815,
+    "avg_win": 0.13470179028982998,
+    "avg_loss": -0.05610032088623005,
+    "in_sample_return": 0.38754199795909616,
+    "out_of_sample_return": 0.28446163429904403,
+    "days": 1572
+  },
+  "robustness": 0.9989764117827266,
+  "walk_forward_chain_return": 1.184164248392344,
+  "live_chain_return": 0.9338678266459617,
+  "recommendation": "consider",
+  "reason": "+patterns +earnings 3d (rank 1) beats the live set by 0.74 robustness with a better out-of-sample return (+28.4% vs +16.2%) and no fewer positive windows",
+  "candidate": "+patterns +earnings 3d",
+  "live": {
+    "name": "live",
+    "rank": 8,
+    "robustness": 0.26244657078440686,
+    "metrics": {
+      "total_return": 0.7014427847240994,
+      "cagr": 0.13133985520433256,
+      "sharpe": 0.776374779104145,
+      "max_drawdown": -0.23059005243138364,
+      "trades": 525,
+      "win_rate": 0.3923809523809524,
+      "avg_win": 0.12730414879512425,
+      "avg_loss": -0.05835227430834489,
+      "in_sample_return": 0.4640155069933194,
+      "out_of_sample_return": 0.16217538447962854,
+      "days": 1572
+    }
+  }
+}
